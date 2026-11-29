@@ -45,6 +45,29 @@
     },
     "daily_budget": 16
    }
+  },
+  {
+   "date": "2026-11-29",
+   "did": [
+    "wrote 2 stories",
+    "assembled 6 stories, 5 bridges",
+    "intro",
+    "proofread (0 fixes)",
+    "vowel marks on 11 words"
+   ],
+   "status": "ok",
+   "calls": {
+    "quota_day": "2026-11-29",
+    "today": {
+     "gemini-3.8-flash": 4,
+     "gemini-3.5-flash": 10
+    },
+    "this_run": {
+     "gemini-3.8-flash": 4,
+     "gemini-3.5-flash": 10
+    },
+    "daily_budget": 16
+   }
   }
  ]
 }
