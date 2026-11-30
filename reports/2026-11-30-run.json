@@ -1,0 +1,243 @@
+{
+  "status": "complete",
+  "date": "2026-11-30",
+  "target": "2026-11-30",
+  "words": 2313,
+  "duration_seconds": 1203,
+  "words_per_minute": 116.0,
+  "models": {
+    "scoring": "gemini-3.5-flash-lite",
+    "creative": "gemini-3.8-flash",
+    "review": "gemini-3.5-flash",
+    "tts": "gemini-2.5-flash-preview-tts"
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "tts_chunks": 4
+  },
+  "calls": {
+    "quota_day": "2026-11-30",
+    "today": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "this_run": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "daily_budget": 16
+  },
+  "voice_retakes": [
+    {
+      "chunk": 2,
+      "take": 1,
+      "note": "pitch 73-174 Hz"
+    }
+  ],
+  "week": [
+    {
+      "date": "2026-11-27",
+      "did": [
+        "selected 6 stories",
+        "wrote 2 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-11-27",
+        "today": {
+          "gemini-3.5-flash-lite": 3,
+          "gemini-3.5-flash": 4,
+          "gemini-3.8-flash": 5
+        },
+        "this_run": {
+          "gemini-3.5-flash-lite": 3,
+          "gemini-3.5-flash": 4,
+          "gemini-3.8-flash": 5
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "did": [
+        "wrote 2 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-11-28",
+        "today": {
+          "gemini-3.8-flash": 5,
+          "gemini-3.5-flash": 1
+        },
+        "this_run": {
+          "gemini-3.8-flash": 5,
+          "gemini-3.5-flash": 1
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "did": [
+        "wrote 2 stories",
+        "assembled 6 stories, 5 bridges",
+        "intro",
+        "proofread (0 fixes)",
+        "vowel marks on 11 words"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-11-29",
+        "today": {
+          "gemini-3.8-flash": 4,
+          "gemini-3.5-flash": 10
+        },
+        "this_run": {
+          "gemini-3.8-flash": 4,
+          "gemini-3.5-flash": 10
+        },
+        "daily_budget": 16
+      }
+    }
+  ],
+  "elapsed_seconds": 524.0,
+  "profile_fingerprint": "da72678d18fcf19479e0f146d666f714ae2e99171538713623d1285464ffde06",
+  "editorial": {
+    "passed": true,
+    "published_with_warnings": false,
+    "stories": 6,
+    "dropped": [],
+    "model": "gemini-3.5-flash",
+    "notes": [],
+    "proofread": {
+      "deterministic_fixes": 0,
+      "edits": [
+        {
+          "turn": 9,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "Missing definite article in adjective 'הישירה' and gender mismatch with feminine noun 'המכירה'.",
+          "applied": false,
+          "before": "ובכל זאת, סך ההכנסות בחלק מהחברות האלה יורד. המכירה ישירה לצרכן אולי שומר על המרווח, אבל הוא לא מייצר צמיחה אמיתית של שחקנים חדשים.",
+          "after": "Yoni: ובכל זאת, סך ההכנסות בחלק מהחברות האלה יורד. המכירה הישירה לצרכן אולי שומרת על המרווח, אבל היא לא מייצרת צמיחה אמיתית של שחקנים חדשים.",
+          "refused": "adds a name or English word"
+        },
+        {
+          "turn": 10,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "Missing definite article in adjective 'הישירה'.",
+          "applied": false,
+          "before": "זה בדיוק מתחבר למיקוד של התעשייה השבוע באופטימיזציה של רווחיות מול שחיקת ערוצי הרכישה. קח את Playtika: הכנסות המכירה ישירה לצרכן צמחו ב-31.4% משנה לשנה ל-275.1 מיליון דולר.",
+          "after": "Dana: זה בדיוק מתחבר למיקוד של התעשייה השבוע באופטימיזציה של רווחיות מול שחיקת ערוצי הרכישה. קח את Playtika: הכנסות המכירה הישירה לצרכן צמחו ב-31.4% משנה לשנה ל-275.1 מיליון דולר.",
+          "refused": "adds a name or English word"
+        },
+        {
+          "turn": 23,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "Missing definite article in adjective 'הישירה' and gender mismatch 'עלה' instead of 'עלתה'.",
+          "applied": false,
+          "before": "בסושל קזינו זה עניין של הישרדות. SciPlay דיווחה על ירידה של 12% בכלל ההכנסות בגלל חולשה בשוק, והמכירה ישירה לצרכן עלה אצלם ל-31% כדי לרכך את המכה.",
+          "after": "Yoni: בסושל קזינו זה עניין של הישרדות. SciPlay דיווחה על ירידה של 12% בכלל ההכנסות בגלל חולשה בשוק, והמכירה הישירה לצרכן עלתה אצלם ל-31% כדי לרכך את המכה.",
+          "refused": "adds a name or English word"
+        },
+        {
+          "turn": 74,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "Missing definite article in adjective 'הישירה'.",
+          "applied": false,
+          "before": "שמונה מיליארד דולר זה מספר מרשים, אבל הנתון היותר מעניין של AppMagic הוא 400 מיליון דולר נטו ב-Google Play ועוד 477 מיליון ב-App Store מתחילת 2026. וזה עוד לפני שבכלל ספרנו את פלטפורמת המכירה ישירה לצרכן שלהם.",
+          "after": "Yoni: שמונה מיליארד דולר זה מספר מרשים, אבל הנתון היותר מעניין של AppMagic הוא 400 מיליון דולר נטו ב-Google Play ועוד 477 מיליון ב-App Store מתחילת 2026. וזה עוד לפני שבכלל ספרנו את פלטפורמת המכירה הישירה לצרכן שלהם.",
+          "refused": "adds a name or English word"
+        },
+        {
+          "turn": 83,
+          "category": "SPELLING",
+          "action": "REPLACE",
+          "reason": "Misspelled word 'ופאלים' instead of 'ופאזלים'.",
+          "applied": false,
+          "before": "זה מכריח משחקי קז'ואל ופאלים למקסם כל נקודת מונטיזציה כבר מהיום הראשון, אחרת ההחזר על הוצאות הפרסום פשוט לא מתכנס.",
+          "after": "Dana: זה מכריח משחקי קז'ואל ופאזלים למקסם כל נקודת מונטיזציה כבר מהיום הראשון, אחרת ההחזר על הוצאות הפרסום פשוט לא מתכנס.",
+          "refused": "adds a name or English word"
+        }
+      ],
+      "pronunciation_risks": [
+        "DoubleDown",
+        "Stillfront",
+        "Huuuge Games",
+        "Playtika",
+        "Playsimple",
+        "SciPlay",
+        "Sensor Tower",
+        "Monopoly Go",
+        "MobileGamer.biz",
+        "ZBD",
+        "Supercell",
+        "Clash Royale",
+        "SocialPeta",
+        "Meowdoku",
+        "Amobear"
+      ],
+      "status": "done",
+      "applied": 0,
+      "refused": 5
+    },
+    "through_line": "השבוע ניכר כי התעשייה מתמקדת באופטימיזציה של רווחיות ושימור שחקנים קיימים אל מול השחיקה בערוצי הצמיחה המסורתיים.",
+    "bridges_used": 5,
+    "writers": [
+      "gemini-3.8-flash",
+      "gemini-3.5-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash"
+    ]
+  },
+  "artifacts": {
+    "episodes/2026-11-30.mp3": "d927847c7d075bdae69efc6ea5ff6bb47d087c6334dda3671d42770e9a217042",
+    "episodes/2026-11-30.json": "620a9d898c6b660fb715fe8dff943c42ec77677945469c82b8414d526f78c8bd",
+    "digests/2026-11-30.md": "b06d2b6c8074ec60e984e934c212447764d395c80e1f1b196f2d596a043dbafb",
+    "digests/2026-11-30-script.md": "253a99b4c1ab4ec55841cb78c535cf82ea0b71eb943c6f8af097f80d6c8c1bde",
+    "feed.xml": "0165b4b87777b19f1c49564fc201c0d9c5669d1416e778ac3973b9155d9fe5d4"
+  },
+  "sources": [
+    {
+      "title": "Revealed: How much direct-to-consumer revenue games publishers really made in Q3 2026",
+      "url": "https://www.pocketgamer.biz/revealed-how-much-direct-to-consumer-revenue-games-publishers-really-made-in-q3-2026",
+      "published": "2026-11-27",
+      "score": 9.0
+    },
+    {
+      "title": "Google’s $338m UK developer settlement opens for claims",
+      "url": "https://mobilegamer.biz/googles-338m-uk-developer-settlement-opens-for-claims",
+      "published": "2026-11-24",
+      "score": 8.0
+    },
+    {
+      "title": "What 195 industry leaders think about player retention and engagement challenges",
+      "url": "https://www.pocketgamer.biz/what-195-industry-leaders-think-about-player-retention-and-engagement-challenges",
+      "published": "2026-11-26",
+      "score": 8.0
+    },
+    {
+      "title": "Supercell offers Clash Royale players extra gold to encourage their return",
+      "url": "https://www.pocketgamer.biz/supercell-offers-clash-royale-players-extra-gold-to-encourage-their-return",
+      "published": "2026-11-24",
+      "score": 8.0
+    },
+    {
+      "title": "Data digest: Monopoly Go hits $8bn, Block Blast and Vita Mahjong lead ad charts, Korea stats, more",
+      "url": "https://mobilegamer.biz/data-digest-monopoly-go-hits-8bn-block-blast-and-vita-mahjong-lead-ad-charts-korea-stats-more",
+      "published": "2026-11-25",
+      "score": 8.0
+    },
+    {
+      "title": "October 2026 mobile game charts: Top Lords takes off, Tencent falls 11% and AI listens in",
+      "url": "https://www.pocketgamer.biz/october-2026-mobile-game-charts-top-lords-takes-off-tencent-falls-11-and-ai-listens-in",
+      "published": "2026-11-24",
+      "score": 8.0
+    }
+  ]
+}
