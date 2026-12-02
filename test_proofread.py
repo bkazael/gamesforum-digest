@@ -65,6 +65,16 @@ check("a bad replacement is refused and recorded with the reason",
       any(r["category"] == "GRAMMAR" and not r["applied"] and r.get("refused") for r in record))
 check("out-of-range turns are ignored", all(r["turn"] <= len(SCRIPT) for r in record))
 
+# the proofreader hands back "Yoni: text" (the label it was shown); the label must not count as a new name
+labelled = [{"turn": 2, "category": "SPELLING", "action": "REPLACE",
+             "corrected": "Yoni: " + SCRIPT[1]["text"].replace("ענייה", "עלייה"), "reason": "typo"},
+            {"turn": 1, "category": "GRAMMAR", "action": "REPLACE",
+             "corrected": "1. Dana: ברוכים הבאים. נפתח הפעם ב-Take-Two!", "reason": "numbered label"}]
+out, record = PR.apply_edits(SCRIPT, labelled, "he")
+check("a corrected turn returned with its speaker label is still applied, label removed",
+      out[1]["text"] == SCRIPT[1]["text"].replace("ענייה", "עלייה") and record[0]["applied"], str(record[0]))
+check("a numbered speaker label is removed too", out[0]["text"].startswith("ברוכים הבאים") and record[1]["applied"], str(record[1]))
+
 # ---------------------------------------------------------------- the stage
 seen = {}
 
