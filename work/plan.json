@@ -1,87 +1,28 @@
 {
- "target": "2026-11-30",
- "published": "2026-11-30",
+ "target": "2026-12-07",
+ "published": null,
  "holds": 0,
  "held": null,
  "last_error": null,
  "history": [
   {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "did": [
-    "selected 6 stories",
-    "wrote 2 stories"
+    "selected 8 stories",
+    "wrote 3 stories"
    ],
    "status": "ok",
    "calls": {
-    "quota_day": "2026-11-27",
+    "quota_day": "2026-12-04",
     "today": {
-     "gemini-3.5-flash-lite": 3,
+     "gemini-3.5-flash-lite": 5,
      "gemini-3.5-flash": 4,
-     "gemini-3.8-flash": 5
+     "gemini-3.8-flash": 6
     },
     "this_run": {
-     "gemini-3.5-flash-lite": 3,
+     "gemini-3.5-flash-lite": 5,
      "gemini-3.5-flash": 4,
-     "gemini-3.8-flash": 5
-    },
-    "daily_budget": 16
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "did": [
-    "wrote 2 stories"
-   ],
-   "status": "ok",
-   "calls": {
-    "quota_day": "2026-11-28",
-    "today": {
-     "gemini-3.8-flash": 5,
-     "gemini-3.5-flash": 1
-    },
-    "this_run": {
-     "gemini-3.8-flash": 5,
-     "gemini-3.5-flash": 1
-    },
-    "daily_budget": 16
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "did": [
-    "wrote 2 stories",
-    "assembled 6 stories, 5 bridges",
-    "intro",
-    "proofread (0 fixes)",
-    "vowel marks on 11 words"
-   ],
-   "status": "ok",
-   "calls": {
-    "quota_day": "2026-11-29",
-    "today": {
-     "gemini-3.8-flash": 4,
-     "gemini-3.5-flash": 10
-    },
-    "this_run": {
-     "gemini-3.8-flash": 4,
-     "gemini-3.5-flash": 10
-    },
-    "daily_budget": 16
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "did": [
-    "published"
-   ],
-   "status": "ok",
-   "calls": {
-    "quota_day": "2026-11-30",
-    "today": {
-     "gemini-2.5-flash-preview-tts": 5
-    },
-    "this_run": {
-     "gemini-2.5-flash-preview-tts": 5
+     "gemini-3.8-flash": 6
     },
     "daily_budget": 16
    }
