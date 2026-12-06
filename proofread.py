@@ -85,7 +85,9 @@ OFF_TOPIC     a turn that brings in a game, company or story unrelated to the st
 REPEAT        a turn that repeats, almost word for word, what was just said.
 
 For REPLACE give the WHOLE corrected turn in "corrected": the same sentence with only the
-error fixed, every number and name kept exactly. For DELETE (only OFF_TOPIC or REPEAT) leave
+error fixed, every number and name kept exactly. The turn number and the speaker's name ("7. Yoni:")
+are only labels for you to point at a turn; write just the spoken words, without the number or
+the name, exactly as they would appear in the script line. For DELETE (only OFF_TOPIC or REPEAT) leave
 "corrected" empty. Turn numbers are the numbers below. Return an empty list if the script is
 clean; most turns should not be touched.
 
@@ -125,14 +127,6 @@ def accept_replacement(old: str, new: str, lang: str, category: str = "") -> str
     return None
 
 
-def strip_turn_label(corrected: str, speaker: str) -> str:
-    """The proofreader sees turns as "7. Yoni: text" and often hands the label back with the
-    corrected text. The label is not part of the turn: drop a leading number and speaker name."""
-    text = re.sub(r"^\s*\d+\s*[.)]\s*", "", corrected)
-    text = re.sub(rf"^\s*{re.escape(speaker)}\s*:\s*", "", text)
-    return text.strip()
-
-
 def apply_edits(script: list[dict], edits: list[dict], lang: str,
                 log=lambda m: None) -> tuple[list[dict], list[dict]]:
     """Apply the guarded edits. Returns the new script and a record of every
@@ -156,8 +150,7 @@ def apply_edits(script: list[dict], edits: list[dict], lang: str,
             else:
                 entry["refused"] = "delete not allowed here"
         else:
-            old = out[n - 1]["text"]
-            new = strip_turn_label(str(e.get("corrected") or ""), str(out[n - 1].get("speaker") or ""))
+            old, new = out[n - 1]["text"], str(e.get("corrected") or "").strip()
             why = accept_replacement(old, new, lang, str(e.get("category") or ""))
             entry.update(applied=why is None, before=old, after=new)
             if why is None:
