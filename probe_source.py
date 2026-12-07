@@ -122,6 +122,15 @@ def main() -> int:
             if title:
                 print(f"   <title>: {title.group(1).strip()[:120]}")
             if status == 200 and "html" in ctype:
+                # The internal links on the page: the way to find a listing page after a site redesign.
+                host = re.sub(r"^https?://([^/]+).*", r"\1", url)
+                paths = {}
+                for h in re.findall(r'href="([^"#?]+)"', body):
+                    h = re.sub(r"^https?://" + re.escape(host), "", h)
+                    if h.startswith("/") and len(h) > 1:
+                        paths[h] = paths.get(h, 0) + 1
+                shown = sorted(paths.items(), key=lambda kv: (-kv[1], kv[0]))[:60]
+                print("   internal links (path x times): " + "  ".join(f"{k} x{v}" for k, v in shown))
                 print("   no feed: if articles are listed here, a block like this may work (adjust link_pattern):\n      "
                       + suggest_block(url, "html").replace("\n", "\n      "))
     seen = set()
