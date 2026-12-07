@@ -1,0 +1,27 @@
+name: Check one source (manual, no model quota)
+
+# Manual only. Fetches the source's listing and its first articles from the runner and prints the
+# links, dates and word counts the pipeline would see. Writes nothing, spends no Gemini quota.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Source name from profile.toml"
+        required: false
+        default: "Gamesforum"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python check_source.py
+        env:
+          SOURCE: ${{ inputs.source }}
