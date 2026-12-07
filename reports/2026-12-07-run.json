@@ -1,0 +1,240 @@
+{
+  "status": "complete",
+  "date": "2026-12-07",
+  "target": "2026-12-07",
+  "words": 2662,
+  "duration_seconds": 1342,
+  "words_per_minute": 119.6,
+  "models": {
+    "scoring": "gemini-3.5-flash-lite",
+    "creative": "gemini-3.8-flash",
+    "review": "gemini-3.5-flash",
+    "tts": "gemini-2.5-flash-preview-tts"
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "tts_chunks": 5
+  },
+  "calls": {
+    "quota_day": "2026-12-07",
+    "today": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "this_run": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "daily_budget": 16
+  },
+  "voice_retakes": [],
+  "week": [
+    {
+      "date": "2026-12-04",
+      "did": [
+        "selected 8 stories",
+        "wrote 3 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-04",
+        "today": {
+          "gemini-3.5-flash-lite": 5,
+          "gemini-3.5-flash": 4,
+          "gemini-3.8-flash": 6
+        },
+        "this_run": {
+          "gemini-3.5-flash-lite": 5,
+          "gemini-3.5-flash": 4,
+          "gemini-3.8-flash": 6
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "did": [
+        "wrote 3 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-05",
+        "today": {
+          "gemini-3.8-flash": 6,
+          "gemini-3.5-flash": 1
+        },
+        "this_run": {
+          "gemini-3.8-flash": 6,
+          "gemini-3.5-flash": 1
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "did": [
+        "wrote 2 stories",
+        "assembled 8 stories, 5 bridges",
+        "intro",
+        "proofread (3 fixes)",
+        "vowel marks on 14 words"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-06",
+        "today": {
+          "gemini-3.8-flash": 7,
+          "gemini-3.5-flash": 4,
+          "gemini-3.5-flash-lite": 1
+        },
+        "this_run": {
+          "gemini-3.8-flash": 7,
+          "gemini-3.5-flash": 4,
+          "gemini-3.5-flash-lite": 1
+        },
+        "daily_budget": 16
+      }
+    }
+  ],
+  "elapsed_seconds": 656.7,
+  "profile_fingerprint": "29358f79dbd141af4f36909f3e0e1e4d1e2b8fd0aa19ea97b5d13dc7e1704f3a",
+  "editorial": {
+    "passed": true,
+    "published_with_warnings": false,
+    "stories": 8,
+    "dropped": [],
+    "model": "gemini-3.5-flash",
+    "notes": [
+      {
+        "story": 4,
+        "turn": 13,
+        "kind": "TYPO",
+        "blocking": false,
+        "problem": "השם סקורפלי (Scorply) הוא שגיאה בוטה בשם החברה Scopely.",
+        "fix": "לתקן ל-Scopely",
+        "replacement": "Dana: סקופלי יכולה להרשות לעצמה לבנות ערוצים ייעודיים ולתפור עסקאות מיוחדות. סטודיו בינוני שמפתח משחק פאזל או משחק מיומנות לא יכול להקים אופרציה כזאת."
+      }
+    ],
+    "proofread": {
+      "deterministic_fixes": 0,
+      "edits": [
+        {
+          "turn": 22,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "התאם דקדוקי: הנושא 'הרכישות' הוא בלשון נקבה רבים, ולכן הפועל צריך להיות 'מגיעות' ולא 'מגיע'.",
+          "applied": true,
+          "before": "מבחינת מונטיזציה הם לא מנסים ללחוץ על רכישות בשלבים מוקדמים. הרכישות בתוך האפליקציה מגיע לאט, דרך משימות של 7 ימים, אתגרי רצף וחבילות מוגבלות בזמן.",
+          "after": "מבחינת מונטיזציה הם לא מנסים ללחוץ על רכישות בשלבים מוקדמים. הרכישות בתוך האפליקציה מגיעות לאט, דרך משימות של 7 ימים, אתגרי רצף וחבילות מוגבלות בזמן."
+        },
+        {
+          "turn": 79,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "יוני פונה אל דנה (אישה), ולכן נדרשת צורת ציווי בנקבה 'שימי לב' במקום 'שים לב'.",
+          "applied": true,
+          "before": "לא כולם. שים לב ל-Monopoly Go: הנתונים מראים ש-75% מהחשיפות שלו יושבות על Moloco, רשת שמחזיקה רק 1% מהמשחקים החדשים.",
+          "after": "לא כולם. שימי לב ל-Monopoly Go: הנתונים מראים ש-75% מהחשיפות שלו יושבות על Moloco, רשת שמחזיקה רק 1% מהמשחקים החדשים."
+        },
+        {
+          "turn": 80,
+          "category": "READ_ALOUD",
+          "action": "REPLACE",
+          "reason": "שם הדוברת באנגלית עם נקודתיים ('Dana:') שורבב בטעות לתוך גוף הטקסט ויוקרא בקול על ידי מנוע ה-TTS.",
+          "applied": true,
+          "before": "Dana: סקופלי יכולה להרשות לעצמה לבנות ערוצים ייעודיים ולתפור עסקאות מיוחדות. סטודיו בינוני שמפתח משחק פאזל או משחק מיומנות לא יכול להקים אופרציה כזאת.",
+          "after": "סקופלי יכולה להרשות לעצמה לבנות ערוצים ייעודיים ולתפור עסקאות מיוחדות. סטודיו בינוני שמפתח משחק פאזל או משחק מיומנות לא יכול להקים אופרציה כזאת."
+        }
+      ],
+      "pronunciation_risks": [
+        "Yarn Loop",
+        "Cube Land",
+        "Pixel Flow",
+        "Gamigion",
+        "Rotatelab",
+        "Cube Smash",
+        "Rollic",
+        "Playrix",
+        "AppLovin",
+        "Moloco",
+        "TiMi",
+        "Capcom",
+        "Almedia",
+        "Freecash",
+        "Whiteout Survival"
+      ],
+      "status": "done",
+      "applied": 3,
+      "refused": 0
+    },
+    "through_line": "תעשיית המובייל עוברת מגידול מבוסס הוצאות עתק לאסטרטגיות רכישת משתמשים חכמות, יעילות תפעולית והתמודדות עם זעזועים חיצוניים.",
+    "bridges_used": 5,
+    "writers": [
+      "gemini-3.8-flash",
+      "gemini-3.5-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash"
+    ]
+  },
+  "artifacts": {
+    "episodes/2026-12-07.mp3": "09800dcaebb7e40e585eb94dec9f9fcfdb5f8c6896627340d8071f0ba084575e",
+    "episodes/2026-12-07.json": "598c4cd20c93dc9123da19d3f8373cbddbdb77195b885420e6d82eace2233eb4",
+    "digests/2026-12-07.md": "51ddb8985db567c19a70189a5575c6058181f891017611278d397e21827dcba2",
+    "digests/2026-12-07-script.md": "f72c93875b25fe64b7abb86252eaca8dd7630fc147ba5b37463b17f4588eb2f2",
+    "feed.xml": "c95516e910ab4bb51a0d91c58da3c8447a3ec3475a3365e2a54dbe3ba6347bfb"
+  },
+  "sources": [
+    {
+      "title": "How Yarn Loop Pulled Off a Textbook Comeback!",
+      "url": "https://www.gamigion.com/how-yarn-loop-pulled-off-a-textbook-comeback",
+      "published": "2026-12-04",
+      "score": 9.0
+    },
+    {
+      "title": "$19M in IAP, 2.1M Downloads: How Rotatelab Turned a 3D Blast Puzzle Into a Silent Casual Cash Cow",
+      "url": "https://www.gamigion.com/19m-in-iap-2-1m-downloads-how-rotatelab-turned-a-3d-blast-puzzle-into-a-silent-casual-cash-cow",
+      "published": "2026-12-03",
+      "score": 8.0
+    },
+    {
+      "title": "Meta extends in-app purchase value optimisation window to 28 days",
+      "url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days",
+      "published": "2026-12-02",
+      "score": 9.0
+    },
+    {
+      "title": "Data digest: GTA VI dents downloads, AppLovin dominates in-app ads, Sled Surfers stats, more",
+      "url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more",
+      "published": "2026-12-02",
+      "score": 8.0
+    },
+    {
+      "title": "Mobile strategy games see biggest player declines following GTA 6 launch",
+      "url": "https://www.pocketgamer.biz/mobile-strategy-games-see-biggest-player-declines-following-gta-6-launch",
+      "published": "2026-12-04",
+      "score": 8.0
+    },
+    {
+      "title": "November 2026 mobile game charts: Honor of Kings dethroned, PUBG Mobile Flash flies high, and mobile’s 'worst' month in seven years",
+      "url": "https://www.pocketgamer.biz/november-2026-mobile-game-charts",
+      "published": "2026-12-03",
+      "score": 8.0
+    },
+    {
+      "title": "Monster Hunter Outlanders makes $20m in first month",
+      "url": "https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month",
+      "published": "2026-11-30",
+      "score": 8.0
+    },
+    {
+      "title": "$1B Revenue. ZERO VCs. What’s up, Almedia?!",
+      "url": "https://www.gamigion.com/1b-revenue-zero-vcs-whats-up-almedia",
+      "published": "2026-12-04",
+      "score": 8.0
+    }
+  ]
+}
