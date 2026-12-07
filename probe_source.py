@@ -130,6 +130,8 @@ def main() -> int:
                     if h.startswith("/") and len(h) > 1:
                         paths[h] = paths.get(h, 0) + 1
                 shown = sorted(paths.items(), key=lambda kv: (-kv[1], kv[0]))[:60]
+                allh = re.findall(r"""href=["']([^"']+)["']""", body)
+                print(f"   {len(allh)} href attributes; first distinct: " + " | ".join(dict.fromkeys(allh))[:1500])
                 print("   internal links (path x times): " + "  ".join(f"{k} x{v}" for k, v in shown))
                 print("   no feed: if articles are listed here, a block like this may work (adjust link_pattern):\n      "
                       + suggest_block(url, "html").replace("\n", "\n      "))
