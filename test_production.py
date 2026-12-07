@@ -80,6 +80,18 @@ class ProductionTests(unittest.TestCase):
         self.assertIn("Second paragraph", full[0]["text"])
         self.assertNotIn("<p>", full[0]["text"])
 
+    def test_html_listing_with_relative_links(self):
+        # globalgamesforum.com (2026-12): article links are relative and have no leading slash.
+        page = ('<a href="allarticles/ai-changing-game-studios">x</a> <a href="/allarticles/second-story-here">y</a>'
+                '<a href="articles?page=2">more</a> <a href="allarticles/ai-changing-game-studios">dup</a>')
+        src = {"name": "G", "urls": ["https://www.globalgamesforum.com/articles"],
+               "link_pattern": r"/?(?:allarticles|industry-features)/[a-z0-9][a-z0-9\-.]{8,}"}
+        with patch.object(sources, "http_get", return_value=page):
+            items = sources.from_html(src)
+        self.assertEqual([i["url"] for i in items],
+                         ["https://www.globalgamesforum.com/allarticles/ai-changing-game-studios",
+                          "https://www.globalgamesforum.com/allarticles/second-story-here"])
+
     def test_chunking_preserves_text_and_bounds_long_turns(self):
         text = "First sentence is spoken. " * 180
         turns = [{"speaker": "Dana", "text": text}, {"speaker": "Yoni", "text": "A short reply."}]

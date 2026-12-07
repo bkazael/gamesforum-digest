@@ -141,9 +141,9 @@ def from_html(source: dict) -> list[dict]:
         except Exception as e:                          # noqa: BLE001
             log(f"  [{source['name']}] listing unreachable: {e}")
             continue
-        base = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(listing))
         for path in pattern.findall(page):
-            url = base + path
+            # urljoin handles "/news/x", "news/x" and absolute links alike.
+            url = urllib.parse.urljoin(listing, path)
             if url in seen:
                 continue
             seen.add(url)
