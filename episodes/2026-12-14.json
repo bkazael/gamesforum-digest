@@ -1,0 +1,48 @@
+{
+  "title": "מנועי צמיחה במובייל: פשטות מוצר, אופטימיזציית LiveOps וערוצי הפצה ישירים | Ben's Weekly Digest",
+  "summary": "לבחון הלבשת מנגנוני LiveOps עשירים ומטא-לופ של idle-roguelite על גבי מכניקות משחק פשוטות וזולות לפיתוח, תוך בדיקת כדאיות של ערוצי מדיאציה מחוץ לאקוסיסטם הבלעדי של AppLovin.",
+  "notes": "<p>לבחון הלבשת מנגנוני LiveOps עשירים ומטא-לופ של idle-roguelite על גבי מכניקות משחק פשוטות וזולות לפיתוח, תוך בדיקת כדאיות של ערוצי מדיאציה מחוץ לאקוסיסטם הבלעדי של AppLovin.</p><p><strong>Sources (8):</strong></p><ol><li><strong>Sled Surfers מוכיח את כוחו של מטא-לופ עמוק בהיבריד-קז'ואל</strong><br/><a href=\"https://www.gamigion.com/sled-surfers-simple-game-massive-numbers\">Sled Surfers: Simple Game, Massive Numbers!</a> <em>(Gamigion)</em></li><li><strong>זינוק הפאזל: מרג' ומיון עוקפים את הקז'ואל המסורתי</strong><br/><a href=\"https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines\">The mobile games market in 2026: Why puzzle is growing while the market declines</a> <em>(PocketGamer.biz)</em></li><li><strong>מעבדת ה-Mini-Games של סין כמנוע צמיחה עולמי למשחקי קז'ואל</strong><br/><a href=\"https://www.gamigion.com/5-breakout-iaa-mini-game-mechanics-from-2026\">5 Breakout IAA Mini-Game Mechanics From 2026</a> <em>(Gamigion)</em></li><li><strong>בניית אקוסיסטם של LiveOps לפי מנהלת המוצר של Rovio</strong><br/><a href=\"https://www.globalgamesforum.com/allarticles/anastasiya-kara-building-liveops-ecosystems\">Anastasiya Kara: Building LiveOps Ecosystems</a> <em>(Gamesforum)</em></li><li><strong>הכרעת הסופרים קורט על Steering ועתיד חנויות הרשת</strong><br/><a href=\"https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403\">The US Supreme Court takes up steering: What it could mean for your web store</a> <em>(PocketGamer.biz)</em></li><li><strong>Moon Active מפטרת 200 עובדים למרות שנת שיא בהכנסות</strong><br/><a href=\"https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue\">Coin Master maker Moon Active is cutting 200 staff despite record revenue</a> <em>(MobileGamer.biz)</em></li><li><strong>מטא מרחיבה את אופטימיזציית הרכישות ל-28 ימים</strong><br/><a href=\"https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more\">Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more</a> <em>(MobileGamer.biz)</em></li><li><strong>עסקת הפצה של Playstudios עם Modo</strong><br/><a href=\"https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo\">Playstudios signs distribution deal with ARB Interactive to bring over 50 games to Modo</a> <em>(PocketGamer.biz)</em></li></ol>",
+  "duration": 1304,
+  "sources": [
+    {
+      "title": "Sled Surfers: Simple Game, Massive Numbers!",
+      "url": "https://www.gamigion.com/sled-surfers-simple-game-massive-numbers",
+      "source": "Gamigion"
+    },
+    {
+      "title": "The mobile games market in 2026: Why puzzle is growing while the market declines",
+      "url": "https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines",
+      "source": "PocketGamer.biz"
+    },
+    {
+      "title": "5 Breakout IAA Mini-Game Mechanics From 2026",
+      "url": "https://www.gamigion.com/5-breakout-iaa-mini-game-mechanics-from-2026",
+      "source": "Gamigion"
+    },
+    {
+      "title": "Anastasiya Kara: Building LiveOps Ecosystems",
+      "url": "https://www.globalgamesforum.com/allarticles/anastasiya-kara-building-liveops-ecosystems",
+      "source": "Gamesforum"
+    },
+    {
+      "title": "The US Supreme Court takes up steering: What it could mean for your web store",
+      "url": "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403",
+      "source": "PocketGamer.biz"
+    },
+    {
+      "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
+      "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue",
+      "source": "MobileGamer.biz"
+    },
+    {
+      "title": "Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more",
+      "url": "https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more",
+      "source": "MobileGamer.biz"
+    },
+    {
+      "title": "Playstudios signs distribution deal with ARB Interactive to bring over 50 games to Modo",
+      "url": "https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo",
+      "source": "PocketGamer.biz"
+    }
+  ]
+}

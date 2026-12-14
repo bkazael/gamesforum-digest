@@ -1,0 +1,200 @@
+{
+  "status": "complete",
+  "date": "2026-12-14",
+  "target": "2026-12-14",
+  "words": 2601,
+  "duration_seconds": 1304,
+  "words_per_minute": 120.3,
+  "models": {
+    "scoring": "gemini-3.5-flash-lite",
+    "creative": "gemini-3.8-flash",
+    "review": "gemini-3.5-flash",
+    "tts": "gemini-2.5-flash-preview-tts"
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "tts_chunks": 5
+  },
+  "calls": {
+    "quota_day": "2026-12-13",
+    "today": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "this_run": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "daily_budget": 16
+  },
+  "voice_retakes": [],
+  "week": [
+    {
+      "date": "2026-12-12",
+      "did": [
+        "selected 8 stories",
+        "wrote 4 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-11",
+        "today": {
+          "gemini-3.5-flash-lite": 4,
+          "gemini-3.5-flash": 1,
+          "gemini-3.8-flash": 6
+        },
+        "this_run": {
+          "gemini-3.5-flash-lite": 4,
+          "gemini-3.5-flash": 1,
+          "gemini-3.8-flash": 6
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "did": [
+        "wrote 4 stories",
+        "assembled 8 stories, 5 bridges",
+        "intro",
+        "proofread (2 fixes)",
+        "vowel marks on 19 words"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-12",
+        "today": {
+          "gemini-3.8-flash": 9,
+          "gemini-3.5-flash": 3
+        },
+        "this_run": {
+          "gemini-3.8-flash": 9,
+          "gemini-3.5-flash": 3
+        },
+        "daily_budget": 16
+      }
+    }
+  ],
+  "elapsed_seconds": 512.4,
+  "profile_fingerprint": "29358f79dbd141af4f36909f3e0e1e4d1e2b8fd0aa19ea97b5d13dc7e1704f3a",
+  "editorial": {
+    "passed": true,
+    "published_with_warnings": false,
+    "stories": 8,
+    "dropped": [],
+    "model": "gemini-3.5-flash",
+    "notes": [],
+    "proofread": {
+      "deterministic_fixes": 0,
+      "edits": [
+        {
+          "turn": 74,
+          "category": "ENGLISH_LEFT",
+          "action": "REPLACE",
+          "reason": "הביטוי Supreme Court הושאר באנגלית במקום המונח העברי הטבעי והמקובל 'בית המשפט העליון'.",
+          "applied": true,
+          "before": "חלון הזמן שבו אפשר לנתב שחקנים בארצות הברית ל-web store בלי לשלם לאפל אחוז אחד עומד בפני מבחן קריטי ב-Supreme Court.",
+          "after": "חלון הזמן שבו אפשר לנתב שחקנים בארצות הברית ל-web store בלי לשלם לאפל אחוז אחד עומד בפני מבחן קריטי בבית המשפט העליון."
+        },
+        {
+          "turn": 100,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "שגיאת התאם מין: 'תקורות' היא צורת נקבה רבים (תקורה), ולכן שם התואר צריך להיות 'עודפות' ולא 'עודפים'.",
+          "applied": true,
+          "before": "יכול להיות, אבל האלטרנטיבה גרועה יותר. אם הייתי מנהל סטודיו היום, המהלך הזה היה תזכורת חדה: לא מחכים שהשוק יכריח אותך להתייעל. מקצצים תקורות עודפים כשיש כסף בקופה, ולא כשהמשחק המרכזי מגיע לקצה.",
+          "after": "יכול להיות, אבל האלטרנטיבה גרועה יותר. אם הייתי מנהל סטודיו היום, המהלך הזה היה תזכורת חדה: לא מחכים שהשוק יכריח אותך להתייעל. מקצצים תקורות עודפות כשיש כסף בקופה, ולא כשהמשחק המרכזי מגיע לקצה."
+        }
+      ],
+      "pronunciation_risks": [
+        "Sled Surfers",
+        "CrazyLabs",
+        "Gamigion",
+        "AppLovin",
+        "Tiny Ride",
+        "Lessmore",
+        "Chichang",
+        "Sand Painting Match",
+        "Amochiroom Puzzle",
+        "Rovio",
+        "FastSpring",
+        "Moon Active",
+        "Travel Town",
+        "Playstudios",
+        "ARB Interactive"
+      ],
+      "status": "done",
+      "applied": 2,
+      "refused": 0
+    },
+    "through_line": "איך שוק הגיימינג לנייד מוצא מנועי צמיחה חדשים מול הירידה בכלל התעשייה באמצעות פשטות מוצר, אופטימיזציה של LiveOps וערוצי מוניטיזציה ישירים.",
+    "bridges_used": 5,
+    "writers": [
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash"
+    ]
+  },
+  "artifacts": {
+    "episodes/2026-12-14.mp3": "ee6965c9c4d773aa95f428b6a23c553734c19a8bf9d5be4212ef42c2c847bae4",
+    "episodes/2026-12-14.json": "93b2c4b7749788ec3719896b85e8fef796b17041441f6452d19fdf270ae83350",
+    "digests/2026-12-14.md": "ae3ce7108ccc90eb868d5eaf68ba2a0278bccaf71fd0c2367aecfa69d1195e56",
+    "digests/2026-12-14-script.md": "56851f0b6ed3a6d4d63168f1ceaf0554eba2ad4c315a28840ad8f1512301031c",
+    "feed.xml": "123e0c9d459d5c15152b30368446110580eb8435dbeaeeab07837b456b0fd630"
+  },
+  "sources": [
+    {
+      "title": "Sled Surfers: Simple Game, Massive Numbers!",
+      "url": "https://www.gamigion.com/sled-surfers-simple-game-massive-numbers",
+      "published": "2026-12-10",
+      "score": 9.0
+    },
+    {
+      "title": "The mobile games market in 2026: Why puzzle is growing while the market declines",
+      "url": "https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines",
+      "published": "2026-12-08",
+      "score": 9.0
+    },
+    {
+      "title": "5 Breakout IAA Mini-Game Mechanics From 2026",
+      "url": "https://www.gamigion.com/5-breakout-iaa-mini-game-mechanics-from-2026",
+      "published": "2026-12-10",
+      "score": 9.0
+    },
+    {
+      "title": "Anastasiya Kara: Building LiveOps Ecosystems",
+      "url": "https://www.globalgamesforum.com/allarticles/anastasiya-kara-building-liveops-ecosystems",
+      "published": "2026-12-10",
+      "score": 8.0
+    },
+    {
+      "title": "The US Supreme Court takes up steering: What it could mean for your web store",
+      "url": "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403",
+      "published": "2026-12-10",
+      "score": 9.0
+    },
+    {
+      "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
+      "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue",
+      "published": "2026-12-10",
+      "score": 8.0
+    },
+    {
+      "title": "Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more",
+      "url": "https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more",
+      "published": "2026-12-09",
+      "score": 9.0
+    },
+    {
+      "title": "Playstudios signs distribution deal with ARB Interactive to bring over 50 games to Modo",
+      "url": "https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo",
+      "published": "2026-12-10",
+      "score": 8.0
+    }
+  ]
+}
