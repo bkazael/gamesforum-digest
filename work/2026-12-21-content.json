@@ -1,0 +1,481 @@
+{
+  "articles": [
+    {
+      "url": "https://www.gamigion.com/top-liveops-events-of-2026-the-8-that-moved-revenue-most-in-the-biggest-casual-games",
+      "title": "Top LiveOps Events of 2026: the 8 that moved revenue most in the biggest casual games",
+      "text": "I tracked the LiveOps of the top mobile games all year with AppMagic . Let’s dive into them one by one – why they worked, and what we can learn from them.\n\n 1. Porky’s Cafe, Monopoly GO: +45.2%\n\n Impact : +45.2% on its launch run (Jul 29 to Sep 22, 2026), the biggest on this list. AppMagic shows one run.\n\n How it works : players act as chefs and complete orders for characters. The ingredients are duplicate stickers from the Cafe Ingredients album collection, and they are consumed when an order is completed.\n\n Why it worked : every album has a duplicates problem. Duplicate stickers are close to useless. You trade them or turn them into stars for resources, and nobody really likes or needs them.\n\n Porky’s Cafe built an event around them. The set already had cards with a food ingredient theme, so duplicates now combine into recipes that pay out extra dice, temporary boosts and cash.\n\n The rewards matter less than the change in perception: the same sticker went from disappointment to excitement. \n\n It is also a resource sink, and resource sinks drive IAP. Finding a new job for something players have been hoarding means more fun and higher revenue. Once players spend what they hoarded, they want more of it.\n\n 2. Album Event, Clash Royale: +39.5%\n\n Impact : +39.5% on its launch run (Mar 2 to Apr 5, 2026). One run.\n\n How it works : a collectible meta-game. Players fill a virtual album with puzzle pieces earned from daily battle wins, side events and offers. Duplicate pieces turn into duplicate points, which guarantee a missing piece. Page rewards include chests, universal cards and evolution resources, and the main reward is a hero look, an emote and a tower design.\n\n Every self respecting LiveOps title nowadays will have a collection, often even already in soft launch.\n\n If you haven’t yet implemented the album, consider this option because of the visual clarity of duplicates conversion. \n\n 3. Lost Explorers, Coin Master: +38.4%\n\n Impact : +38.4% on its launch run (Sep 6 to 14, 2026). The second run (Nov 2 to 5) delivered +35.0%.\n\n A third run (Nov 15 to 23) added a Progress Pack, halved the welcome gift and changed the rewards. Even if you don’t get the rewards right from the first try, there’s nothing wrong in changing them after. \n\n How it works : a co-op expedition,\n\n Lost Explorers marries two mechanics that naturally work together, Monopoly GO’s partner events and Gardenscapes’ exploration.\n\n Why it worked : The contribution bar does most of the work. Players either nudge teammates to come back to the game, which is the strongest retention mechanic (look at Duolingo’s friend streak), or they contribute so they are not the slacker of the group . Team communication adds a more social, collaborative and alive feeling on top.\n\n What to take : if you already run a partner event, a new format on top of it adds novelty.\n\n And think about which other successful events you could merge. I’m certain this will spread to other genres, so it is better to consider where it fits your game now than to build it a year late.\n\n 4. Royal Cup, Royal Match: +34.7%\n\n Impact : +34.7% on its launch run (Jun 12 to 28, 2026), after a short announcement phase (Jun 8 to 11) where players pick a country, set by geolocation by default.\n\n How it works : a team-based competition in consecutive stages, with players representing a country. It opens with a general selection, with chests, a badge, and a point multiplier for top placements. Then come local groups and knockout duels in pairs. At the end, every player from the leading country gets final rewards, whatever stage they were eliminated in.\n\n Why it works : multi-stage tournament increases the worth of every win, similar to leagues. Royal Match ran this during the FIFA World Cup creating clever seasonality.\n\n If your game has no leagues – or even if it does – consider a multi stage tournament (next perfect occasion: Super Bowl!)\n\n 5. Richard’s Journey, Royal Kingdom: +28.7%\n\n Impact : +28.7% on its launch run (May 11 to 31, 2026). It then moved to monthly runs, and every one of them has an AppMagic score between +8.2% and +16.1%.\n\n How it works: all those mini-games you build to support the ad creatives? Now they can be their own progression inside the game.\n\n Why it works : the first stage is available right away, so players can try it immediately – instant taste of what’s to come. The next stage is only one level away, then a few levels, then 15, and the gap keeps growing, up to 196 levels.\n\n This is a great example of chunking the goal & anchoring – instead of “reach level X” it’s “play Y more” where Y will be a smaller number\n\n That makes it snackable, approachable and very doable . It is also a chance to build more story and lore, and a good way to reuse UA driven gameplay that is already made.\n\n 6. Frozen Fortune, Township: +24.9% on launch, up to +33.1%\n\n Impact : +24.9% on its launch run (Jan 9 to 18, 2026). The second run, Jan 30 to Feb 8, reached +33.1%. It has run every three to six weeks since, with the scored runs between +6.2% and +21.3%.\n\n How it works : a fairly typical implementation of a partners event with a slightly competitive progress bar (“get X more than your partner to get an extra reward”)\n\n Why it works : a base of cooperation, a pinch of competition through peer pressure and a heap of social casino progression.\n\n Seeing your partner contribute more than you gives that freeloader feeling humans want to avoid. Reciprocity ✨\n\n The wheel keeps it simple: a casual puzzle player always knows what to do next. When Homescapes swapped its wheel for a mini Monopoly board, impact dropped from +13% to +9%.\n\n 7. Champions Clash, Royal Match: +24.7%\n\n Impact : +24.7% on its launch run (Jan 23, 2026).\n\n How it works : by activating power-ups players gain score and compete in real time against another player with your score displayed inside the level.\n\n Why it works : The tournament changes the way players play. Showing score development inside the level changes the decisions players make, and the visible timer drives impulsiveness and urgency.\n\n We saw the same with the Super Disco Ball: anything that changes the gameplay has a super strong effect on loss aversion → monetization.\n\n It doubles down on booster usage, which adds explosiveness to the most luck-driven part of the gameplay. And only the first attempt at a level counts, which makes loss aversion incredibly strong. The event made it into a weekly rotation.\n\n Honorary mention: Toon Blast’s B.E.A.M: +4% reported in a Quarterly report\n\n I LOVED this feature.\n\n Impact: Toon Blast grew 4% year over year in a market full of decline, and B.E.A.M. is what they launched to continue the growth.\n\n it’s as if Duolingo Daily Streak and Super Disco Ball had a baby.\n\n Take-Two says it “has been increasing engagement and level progression.”\n\n How it works: You need to win 50 levels to activate it. Combos charge it, and a full charge fires lasers at the board. It unlocks at level 250, around day 14, when players start getting bored and levels get hard enough for a power-up to make a difference.\n\n The difference from the Super Disco Ball is how you lose it. Disco Ball goes when you fail a level. B.E.A.M. goes when you don’t come back within 24 hours , and you start over with 50 wins.\n\n Why it works: The player feels the power in every level and knows losing it is painful, so they come back every day and play more to keep it. The hypothesis is very similar to Super Disco Ball, the effect will be, too.\n\n Match-3 core enhancing features are gaining a lot of traction and are a huge growth opportunity for every match game.\n\n 8. Groove Street, Modern Community: +22.1%\n\n Impact : +22.1% on its launch run, a two-day event over New Year (Dec 31, 2025 to Jan 1, 2026).\n\n How it works : a win-streak event (without competition).\n\n I think this is one of the cases where the theme is really the reason for the player to keep going over rewards. “Keep the moves” and dancing animation – what’s not to like? \n\n Win streak of 7 levels should be doable for some top 30% of the audience without too much effort.\n\n What I would do here is segment the amount of win streak needed for the win: for a casual player 7 is enough to push engagement & monetization, for a regular super engaged player it’s 20+.\n\n What to steal from the list\n\n The eight events are two tournaments, two album events, two partner events, a mini-game progression, and a win streak. This does tell us something, especially with duplicate formats in the top list.\n\n Before you copy any of them, break down the mechanic and find its real key constraint.\n\n Your economy has its own progression and reward costs, and if you copy an event as it is, you may ask less of your players than the original did, or give out more than you can.\n The post Top LiveOps Events of 2026: the 8 that moved revenue most in the biggest casual games first appeared on Gamigion: Mobile Games Industry News .",
+      "partial": false,
+      "source": "Gamigion",
+      "published": "2026-12-17",
+      "signals": {
+        "words": 1579,
+        "figures": 81,
+        "figures_per_100w": 5.13,
+        "quotes": 3,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 26,
+      "_why": "Revenue lift stats (+45.2% for Monopoly GO, +39.5% for Clash Royale) and exact design teardowns of top casual LiveOps events. · **TACTIC**",
+      "_reasoning": "Provides quantified revenue lift data and detailed mechanics for the top-performing casual LiveOps events of the year. Includes specifics like Monopoly GO's Porky's Cafe (+45.2% revenue lift via duplicate card recycling) and Township's Frozen Fortune (+33.1% lift via partner progression mechanics).",
+      "_score": 9.0
+    },
+    {
+      "url": "https://www.globalgamesforum.com/allarticles/retention-remastered-monetization-strategy-best-retention-tool",
+      "title": "Retention Remastered: Why Your Monetization Strategy Might Be Your Best Retention Tool",
+      "text": "Katerina Maliaran\r\n\n Most studios still treat ads as a tax on the player: something to collect, then minimise the damage. They bolt ad settings onto a product that is already finished. Then they watch ARPDAU and eCPM and call it a strategy. In my experience that mindset quietly costs more retention than almost any product decision. Flip it around, and your ad setup becomes one of the strongest retention levers you have.\n\n Q. Why might a monetization strategy be one of the most effective retention tools a studio has? \n\n Because ads touch the player more often than almost any other system. In an ad-monetized casual game, a player can see an ad every couple of minutes. Each of those moments either helps the session or breaks it. No live-ops event or feature gets that many touchpoints a day.\n\n When ads are designed as product mechanics, they solve problems for the player. A rewarded video that offers a revive at the exact moment you fail a hard level keeps you in the game. An extra move when you are one block short keeps you playing. The ad becomes the reason the session continues, not the reason it ends.\n\n And the reverse is just as powerful. Disruptive ads during core gameplay are one of the main reasons players leave. In the data I shared in London, they were behind 52% of churn. Fix the ad experience, and you are fixing one of the biggest churn drivers in the game.\n\n Q. What's the biggest misconception teams have about the relationship between ads and player retention? \n\n That they are a trade-off you manage on two separate dashboards. The monetization team pushes eCPM and ARPDAU up; the product team watches retention; nobody connects the two until DAU is already falling.\n\n The trap is that ad damage is delayed. Turn up interstitial frequency or switch to a more aggressive ad template, and revenue looks fine, often better, for weeks. Retention erodes slowly in the background. By the time it shows, you have already paid for the users you lost through UA.\n\n The second misconception is that higher eCPM is always good news. It isn't. A more aggressive template can deliver 25% higher eCPM, but part of that comes from ads that take twice as long to close. Players pay for that \"extra\" revenue with their time, and eventually with their sessions.\n\n Q. Which ad formats and placements have you seen actively keep players coming back, and why do they work? \n\n Contextual rewarded video. The standard \"watch an ad, get coins, go to the shop\" loop is weak. Offer the reward at the moment of need instead — a revive after a fail, an extra move, a booster right before a hard level. When the trigger is contextual, I've seen rewarded opt-in go from the industry average of around 30% to 60%. The player isn't tolerating an ad; they are choosing it because it solves their problem. That keeps them in the session.\n\n Interstitials placed at natural breaks. Interstitials aren't the enemy; bad placement is. The wrong loop is FAIL → interstitial → retry → FAIL → interstitial. You punish the player twice for the same frustration. The right loop puts the interstitial after a win, when the player feels good, and offers a rewarded revive after a fail. Same formats, completely different feeling.\n\n A soft start. In most games I've looked at, interstitials begin on day 0, often around level 5–6, before the player is invested. Holding back early ad pressure costs a little D0 revenue and protects long-term LTV.\n\n The common thread: ad systems that are part of the core loop. If ads feel like ads, you've already lost.\n\n Q. Which KPIs best show whether your monetization strategy is helping or hurting retention? \n\n There's no single KPI that answers this. Revenue and retention metrics only tell the truth when you read them together, cut by player lifetime cohort. A revenue gain that comes with a retention loss isn't a gain.\n\n Predicted early ad LTV. If you collect the data your mediation already gives you, you can predict a player's future ad LTV from their first day. D0 ad impressions, country, placement mix, eCPM and revenue, combined with your historical eCPM decay from D0 to D7 and D30, feed a prediction model. That prediction then informs three things: your ad tech strategy, how you segment players in the product, and your UA decisions, for example blended ROAS campaigns. Because ad LTV combines how much a player earns per day with how long they stay, it shows in one number whether your ad strategy builds long-term value or burns it.\n\n Below that sit the headline numbers: ARPDAU, eCPM, impressions per DAU, fill rate. They tell you how much you earn today, not what it cost. So I always cut them by lifetime cohort and put an engagement metric next to each revenue one:\n\n Two of these are underrated. Time in ads per session captures what eCPM hides: a template with slower close buttons can lift eCPM while eating far more of the player's time. Time to close, by network, comes from your mediation callbacks. Most teams treat mediation as a black box, but the raw data is there. In one dataset I analysed, median time from ad start to close ranged from 17 to 37 seconds depending on the network — a 2x difference in player experience for the same placement.\n\n Q: Can you share an example where a change to ad strategy improved retention? \n\n Honestly, the more useful stories are the ones that went wrong. Through my work at Burny Games and in consulting, I've seen many cases where publishers learned, often from their own mistakes, to treat retention with care. They show how a badly judged change to monetization strategy can hit retention. The two cases I shared in London both started as \"wins\" on the monetization dashboard. That's exactly why they matter.\n\n Case 1: fixing an eCPM drop with a template change. \n\n Setup: the publisher saw eCPM drop, and the quick fix was to move from a Conservative ad template to Default. Default typically brings 25% higher eCPM, but the interstitial for main networks takes 10–12 seconds to close instead of around 6 seconds, and rewarded runs the full video plus 13 seconds instead of 33 seconds.\n\n What happened: eCPM rose 22% within two weeks and revenue held steady. But ad time per session rose 35%, and by week 6, D30 retention was down 14%.\n\n The fix: the publisher moved back to the Conservative template and started tracking time to close for each network from its mediation callbacks. From then on, an eCPM gain only counted if it didn't cost players extra time in ads.\n\n Result: ad time per session came back down and D30 retention stopped falling.\n\n Case 2: overheating ad frequency. \n\n Setup: the publisher raised interstitial frequency across the whole player base to lift revenue.\n\n What happened: revenue stabilised over weeks 1–3. By week 6, DAU was down 20% and LTV no longer covered CPI. The monetization dashboard raised no alert at all.\n\n The fix: the publisher replaced one static frequency with segmented ad pressure. Players were grouped by lifetime (D0–D3, D3–D14, D14+), by behaviour (play pace, rewarded usage, IAP) and by acquisition source (incentivised vs non-incentivised traffic). New and engaged players got a lighter ad load; players who were already ad-tolerant carried more of it.\n\n Result: the segmented setup outperformed the static one. Revenue held, and new and engaged players were no longer pushed out by ad pressure.\n\n The lesson in both: a revenue-first change looks great for three weeks and costs you for the next six.\n\n Q: What's the first thing a studio should review if it wants its monetization to work harder for retention? \n\n Map every ad trigger against the core loop. For each placement, ask: what just happened to the player, and does this ad help or punish them? An interstitial straight after a fail is a punishment. A rewarded revive at the same moment is help.\n\n Then check five things in your own data:\n\n When ads start. If interstitials kick in on day 0 at level 5, test a softer start for new players.\n\n Your ad template and time to close. Know which template you're on and how long players actually spend in ads per session. Your mediation callbacks already hold this.\n\n Whether ad pressure is segmented. One frequency for every player is almost always wrong. Start with lifetime cohorts, then add behaviour and acquisition source.\n\n Rewarded opt-in rate. It shows whether your rewarded offers solve a real player problem. A low opt-in usually means the offer sits in the wrong place or comes at the wrong moment.\n\n Churn rate by ad placement. Track it for every placement, all the time. It tells you how well your monetization points are placed in the game, and whether ads really work as designed mechanics or just interrupt play.\n\n And make sure ad changes are judged on D30 retention and LTV, not just week-one eCPM. The cost shows up later than the revenue.\n\n These are only a few focus points. In reality, many factors shape how ads affect your players, and it's worth digging deeper into all of them. Even an incorrect mediation integration can hurt the user experience and the player experience.\n\nFinal thoughtAds are part of your product, whether you design them that way or not. Treat every ad as a moment in the player's session, measure its cost in retention as carefully as its revenue, and your monetization strategy will keep players coming back instead of pushing them out.\r\n\n 2027: The year the video game industry rebalances \n\n The Road to Barcelona: Raúl Orrego del Río on taking Asphalt Legends across mobile, PC and console \n\n Loading",
+      "published": "2026-12-16",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "Gamesforum",
+      "signals": {
+        "words": 1628,
+        "figures": 42,
+        "figures_per_100w": 2.58,
+        "quotes": 11,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 4,
+      "_why": "Tactical breakdown linking ad latency to 52% churn, with network close-time benchmarks ranging from 17 to 37 seconds. · **TACTIC**",
+      "_reasoning": "Provides clear tactical analysis on how ad latency and placement frequency directly impact user retention in casual games. It presents specific benchmarks, including median ad close times ranging from 17 to 37 seconds across mediation networks, and links disruptive ad setups to 52% of player churn.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.gamigion.com/ncsoft-buys-70-of-rewarded-ua-platform-scrambly-for-126m",
+      "title": "NCSoft Buys 70% of Rewarded UA Platform Scrambly for $126M!",
+      "text": "Remember when NCSoft acquired 70% of JustPlay for $205M back in March?\n\n Well… Apparently ONE rewarded gaming platform wasn’t enough 😅\n\n Now… another $126M for 70% of Italy’s Scrambly 🇮🇹\n\n That’s $331M committed to rewarded gaming ALONE in less than a year.\n\n The acquisition will go through VeroPlay \nNCSoft’s mobile casual subsidiary, with closing expected in January 2027.\n\n OK. Scrambly?!\n\n Founded in 2022, Milan-based Scrambly rewards users for playing mobile games, completing milestones, making purchases, testing apps & answering surveys.\n\n Growing like CRAZY in North America.\n\n How crazy? 👇🏻\n\n Financials 2025 2026E YoY Revenue $26M $83M +219% Operating Profit $2.7M $18M +567% Operating Margin 10.4% 21.7% +11.3pp \n\n In a SINGLE year…\n\n 3.2x Revenue. 6.7x Operating Profit. Margins DOUBLED. \n\n $180M implied equity valuation\n\n 2.17x projected 2026 revenue\n\n 10x projected 2026 operating profit\n\n + Scrambly is already expanding beyond gaming! 👇🏻\n\n PenguPace , Health & Fitness Rewards & 💳 Spendback | Fintech Rewards\n\n & According to the AppsFlyer Performance Index? \n\n 🍎 iOS: #13 N.A Overall\n🤖 Android: #11 N.A Overall & Puzzle\n\n Rewarded UA Networks Winning in 2026? \n\n But… Why TWO Rewarded Platforms?!\n\n Here’s where things get interesting.\n\n 🇩🇪 JustPlay 🇮🇹 Scrambly Investment $205M $126M Stake 70% 70% Implied Valuation ~$293M $180M Monetization Focus IAA IAP Game Portfolio Focus In-house Third-party \n\n 🎙️ Anel Ceman , CEO of VeroPlay & EVP of Mobile Casual Business at NC \n\n “Scrambly is a rewards platform with strengths in IAPs & Games from external developers. It will complement JustPlay, which focuses on IAA & games developed in-house. \n\n Together, they will broaden the foundation of our mobile casual platform business, and we will build on that to expand globally, including into Asian markets.”\n\n Yep. Asian markets NEXT! 👀\n\n Think about it…\n\n With JustPlay, NCSoft monetizes players across its own portfolio through advertising.\n\n With Scrambly, NCSoft can capture UA budgets from OTHER mobile gaming publishers looking for paying users.\n\n Even its direct competitors could become its customers! \n\n NCSoft’s Mobile Casual Shopping Spree!\n\n We’ve been covering this transformation at Gamigion since the early days.\n\n & Look at what the Lineage developer has put together so far…\n\n Company Business Deal 🇻🇳 Lihuhu Casual Games $104M 🇰🇷 Springcomes Casual Games Acquisition 🇸🇮 Moving Eye Casual Games Acquisition 🇩🇪 JustPlay Rewarded Gaming $205M 🇨🇳 Gorilla Studio Survivor.io IP Publishing Deal 🇮🇹 Scrambly Rewarded UA $126M \n\n $435M across just THREE deals. \n\n & Sitting at the center of all this?\n\n 🚀 VeroPlay, NCSoft’s Mobile Casual Machine! \n\n BIG PIC?\n\n As we covered last month , 25% of NCSoft’s Q3 revenue came from Mobile Casual. \n\n & that’s BEFORE Scrambly…\n\n “Our plan is to use the data we have accumulated to complete a mobile casual gaming flywheel, a virtuous cycle running from game development through user acquisition, live ops, and improved profitability.”\n\n The CRAZY part?\n\n $331M on rewarded platforms. 3.2x what NCSoft paid for Lihuhu. \n\n While everyone else is figuring out how to buy users cheaper… \n\n NCSoft is buying the companies they buy users FROM 🚀\n The post NCSoft Buys 70% of Rewarded UA Platform Scrambly for $126M! first appeared on Gamigion: Mobile Games Industry News .",
+      "partial": false,
+      "source": "Gamigion",
+      "published": "2026-12-18",
+      "signals": {
+        "words": 509,
+        "figures": 44,
+        "figures_per_100w": 8.64,
+        "quotes": 2,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 7,
+      "_why": "NCSoft acquisition of Scrambly for $126M with explicit financial figures ($83M revenue, $18M operating profit). · **COMPETITIVE**",
+      "_reasoning": "Reports on NCSoft buying 70% of Scrambly for $126M to capture third-party IAP user acquisition budgets. It includes concrete financial metrics, showing Scrambly's revenue rising to $83M and operating profit hitting $18M at a 21.7% margin.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.globalgamesforum.com/allarticles/one-game-t-win-christmas-everywhere",
+      "title": "One Game Can't Win Christmas Everywhere",
+      "text": "Nicole Lumley\r\n\n Christmas Day is a big day for mobile games. New phones are switched on, gift cards are redeemed and people have hours to fill. For studios, it's one of the few days of the year when a lot of players are choosing what to install without any prompting.\n\n So what did they choose on Christmas Day 2025? We looked at the most downloaded mobile game in 14 markets on 25 December. The results show both how far one casual game can spread and how strong local tastes still are.\n\n Block Blast! took Christmas \n\n Block Blast! was the most downloaded game on Christmas Day in eight of the 14 markets:\n\n Brazil: 192,099 downloads\n\n United States: 95,286\n\n Turkey: 34,338\n\n Egypt: 16,042\n\n United Kingdom: 15,267\n\n Germany: 13,929\n\n Australia: 9,581\n\n Canada: 8,515\n\n Its markets span the Americas, Europe, the Middle East and Australia. There are a few reasons a game like this does well on a day full of new devices. It's free, quick to download and easy to pick up. Anyone in the family can play it, at any age. And there's nothing to learn before you start. When someone sets up a new phone and wants something to play, low friction wins.\n\n Local favourites held firm \n\n In the remaining six markets, the top game reflected local tastes:\n\n India: Ludo King (Gametion), with 279,472 downloads, the biggest result on the map. It's a family board game, which suits a day spent together.\n\n Vietnam: Crossfire: Legends (VNGGames Studios), with 191,903 downloads. A shooter from a local publisher.\n\n China: 仙境传说：重生 (Alibaba Group), with 83,208 downloads. A local title from a local publisher.\n\n Russia: Solitaire Associations Journey (Hitapps Games), with 36,175 downloads. Still casual, but cards and words rather than blocks.\n\n Nigeria: Dream League Soccer 2027 (First Touch Games), with 12,051 downloads. A football game, in a market that loves football.\n\n South Africa: Van Simulator Modern Van Games (The Games Goat), with 10,738 downloads. A driving simulator.\n\n The two biggest single-market results on the map were in India and Vietnam, and neither went to Block Blast!. Local favourites can top the charts in very large markets.\n\n Nothing on the map is a Christmas-themed game. Players aren't looking for something seasonal. They want something familiar, social or easy to start, and what counts as familiar varies a lot from market to market.\n\n What this means for studios \n\n Global reach isn't the same as global dominance. Block Blast! shows how far a simple, universal game can go, but even it didn't come first in India, Vietnam, China, Russia, Nigeria or South Africa. Studios planning a Christmas push need to look at each market separately.\n\n Make your game easy to install. A new phone owner on Christmas Day isn't comparing feature lists. A small download, a quick start and a clear store page are what turn a browser into a player.\n\n Plan for January now. Most of the work that pays off on Christmas Day happens before it: store pages, UA timing and featuring. Then make sure the experience in early January keeps those players.\n\n Looking ahead to Christmas 2026 \n\n Will Block Blast! hold on to its lead, or will a new game take its place? Will local favourites keep their markets? We'll be watching the charts on 25 December and will report back in the new year.\n\n See the full details below!\n\n The Road to Barcelona: Raúl Orrego del Río on taking Asphalt Legends across mobile, PC and console \n\n Monetization Masterclass: Gamers want to play on their terms, but are publishers ready to meet them there? \n\n Loading",
+      "published": "2026-12-15",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "Gamesforum",
+      "signals": {
+        "words": 591,
+        "figures": 21,
+        "figures_per_100w": 3.55,
+        "quotes": 4,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 12,
+      "_why": "Holiday download data across 14 markets showing 192k Christmas installs for Block Blast! in Brazil and 279k for Ludo King in India. · **MARKET**",
+      "_reasoning": "Presents specific download data from Christmas Day 2025 across 14 global markets, highlighting Block Blast!'s dominant reach alongside local chart-toppers like Gametion's Ludo King (279k installs). It provides concrete benchmarks for holiday installation spikes and low-friction casual installs.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.pocketgamer.biz/spyke-games-rina-onur-sirinoglu-peak-exit-second-hit",
+      "title": "From a $1.8bn exit to a second hit: Spyke Games CEO Rina Onur Şirinoğlu on starting again",
+      "text": "Spyke Games' co-founder on carrying a $55m seed round, taking money from a rival and why Türkiye's boom is both real and a bubble\n\n By Mariam Ahmad \n\n December 17, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Peak's $1.8bn sale to Zynga made games the career of choice for Türkiye's top graduates.\n\n The pressure of a $55m seed came from the fact that people's livelihoods were on the line, not the money.\n\n Some of today's $50m to $100m rounds are funding games that will last a year at most.\n\n Subscribe on your favourite podcast provider \n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n Spyke Games had no name and no game when investors first came calling. It still raised $55 million, on the strength of Peak Games , the studio Rina Onur Şirinoğlu co-founded and Zynga bought for $1.8 billion in 2020.\n\r\n \"I think it changed the minds of a lot of people and created this paradigm shift where the industry started attracting the talent instead of trying to hunt it,\" Onur Şirinoğlu tells PocketGamer.biz's In the Hot Seat ahead of her all-star panel at Pocket Gamer Connects London in January.\n\n An 18-month flop \n\r\n A track record raised the money, but it certainly did not deliver a hit. Spyke spent 18 months on Royal Riches, a social casino coin looter aimed at Moon Active's Coin Master, and it flopped. She calls it \"a big slap in the face\" and \"a big wake-up call\".\n\r\n The team went back to puzzle games and rebuilt how it works around rapid prototypes, fast tests and \"data over emotion\". \"We couldn't afford to lose another year-and-a-half on another wrong product,\" she says. Tile Busters became its first hit, and Yarn Loop has now given it a second.\n\r\n The weight of $55 million \n\r\n None of that early struggle was made easier by the size of the seed round, though the cash itself was never what worried her.\n\r\n \"I don't think it was the abundance of the money that put the stress on me,\" she says. What did was \"the fact that people had placed so much faith in me and the team that I built\". That meant investors, but even more the staff who left \"cushy careers\" at Peak and Zynga to join.\n\r\n The money also looked bigger on paper than it proved in practice. \"The $55 million was kind of nothing when you found a hit. It goes really quickly.\"\n\n Yarn Loop is estimated to be earning Spyke Games around $9m a month. \n \r\n More capital then came from an unusual place. Moon Active, the company Spyke had tried to beat with Royal Riches, invested $50m. It was a social casino business at the time. It has since moved into puzzle games, which makes it a rival as well as a shareholder.\n\r\n Onur Şirinoğlu says the two companies keep strict walls between them and see almost nothing of each other's products. \"They don't sit on our board, so they have less rights than a typical financial investor,\" she states. Taking money from a bigger games company so early was once frowned on. Now she sees it happening from Türkiye to Vietnam.\n\r\n Are Turkish games studios in a bubble? \n\r\n That flow of money is one reason so many Turkish studios are breaking out at once. The others, she says, are AI, which has cut the time to test an idea from months to days or weeks, and the shift to hybridcasual, which young studios adapted to faster than older ones built on in-app purchases.\n\r\n “The 55 million was kind of nothing when you found a hit. It goes really quickly.” Rina Onur Şirinoğlu \n\n She does not pretend all of it will last. \"Yes, there's true growth, and yes, there is some sort of a bubble,\" she says. Studios with one promising game and a few weeks of data are raising $50m to $100m to scale it. Many of those games will be \"the trend of the day\", around for six months or a year before competitors flood in and the spending fails to pay back.\n\r\n \"I'd have to be stupid\" \n\r\n Those competitors are no longer only Turkish, and she does not hide what she thinks of the challenge from Vietnam and China. \"If I weren't scared, then I'd have to be stupid.\"\n\r\n Turkish studios once prided themselves on polish and execution, but AI has taken that edge away. \"Now everybody's games can look as polished as Peak's games or Spyke's games,\" she says. \"And it's very cheap and it's very fast.\" Vietnamese studios are already matching their Turkish counterparts, and she welcomes it. \"Tough competition is good. It drives everybody forward.\"\n\n Spyke Games' Rina Onur Şirinoğlu, Agave Games' Alper Öner and Heron Games' Ömer Atagül will take part in a PGC London panel on January 18th and 19th, hosted by Arcadia Gaming Partners' Akin Babayigit. \n \r\n The same tools cut the other way. Where Spyke uses AI to test ideas it would not have risked before, she says others use it to copy and clone, leaving confusion over who owns what. It has, in her words, “created a bloodbath of competition”.\n\r\n “Everybody can get lucky once. But how do you make it a repeatable business? How do you create good companies, not just good games?” Rina Onur Şirinoğlu \n\n China is a different matter. The games are no better, she says, but Chinese companies chase a promising one \"like there's no tomorrow\" and will not settle for second place.\n\r\n From the outside, the spending makes no financial sense. \"Simple arithmetic doesn't explain why somebody would invest or grow a certain product the way they are,\" she says. Her guess is that the aim is to own a market and its players for the games that come later.\n\r\n So the question she is taking to London is not about the next hit. \"Everybody can get lucky once,\" states Onur Şirinoğlu. \"But how do you make it a repeatable business? How do you create good companies, not just good games?\"\n\r\n You can catch Onur Şirinoğlu on the Turkish Power panel at PGC London, January 18th and 19th. Secure your spot here . \n\n #Podcast \n\n #Türkiye \n\n #Acqisition \n\n #Turkish mobile gaming \n\n #In the Hot Seat \n\n #Zy \n\n Companies\n\n People\n\n Events\n\n Related\n\n Spyke, Agave and Heron founders join Akin Babayigit for Turkish Power Panel at PGC London \n\n \"We need to remain the authors of our culture\": Geogrify's Kate Edwards on AI and the future of games \n\n PG Connects London - just hours left to save up to £150! \n\n PGC London 2027: conference content for the global games industry \n\n Start networking today! MeetToMatch is LIVE for PG Connects London 2027",
+      "published": "2026-12-17",
+      "author": "Mariam Ahmad",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 1104,
+        "figures": 26,
+        "figures_per_100w": 2.36,
+        "quotes": 28,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 17,
+      "_why": "Spyke Games CEO details an 18-month product failure in social casino and their pivot to puzzle and hybrid-casual. · **COMPETITIVE**",
+      "_reasoning": "Offers deep operational insights from Spyke Games' CEO on why their social casino title flopped after 18 months, leading to a strategic pivot toward rapid prototyping in hybrid-casual and puzzle (Tile Busters, Yarn Loop). She also outlines how overfunded Turkish studios struggle to maintain long-term LTV.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal",
+      "title": "AI is helping puzzle specialist MAG take ‘more shots on goal’",
+      "text": "By \n \n Neil Long \n\n / 16th December 2026 \n\n Puzzle specialist MAG says that AI tools have dramatically increased the number of games it can build and test per year.\n\n CEO Daniel Hasselberg said in the puzzle specialist’s 2025/26 annual report that MAG’s ambition is to launch at least one new game per year. That aim will be helped by the increased speed at which the firm can test new puzzle game concepts – some of which are “built almost entirely with AI”.\n\n “Five to six concepts per year used to be a high pace for a company our size,” said Hasselberg. “In the fourth quarter alone, we had six new games in testing, two trivia titles and four word games.”\n\n AI tools have made new games “cheap to build, measure, and evaluate,” he continued. “Most new games will not find an audience. That is why the quantity of qualified attempts we can afford is a key metric for our business.”\n\n “AI is not our advantage alone, given that everyone has the same tools. Our advantage is a platform that takes a validated idea to a feature-complete game quickly, because most of what the early version lacks in order to become a complete game has already been built.”\n\n MAG stated that profits as measured by EBITDA were up 26% to $5.93m (63m SEK), but net sales were down year-on-year to $5.74m (61m SEK). ARPDAU hit an all-time high, increasing by 21% to US 9.0 cents from US 7.5 cents a year ago.\n\n CEO Hasselberg cited lower UA spend as one of the reasons MAG’s daily audience has shrunk a little, though it is generating more cash than ever from its player base.\n\n The puzzle specialist also said that QuizDuel recorded a record year of revenue, and that expanded localisation of Crozzle helped the game return to growth.\n\n MAG is in a stronger cash position than the previous year, with cash and cash equivalents of $8m (85m SEK) and cash flow from operating activities of $5.64m (60m SEK).\n\n The firm also reiterated its financial goal of $47m (500m SEK) in annual revenue and EBIT of $9.4m (100m SEK).\n\n “We will get there by growing the games we already operate and by adding new titles, with varying results along the way according to how much we are able to invest in user acquisition,” added Hasselberg. “We invest as much in user acquisition as we can within the payback rules that protect our future cash flow.”\n\n He added: “The mobile games industry remains highly competitive. Players have more choice than ever. The games that last are the ones that give them clear reason to play every day through a steady stream of new content, engaging live operations and great gameplay. That is what our platform and shared playbook are built for.”",
+      "published": "2026-12-16",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "MobileGamer.biz",
+      "signals": {
+        "words": 466,
+        "figures": 20,
+        "figures_per_100w": 4.29,
+        "quotes": 9,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 18,
+      "_why": "MAG Interactive financial report showing ARPDAU reaching 9.0 cents and Q4 throughput of 6 AI-accelerated puzzle prototypes. · **COMPETITIVE**",
+      "_reasoning": "Presents financial and operational metrics from MAG Interactive's annual report, including EBITDA up 26% to $5.93M and ARPDAU growing 21% to 9.0 cents. It explains their strategic choice to maintain strict UA payback rules while using AI to test six puzzle concepts in Q4.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more",
+      "title": "Data digest: GTA VI vs mobile, November’s top games, Vita Mahjong tops ad charts, Türkiye funding stats, more",
+      "text": "By \n \n Neil Long \n\n / 16th December 2026 \n\n Every Wednesday we break down the latest data, research and financial results into digestible chunks.\n\n Read on for the numbers you need to know about without the fluff.\n\n This column is sponsored by Xsolla , which can help you to create a seamless online store where web purchases can quickly generate new revenue – from launch to beyond. Get started here. \n\n GTA VI didn’t dent mobile playtime, says Moloco \n\n Mobile players weren’t really drawn away from their phones all that much during GTA VI’s launch weekend, says Moloco.\n\n The adtech firm’s data suggests that from the Thursday GTA VI launched to the end of Sunday, estimated time spent in all mobile games across the US, UK, Germany, France and Japan was 0.8% below what the preceding weeks predicted, essentially within the normal range of ±1.1%.\n\n The shooter genre was the only category to see playtime dip below its expected range in the same period.\n\n Moloco suggests that the lower-than-expected dent in mobile playtime was down to the very male GTA player base compared to mobile. It also noted that while PC and console game-makers actively avoided releasing games around GTA VI, mobile release rates remained largely unchanged.\n\n November’s top earners: Roblox, Gossip Harbor, Monopoly Go, more \n\n Roblox was the top earner in November, says Sensor Tower, but second placed Gossip Harbor ran it close with a flurry of effective live ops. Monopoly Go claimed third after crossovers with KPop Demon Hunters and Avengers: Doomsday.\n\n By downloads, Sensor Tower says Free Fire was top again after ‘esports-themed events’ and a Ben 10 collab. The data firm also noted Block Blast’s climbed to second place, Bus Fever Party in the top five and Meowdoku’s rise to eighth spot.\n\n Vita Mahjong ran the most ad creatives by far in November \n\n SocialPeta’s November ad creative charts has Vita Mahjong far out in front on iOS and Android in terms of ad creative variants.\n\n The data firm says Vita Mahjong ran 59k ad creatives on iOS and 98k on Android in November. Fellow Learnings-owned studio Oakever was second in both charts too with Meowdoku (24k creatives on iOS) and Amaze Go (62k creatives on Android).\n\n SocialPeta also spotlighted a huge rise in Android ad creatives for Warline: Sniper Squad (up from 21k to 31k) and a rise in App Store downloads of 54.2% month over month, pushing it into the top 20.\n\n Wuthering Waves hits 120m downloads \n\n Kuro Games said its open world RPG Wuthering Waves has now passed 120m downloads worldwide. It announced the figure as part of its promotion of a major new update that goes live on December 22, which was also showcased at The Game Awards last week (video above).\n\n Türkiye dominates private funding charts \n\n Türkiye took 42% of worldwide private funding for mobile game studios in the last 18 months, says a new blog from InvestGame. That’s more than North America and Asia-Pacific combined, according to funding rounds dated from June 1 2025 to December 9 2026.\n\n Arcadia Gaming Partners, Laton Ventures and E2VC were the top dealmakers, striking 24, 14 and 13 agreements respectively in the last 18 months.\n\n Games took up 36% of the US App Store revenue charts last month \n\n New data platform GetAppNiche says games held 36 of the 100 top grossing places on average in November’s UA App Store charts. That’s up from 34 in October.\n\n The firm also claimed that IAP revenue from games in the US App Store was around $510m in November, way out ahead of the Entertainment category, which was worth $359m in the same period.\n\n Pokémon Go and PUBG Mobile lead November’s growth charts \n\n Sensor Tower’s growth charts for November show Pokémon Go and PUBG Mobile had the biggest month-on-month spikes in revenue and downloads respectively.\n\n Pokémon Go IAP revenue was up 85% month over month in November, adding $30.4m on top of October’s total. The game’s Wild Area on November 14–15 was behind some of the growth, said Sensor Tower, as well as the introduction of a paid Deluxe Pass and a crossover with Duolingo.\n\n By downloads, PUBG Mobile added 11.1m installs month-on-month, up an 181% compared to October’s figures, thanks to the addition of the ‘light’ SKU.",
+      "published": "2026-12-16",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "MobileGamer.biz",
+      "signals": {
+        "words": 706,
+        "figures": 39,
+        "figures_per_100w": 5.52,
+        "quotes": 0,
+        "promo_markers": 0,
+        "pr_phrases": 1
+      },
+      "_idx": 22,
+      "_why": "Specific benchmarks including Vita Mahjong running 157k ad creatives and Pokémon Go gaining $30.4M MoM. · **MARKET**",
+      "_reasoning": "Packed with hard numbers, including Moloco data on GTA VI's negligible impact on mobile playtime, Pokémon Go's $30.4M revenue spike from its Wild Area event, and SocialPeta ad creative volumes showing Vita Mahjong leading with 157k ad variants in November. It provides immediate market benchmarks across casual titles and UA creative scale.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market",
+      "title": "The rise of merge-2 and what's driving competition in the $2.7bn market",
+      "text": "Gradient Universe's Oxana Fomina examines the changing competitive landscape of merge-2 and what it takes to achieve sustainable growth\n\n By Guest Author \n\n December 15, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Merge-2 revenue grew by 81% year-on-year to $2.7bn in the first 11 months of 2026.\n\n Gossip Harbor generated $1.09bn, accounting for 41% of the subgenre's revenue.\n\n Nine new games entered the top 20 in 2026, but competition for leading positions is intense.\n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n Oxana Fomina is founder at Gradient Universe . \n\r\n In the first article in this series, “The mobile games market in 2026: Why puzzle is growing while the market declines” , I examined the redistribution of revenue across genres and the psychological motives that may be driving the growth of merge-2 and sort.\n\r\n In this second article, I move from the broader market to the economics of individual products and their audiences' behaviour.\n\r\n In the first 11 months of 2026, merge-2 generated $2.7 billion, 81% more than in the same period of 2025. Yet the subgenre’s growth has been accompanied by former leaders losing ground, new games scaling rapidly and portfolio-driven publishers strengthening their positions.\n\r\n 1. Market growth does not guarantee product growth \n\r\n Comparing January–November 2024 with the same period in 2026, the market grew 3.5-fold. Of the 20 games in the 2024 top 20, only eight remained in the top 20 in 2026.\n\n Notably, revenue concentration has declined slightly, while download concentration has increased substantially. Leading games account for a growing share of installs.\n\r\n This does not indicate higher user acquisition costs, but it does show how the distribution of new installs within the subgenre has changed.\n\r\n 2. Competition: from individual hits to portfolio \n\r\n The shift in market leadership shows how quickly a competitive position can change, even for a successful product. Travel Town led the market in 2024, lost first place to Gossip Harbor in 2025, and fell to third in 2026. In 11 months, Gossip Harbor generated $1.09 billion, more than the next six games combined. Its market share grew from 22% to 41%.\n\n Meanwhile, the middle of the rankings is growing faster than the very top. The share of the three highest-grossing games moved from 64% in 2024 to 68% in 2025 and 59% in 2026. Tasty Travels climbed from 19th to second place, while Mystery Town and Flambé entered the top eight. Past success no longer guarantees a leading position.\n\r\n Publishers: concentration remains high, but the leaders are changing. Microfun accounts for 51.7% of Merge-2 revenue. Over two years, Century Games increased its share from 0.4% to 12.9%, while Moon Active and Metacore saw their combined share fall from 44% to 12%.\n\r\n Different themes, meta systems and emotional experiences can broaden reach even when products share the same core mechanic, provided that they appeal to different player motives. \n\n The most telling trend is the rise of portfolios. Microfun, Century Games and Happibits increased their combined share from 40% to 71%. At the same time, the number of publishers generating at least $1 million in revenue rose from 29 to 55, while the number of companies represented in the top 20 fell from 18 to 13.\n\r\n This combination means that more commercially significant players are entering the market, but leading positions are increasingly held by companies with several strong products. A portfolio strategy does not, however, guarantee growth for every game. Within Microfun’s portfolio, Seaside Escape is losing revenue while Gossip Harbor and Flambé are growing.\n\r\n A detailed portfolio analysis needs to distinguish between growth in new audiences, the redistribution of attention across a company’s own products and potential cannibalisation. Cannibalisation cannot be established from market revenue figures alone; it requires data on audience overlap, install sources, and player behaviour. Assess a portfolio not by the number of games launched, but by each game’s ability to create incremental value for the company.\n\r\n Different themes, meta systems and emotional experiences can broaden reach even when products share the same core mechanic, provided that they appeal to different player motives.\n\r\n 3. New games and the rising cost of competitive positioning \n\r\n In 2026, nine new entrants made the top 20, compared with five in 2025. Six launched globally in 2026, and two more in late 2025. Only merge Restyle reached the top 20 for the first time several years after launch. New entrants account for 8.9% of the subgenre’s revenue and 21% of its revenue growth.\n\r\n Hollywood Merge, which launched on 27 February 2026, reached ninth place by early December, with more than $70M in revenue. Family Farm Merge and Just Desserts made the top 20 less than eight months after their global launches. Yet none of the nine new entrants reached the top eight. Rapid scaling and establishing a lasting position among the leaders remain distinct challenges.\n\r\n This does not mean that high revenue per download automatically translates into better unit economics. \n\n Entry thresholds are rising faster than the market. The revenue needed to rank 20th roughly doubled each year: from $2–3 million in 2024 to $4–5 million in 2025 and around $9 million in the first 11 months of 2026. The threshold for tenth place nearly quadrupled, from about $10 million to more than $35 million. Even revenue growth does not guarantee a higher rank: Hello Kitty My Dream Store almost doubled its revenue (+96%) but slipped in the rankings relative to the preceding 11-month comparison window.\n\r\n Assessing a product’s competitiveness requires more than looking at its own positive performance. Its rate of growth relative to competitors matters. Calculating revenue thresholds for individual ranking positions helps inform scaling scenarios, but it does not provide a universal forecast of next year's requirements.\n\r\n Two routes to commercial scale. The analysis of the nine new entrants reveals two models. Seven games reached the top rankings through relatively high download volumes, with revenue per download of $1.4–3.7. Merge Teahouse and Fat Goose Food Street, both launched globally in January 2026, reached the top 20 with fewer installs and revenue per download of $12 and $6.5, respectively.\n\r\n This does not mean that high revenue per download automatically translates into better unit economics: the metric includes purchases by previously acquired players and does not account for UA costs. However, these differences provide a basis for investigating how combinations of audience characteristics, game economy, meta systems and purchase contexts support different scaling models.\n\r\n When evaluating new games in detail, I distinguish between product age, post-launch growth rate, active audience, and monetisation. Cumulative revenue, viewed without these factors, can conceal both a new product’s potential and early signs of slowing growth.\n\r\n 4. Active audience is the main driver of growth \n\r\n Growing games add daily players and earn more from each of them. Declining games lose both players and revenue per player. The biggest declining titles still keep the most loyal audiences in the genre. What they lack is new players.\n\r\n I compared 22 games that earned at least $5M in 2026 or in the previous period and at least $1M in that previous period. Ten of them grew and twelve lost revenue.\n\n The relationship between revenue growth and DAU growth across these 22 games is very strong. In the typical growing game, the daily audience more than doubled (+115%), and each player brought in 26% more. In the typical declining game, the audience shrank by 27% and revenue per player fell by 14%. Declining games are losing on both counts. \n\r\n Regular engagement is present in both groups, but declining games attract fewer installs relative to their active audience. In Merge Mansion, average daily active users represent 53% of the monthly audience; the figure is 45% for both Seaside Escape and Love & Pies, and 40% for Travel Town.\n\r\n These ratios are higher than those of the growth leader, Gossip Harbor (35%). A high DAU/MAU ratio is consistent with a loyal, mature core audience, but does not measure cohort retention. Declining games have a lower install intensity relative to DAU: six downloads per daily active user over the year, compared with 16 for growing games.\n\r\n Travel Town’s trajectory reversed during the year. Its average audience over 11 months remained largely unchanged, but this masks growth followed by decline its daily audience peaked in January and had fallen by about a third by November. Over ten months, the game lost a third of its audience, while revenue per player also fell by 13%.\n\r\n Four of the five fastest-growing games belong to publishers with several titles in the top 20: Microfun, Century Games, and Happibits. \n\n Acquisition alone is not enough. Merge Mansion increased downloads by 47%, yet its daily active audience fell by 26%: the influx of installs did not offset the shrinking active player base. Revenue per player increased by 19%, which may reflect a change in audience composition.\n\r\n Tasty Travels illustrates the other side of scaling: its audience grew fivefold, but revenue per player fell from $0.52 to $0.45. Merge Prison increased its audience by 27%, but revenue per player fell from $0.38 to $0.22, and total revenue declined by 27%.\n\r\n Age is a risk factor, not an inevitable cause of decline. The largest declines were in games launched in 2020–2022. Yet Gossip Harbor and Merge Cooking, from the same generation of products, are growing by 74% and 85%, respectively, as they continue to expand their audiences by almost 60% a year.\n\r\n A portfolio can help, but it can also create challenges. Four of the five fastest-growing games belong to publishers with several titles in the top 20: Microfun, Century Games, and Happibits. At the same time, Seaside Escape is declining within Microfun’s portfolio while Gossip Harbor and Flambé are growing. The publisher’s second and third games may be drawing players away from its first.\n\r\n 5. From rapid scaling to sustainable player behaviour \n\r\n For new games, daily active users represent 10–24% of the monthly audience, compared with 35–53% for mature games. This is a signal to investigate cohort retention, not a standalone predictor of future ranking positions.\n\n Approximately nine months after its global launch, Hollywood Merge surpassed 1M daily active users, matching Merge Cooking. Only Gossip Harbor, Tasty Travels and Travel Town have larger daily audiences. However, scale during a period of rapid growth is not sufficient to establish a product’s long-term sustainability.\n\r\n Merge Teahouse earns roughly eight times more per daily active user than the market leader, with an audience of under 50K. Early signs of a reversal are already visible: Haunted Merge has lost around 45% of its daily audience since its July peak, while Merge Cruise's daily audience fell by about 80% over the year.\n\r\n At the intersection of behavioural analytics, psychology, and product design, growth opportunities can emerge that financial metrics alone don't reveal. \n\n Product age is not the only factor shaping regular player behaviour. Merge Teahouse and Hotel Legacy launched globally almost simultaneously, on 13 and 14 January 2026, respectively. In November, their DAU/MAU ratios were around 20% and around 10%, a roughly twofold difference. Despite being at comparable stages of their product lifecycles, they exhibit substantially different engagement patterns.\n\r\n Understanding the reasons requires examining not only the scale and sources of acquisition, but also the architecture of the player experience: the motives a product activates, how quickly accumulated progress becomes meaningful to players, the goals that give them reasons to return, and how those reasons evolve as they progress.\n\r\n At the intersection of behavioural analytics, psychology, and product design, growth opportunities can emerge that financial metrics alone don't reveal.\n\r\n 6. Monetisation and live ops as part of a unified player experience \n\r\n In the first article, I explored the hypothesis that players increasingly value experiences that help restore a sense of control and predictability. Merge-2 combines two time horizons: the immediate, visible outcome of each action and the accumulation of value between sessions. This supports the psychological need for competence and different player motives as players progress.\n\r\n An energy purchase in merge-2 may look identical in transactional data while serving different psychological functions. One player wants to continue a relaxing session, another wants to complete an item chain, and a third wants to unlock the next chapter of the story. The same resource does not necessarily represent the same perceived value.\n\r\n Copying a successful event or offer reproduces its form but not necessarily its psychological value. \n\n Live ops broadens the range of player motives by introducing novelty, anticipation, competition, and a sense of achievement. Intensity, however, is not a basic psychological need; it is an emotional mode of engagement. For a player seeking calm and control, a dense calendar of overlapping events and timers may conflict with their original motivation. For another segment, the additional challenge is valuable in its own right.\n\r\n A high revenue uplift during an event does not necessarily indicate sustainable growth. Some spending may simply shift from future periods into the current one. Evaluating the impact requires examining post-event behaviour: return patterns, repeat purchases, changes in retention and cohort LTV. Establishing causality requires comparable cohorts or a controlled experiment.\n\r\n Copying a successful event or offer reproduces its form but not necessarily its psychological value. Alignment between Core, Meta, live ops, and monetisation is therefore an important area for identifying additional growth opportunities for mature products.\n\r\n 7. Key takeaways for studio owners and executives \n\r\n Subgenre growth is not the same as product growth. Planning must account for changes in competitive position, not just a product’s own growth rates. The revenue thresholds for entering and maintaining a ranking position evolve with the market.\n\r\n The active audience must be managed as a distinct growth driver. A high DAU/MAU ratio does not compensate for a shrinking active player base. Separating acquisition, early retention, reactivation and churn helps identify the source of the problem more precisely.\n\r\n A portfolio must create incremental value. The success of several games from the same publisher does not rule out competition for the same audience. \n\n Scaling and monetisation require different strategies. New entrants show different combinations of reach and revenue per download. Evaluate these through geographic mix, cohort LTV, acquisition costs, and retention potential.\n\r\n A portfolio must create incremental value. The success of several games from the same publisher does not rule out competition for the same audience. Differentiating player experiences and motivational segments is essential.\n\r\n Live ops and monetisation should reinforce the product's psychological value. Short-term revenue growth must be evaluated alongside subsequent player behaviour. A detailed analysis of the relationships between Core, Meta, and live ops can reveal growth opportunities not visible in aggregated financial metrics.\n\r\n In the third article, I will examine the evolution of mechanics, shifts in market leadership, publisher strategies, and the lifecycles of hits in the sort subgenre. When comparing equivalent periods in 2024 and 2026, sort grew ninefold, yet only one of the 20 leading games in 2024 remained in the 2026 top 20. I will pay particular attention to the differences in the economics of games built on similar mechanics, and to the role of emotional dynamics, difficulty, meta systems and live ops in creating long-term product value.\n\r\n I would be delighted to discuss the transformation of the mobile games market, changes in player motivation, and new opportunities for product growth with you at Pocket Gamer Connects London on 18–19 January 2027, where I will be speaking. I look forward to exchanging perspectives, discussing the challenges game companies face, sharing my research, and answering your questions.\n\n #Genre Analysis \n\n #Merge \n\n Companies\n\n People\n\n Related\n\n The mobile games market in 2026: Why puzzle is growing while the market declines \n\n How to keep players loyal, playing, and paying in a crowded market | Podcast \n\n Five lessons from Dice Dreams' successful growth strategy \n\n Why diversified revenue streams are the key to maximising monetisation \n\n Game Analysis: How Supercell sparked a Brawl Stars resurgence",
+      "published": "2026-12-15",
+      "author": "Guest Author",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 2620,
+        "figures": 152,
+        "figures_per_100w": 5.8,
+        "quotes": 5,
+        "promo_markers": 0,
+        "pr_phrases": 2
+      },
+      "_idx": 40,
+      "_why": "Detailed market share figures and DAU-to-install intensity metrics for top merge-2 titles including Gossip Harbor and Merge Mansion. · **TACTIC**",
+      "_reasoning": "This piece provides granular market share data and specific operating metrics for the merge-2 puzzle subgenre, highlighting Gossip Harbor's revenue dominance and download-to-DAU intensity ratios. For a casual and puzzle operator, these comparative metrics offer actionable benchmarks for evaluating retention and acquisition efficiency against subgenre leaders.",
+      "_score": 8.0
+    }
+  ],
+  "data": {
+    "segments": {
+      "2": {
+        "publishable": true,
+        "stance": "NEUTRAL_REPORTING",
+        "headline": "NCSoft רוכשת 70% מפלטפורמת Rewarded UA בשם Scrambly",
+        "key_points": [
+          "NCSoft רוכשת 70% מפלטפורמת Rewarded UA האיטלקית Scrambly תמורת 126 מיליון דולר באמצעות חברת הבת VeroPlay, כשהסגירה צפויה בינואר 2027.",
+          "זהו הניסיון השני של NCSoft בתחום תוך פחות משנה, לאחר שרכשה 70% מ-JustPlay הגרמנית ב-205 מיליון דולר, ובסך הכל 331 מיליון דולר בפלטפורמות תגמול.",
+          "הכנסות Scrambly צפויות לזנק מ-26 מיליון דולר ב-2025 ל-83 מיליון דולר ב-2026, והרווח התפעולי מ-2.7 מיליון דולר ל-18 מיליון דולר.",
+          "Scrambly מתמקדת במונטיזציית IAP ובמשחקי צד שלישי, בעוד JustPlay מתמקדת בפרסומות IAA ובמשחקים פנימיים של החברה."
+        ],
+        "caution": "הנתונים של Scrambly לשנת 2026 הם תחזית בלבד, והעסקה צפויה להיסגר רק בינואר 2027.",
+        "takeaway": "מומלץ לבחון האם שחקנים המגיעים מערוצי Rewarded UA ממוקדי IAP מציגים LTV ושימור גבוהים יותר מאשר בערוצי תגמול קלאסיים מבוססי פרסומות.",
+        "hook": "שחקניות ענק לא רק קונות חברות משחקים כדי לגדול, הן קונות את ערוצי ה-UA שדרכם שאר השוק מנסה להשיג משתמשים משלמים.",
+        "insights": [
+          "במקום להילחם על ה-CPI העולה ברשתות הפרסום המסורתיות, NCSoft בונה flywheel סגור שבו היא גובה עמלה מרכישות ה-UA של המתחרים שלה.",
+          "ההפרדה בין JustPlay שמבוססת על IAA לבין Scrambly שממוקדת ב-IAP מאפשרת ל-NCSoft לכסות את כל ספקטרום המונטיזציה של השחקנים.",
+          "רכישת פלטפורמה שמביאה שחקני IAP למפתחי צד שלישי מעלה חשש לניגוד עניינים: NCSoft תוכל לראות איזה מפתחים משיגים את הרווחים הגבוהים ביותר ולנצל את הדאטה עבור המשחקים שלה.",
+          "הנושא מתחבר במישרין לדיון קודם על ערוצי Rewarded UA כחלופה להתייקרות ה-CPI, שבו הדגשנו שחובה לבדוק את איכות השחקנים והשימור ולא רק את נפח ההורדות."
+        ],
+        "debate": "האם ערוצי Rewarded UA שמבוססים על תגמול IAP מסוגלים להביא שחקנים משלמים איכותיים לאורך זמן, או שמדובר בשחקנים שנוטשים ברגע שהתגמול החיצוני מסתיים.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "NCSoft שמה 126 מיליון דולר על 70% מפלטפורמת Rewarded UA בשם Scrambly, פחות משנה אחרי שקנתה את JustPlay ב-205 מיליון."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "331 מיליון דולר על ערוצי תגמול תוך כמה חודשים? זה מהלך שמשנה את הזווית. בזמן שכולנו מנסים להבין איך להוריד את ה-CPI, ענקית קוריאנית פשוט קונה את הצינור שדרכו כולנו קונים משתמשים."
+          },
+          {
+            "speaker": "Dana",
+            "text": "העסקה מבוצעת דרך חברת הבת VeroPlay והסגירה צפויה בינואר 2027. Scrambly האיטלקית מציגה צמיחה מרשימה: מהכנסות של 26 מיליון דולר ב-2025 לתחזית של 83 מיליון ב-2026, עם זינוק ברווח התפעולי מ-2.7 מיליון ל-18 מיליון."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הרווח התפעולי של Scrambly קופץ כמעט פי שבעה. אבל מה שמעניין פה זה ההבדל בין שתי הרכישות: JustPlay התמקדה במשחקים פנימיים ובמונטיזציית פרסומות, בעוד Scrambly מביאה שחקנים למפתחי צד שלישי וממוקדת ברכישות בתוך האפליקציה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "המנכ״ל של VeroPlay הסביר שהמהלך הזה משלים אותם. המשמעות היא שסטודיו קז׳ואל שמריץ משחק פאזל עם אירועי LiveOps ישלם ל-NCSoft על ה-UA שלו. NCSoft הופכת מלקוחה של ערוצי רכש לבעלת הבית של הפלטפורמה."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה יוצר ניגוד עניינים מובהק. אם אני סטודיו שמפתח משחק סורט או משחק מיומנות בכסף אמיתי ומשלם ל-Scrambly על משתמשים משלמים, NCSoft רואה בדיוק איזה קמפיינים מביאים את ה-ROAS הכי גבוה. הדאטה הזאת שווה זהב."
+          },
+          {
+            "speaker": "Dana",
+            "text": "החברה מנסה לכסות את כל הספקטרום. JustPlay מביאה שחקני IAA שמוכנים לצפות בפרסומות, ו-Scrambly מביאה שחקני רכישות בתוך האפליקציה שמשלימים משימות ומשלמים. ועכשיו הם מתכננים לקחת את המודל הזה גם לשווקים באסיה."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אנחנו דיברנו על השימוש ב-Rewarded UA כחלופה להתייקרות ה-CPI. האזהרה המרכזית הייתה שחובה לבדוק איכות ולא רק כמויות. הרי שחקן שנכנס כדי לקבל תגמול חיצוני על רכישה עשוי לעזוב ברגע שהבונוס נגמר."
+          },
+          {
+            "speaker": "Dana",
+            "text": "אבל כאן ההבטחה של Scrambly היא שונה: הם מתמרצים שחקנים לבצע רכישות בתוך המשחק. אם שחקן ביצע רכישות בתוך האפליקציה במשחק פאזל כדי לקבל נקודות בפלטפורמה, הוא כבר הראה נכונות לשלם. השאלה היא אם ה-LTV שלו ביום 30 או 60 מחזיק."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "לדעתי, שחקן שמחפש תגמול חיצוני יתקשה להפוך לשחקן אורגני ארוך טווח. אם הייתי מנהל כעת סטודיו להיבריד-קז׳ואל, הייתי בוחן מקרוב את נתוני השימור של קוהורטים מ-Scrambly מול רשתות קלאסיות, ולא נסחף אחרי ההייפ."
+          },
+          {
+            "speaker": "Dana",
+            "text": "NCSoft כבר השקיעה מעל 435 מיליון דולר ברכישות קז׳ואל ופלטפורמות תוך זמן קצר, ורבע מההכנסות שלה ברבעון השלישי הגיעו ממובייל קז׳ואל. השאלה היא כמה מרחק יישאר לסטודיואים עצמאיים שלא מחזיקים בפלטפורמת רכש משלהם."
+          }
+        ],
+        "model": "gemini-3.5-flash",
+        "problems": [],
+        "status": "written"
+      },
+      "0": {
+        "publishable": true,
+        "stance": "NEUTRAL_REPORTING",
+        "headline": "שמונת אירועי ה-LiveOps הרווחיים ביותר ב-2026",
+        "key_points": [
+          "אירוע Porky's Cafe ב-Monopoly GO רשם זינוק של 45.2% בהכנסות עקב ניצול קלפים כפולים כמצרכים למתכונים",
+          "אירוע האלבום ב-Clash Royale הניב 39.5% גידול בהכנסות על ידי המרת חלקים כפולים לנקודות שמבטיחות חלק חסר",
+          "אירוע Lost Explorers ב-Coin Master שילב מנגנוני שותפים וסריקה מ-Gardenscapes והביא לזינוק של 38.4% בהכנסות",
+          "אירוע Royal Cup ב-Royal Match הניב 34.7% גידול על ידי טורניר מרובה שלבים שהותאם לעונת מונדיאל 2026",
+          "אירוע Richard's Journey ב-Royal Kingdom שילב מיני-גיימס מהפרסומות בתוך המשחק והביא לזינוק של 28.7% בהרצה הראשונה"
+        ],
+        "caution": "הנתונים מבוססים על הערכות AppMagic בריצה הראשונה בלבד, והצלחת אירוע בודד אינה מבטיחה היקלטות לטווח ארוך ברוטציה חודשית.",
+        "takeaway": "יש לבחון המרה של משאבים עודפים או קלפים כפולים במטפייפ ללולאות איסוף נפרדות, ולשלב מכניקות שותפים עם אלמנט חברתי.",
+        "hook": "הפתעה מאירועי ה-LiveOps הגדולים של 2026: המנוע החזק ביותר לגידול בהכנסות הוא לא פיצ'ר חדש, אלא מציאת שימוש למשאבים שחקנים כבר אגרו.",
+        "insights": [
+          "מיחזור עודפי משאבים (מכניקת resource sink) הופך אכזבה ממוצר כפול לדחף צריכה מחודש שמרוקן יתרות ומאלץ רכישות IAP.",
+          "חיבור של שתי מכניקות מוכחות ממוצרים שונים מייצר חוויה רעננה במינימום סיכון פיתוח ובפרופיל סיכון נמוך.",
+          "שינוי הדינמיקה בתוך השלב עצמו, כמו טיימר או מד מול יריב בזמן אמת, מגביר את ה-loss aversion ומאיץ שריפת בוסטרים.",
+          "שילוב מיני-גיימס מפרסומות UA בלולאת ההתקדמות מוריד חיכוך לשחקנים חדשים ומנצל נכסים קיימים בעלויות פיתוח אפסיות."
+        ],
+        "debate": "האם עדיף למקד משאבים בפיתוח אירועי איסוף ומיחזור משאבים פסיביים, או במנגנונים שמשנים אקטיבית את משחקיות הליבה ומעלים את הלחץ בתוך השלב?",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "ההפתעה הגדולה מנתוני ה-LiveOps של 2026 היא שמנוע הצמיחה הכי חזק בהכנסות הוא לא מכניקה חדשה, אלא מציאת שימוש למשאבים ששחקנים כבר אגרו."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "את מתכוונת ל-Monopoly GO? לפי הנתונים של AppMagic, אירוע Porky's Cafe הניב זינוק של 45.2% בהכנסות בריצה הראשונה שלו."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לגמרי, הם לקחו את הקלפים הכפולים שחקנים שנאו לקבל, והפכו אותם למוצרים במתכונים שמחלקים קוביות ובוסטרים."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה מהלך פסיכולוגי גאוני: קלף כפול הופך מאכזבה למשאב נחשק, ובדרך מרוקן את המלאי ומכריח שחקנים לרוץ לקנות עוד רכישות בתוך האפליקציה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "גם Clash Royale עשו משהו דומה: אירוע האלבום שלהם רשם 39.5% גידול בהכנסות על ידי המרת חלקי פאזל כפולים לנקודות שמבטיחות חלק חסר."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הלקח הראשוני לכל מנהל מוצר בקז'ואל הוא לא לבנות מנגנון חדש מאפס, אלא לחפש איפה יש עודפים באקונומי ולהפוך אותם לזהב."
+          },
+          {
+            "speaker": "Dana",
+            "text": "תופעה מעניינת נוספת היא הלחם של מכניקות מוכחות. Coin Master השיקו את Lost Explorers והשיגו 38.4% זינוק בהכנסות."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "איזה מכניקות הם חיברו שם?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "הם לקחו את אירועי השותפים של Monopoly GO וחיברו אותם לחקירה הליניארית של Gardenscapes. בריצה השנייה זה עדיין הניב 35.0%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה מייצר לחץ חברתי חזק. כשאתה רואה את השותף שלך תורם יותר, אתה לא רוצה להיות הטרמפיסט של הקבוצה. הירכוש החברתי הזה עובד מצוין בשימור."
+          },
+          {
+            "speaker": "Dana",
+            "text": "גזרת הטורנירים גם סיפקה מספרים יפים: Royal Match הריצו את Royal Cup בזמן מונדיאל 2026 והגיעו ל-34.7% גידול."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "תזמון עונתי מושלם. טורניר מרובה שלבים עם נבחרות לפי גיאולוקציה הופך כל ניצחון בודד להרבה יותר משמעותי."
+          },
+          {
+            "speaker": "Dana",
+            "text": "ואותם מפתחים ב-Royal Kingdom הביאו 28.7% זינוק עם Richard's Journey, שבו לקחו את ה-mini games מהפרסומות והפכו אותם למסלול התקדמות פנימי."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה פותר את הבעיה הקלאסית של דיסאוריינטציה בין הקריאייטיב ב-UA למשחק עצמו. הריווח בין השלבים גדל בהדרגה מ-1 ל-196 שלבים."
+          },
+          {
+            "speaker": "Dana",
+            "text": "זה גם חוסך בעלויות פיתוח, כי הנכסים של המיני-גיימס כבר יוצרו ממילא עבור צוות השיווק."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "השאלה היא מה עובד יותר טוב לאורך זמן: אירועי איסוף שקטים כמו אלבומים, או מנגנונים שמשנים את משחקיות הליבה כמו Champions Clash?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "ב-Champions Clash של Royal Match הציגו את הניקוד של היריב בזמן אמת בתוך השלב עצמו, והגיעו ל-24.7% גידול."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה משנה לגמרי את קבלת ההחלטות של השחקן. הלחץ של הטיימר והצפייה ביריב מעלים את ה-loss aversion ומביאים לשריפה מואצת של בוסטרים."
+          },
+          {
+            "speaker": "Dana",
+            "text": "גם Toon Blast הציגו מנגנון דומה עם B.E.A.M. שעזר להם להציג צמיחה של 4% בשוק דועך. אם אתה לא נכנס 24 שעות, האפקט נעלם."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אירועים שמשנים את הליבה מייצרים שחיקה מהירה יותר. אם תלחץ על השחקן בכל שלב, הוא פשוט ינטוש."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לכן התדירות קריטית. Township הריצו את Frozen Fortune, שהביא 24.9% בריצה הראשונה ו-33.1% בשנייה, והכניסו אותו לרוטציה של כל 3 עד 6 שבועות."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "גם Groove Street ב-Modern Community הביא 22.1% מאירוע win-streak של 7 שלבים בלבד."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לדעתי המפתח שם הוא סגמנטציה: שחקן קז'ואל קל צריך 7 שלבים בשביל להתקדם, ושחקן כבד צריך 20."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "בסוף, השיעור הכי חשוב כאן הוא לפרק את המכניקה ולהבין את האקונומי שלך לפני שמעתיקים, כי העתקה עיוורת בלי להתאים את מחירי התגמולים תפגע במרווחים."
+          }
+        ],
+        "model": "gemini-3.5-flash",
+        "problems": [],
+        "status": "written"
+      },
+      "1": {
+        "publishable": true,
+        "stance": "COMPANY_CLAIMS",
+        "headline": "כיצד מונטיזציית פרסומות אגרסיבית פוגעת בשימור שחקנים בטווח הארוך",
+        "key_points": [
+          "פרסומות פולשניות ומציקות אחראיות ל-52% מנטישת השחקנים במשחקים לפי נתוני המחקר.",
+          "מעבר לתבנית פרסום אגרסיבית העלה את ה-eCPM ב-22%, אך הגדיל את זמן הפרסומות בסשן ב-35% והוביל לירידה של 14% בשימור D30 תוך 6 שבועות.",
+          "העלאת תדירות פרסומות מעברון לכלל השחקנים הובילה לנפילה של 20% ב-DAU כעבור 6 שבועות ולשחיקת LTV אל מתחת ל-CPI.",
+          "שילוב פרסומות מתגמלות בהקשר נכון במשחק מעלה את אחוז ההסכמה (opt-in) מ-30% ל-60%.",
+          "נתוני מדיאציה מראים כי זמן הסגירה החציוני של פרסומות נע בין 17 ל-37 שניות בהתאם לרשת הפרסום."
+        ],
+        "caution": "הנתונים מתבססים על ניתוח מקרי בוחן ספציפיים ופעילות ייעוץ פרטית, ואינם מהווים סקר רוחבי מבוקר על כלל קטגוריות המשחקים בשוק.",
+        "takeaway": "יש לבדוק במערכת המדיאציה את מדד זמן הסגירה (time to close) של פרסומות לפי רשת ולבחון כל שינוי מונטיזציה לפי שימור D30 ולא רק לפי eCPM בשבוע הראשון.",
+        "hook": "השינוי במונטיזציה שנראה מעולה בדאשבורד בשבועות הראשונים עלול למחוק 20% מה-DAU ולהביא את ה-LTV מתחת ל-CPI כעבור חודש וחצי.",
+        "insights": [
+          "המנגנון המרכזי הוא עיכוב בדיווח הפגיעה: שחקנים אינם נוטשים לאחר פרסומת מציקה אחת, אלא חווים שחיקה מצטברת לאורך עשרות סשנים עד לנטישה שקטה.",
+          "צוותי מונטיזציה שמודדים eCPM שבועי חוגגים ניצחונות טקטיים, אך מחלקת ה-UA משלמת את המחיר כשה-ROAS מתרסק ב-D30 והמשתמשים ששולמו עבורם נעלמים.",
+          "במשחקי קז'ואל והיבריד-קז'ואל, זמן סגירה ארוך (time to close) של פרסומת פוגע בחוויית המשתמש באופן זהה להעלאת תדירות ההצגה.",
+          "הנתונים מחזקים את המגמה מפרקים קודמים על צורך בהפחתת נקודות חיכוך בלולאת הליבה והתאמת אירועי מונטיזציה להתנהגות השחקן."
+        ],
+        "debate": "האם נכון לעכב לחלוטין פרסומות מעברון ב-D0 כדי להגן על השימור לטווח ארוך, או שהפסד ההכנסות המיידי גבוה מדי עבור משחקי היבריד-קז'ואל שזקוקים להחזר UA מהיר.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "השינוי במונטיזציה שנראה מעולה בדאשבורד בשבועות הראשונים עלול למחוק 20% מה-DAU ולהביא את ה-LTV מתחת ל-CPI כעבור חודש וחצי."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "עשרים אחוז פחות משתמשים יומיים זו פציעה קשה. אבל ברוב החברות, צוות המונטיזציה רואה קפיצה ב-eCPM וחוגג בלי לחבר את זה לנטישה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "בדיוק על זה נכתב המאמר ב-Gamesforum. נתונים שהוצגו שם מראים שפרסומות פולשניות אחראיות ל-52% מנטישת השחקנים, אבל הנזק מגיע באיחור ניכר."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "איחור של כמה זמן? כי אם ה-eCPM עולה מיד, קשה לשכנע מנהל מוצר שהירידה בשימור כעבור חודש קשורה לתדירות המעברון."
+          },
+          {
+            "speaker": "Dana",
+            "text": "הכתבה מציגה מקרה שבו חברה העלתה תדירות מעברון לכלל השחקנים: ההכנסות נראו יציבות במשך 3 שבועות, ורק בשבוע 6 התגלתה הנפילה של 20% ב-DAU."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה הגיוני. שחקן לא פורש אחרי פרסומת מעצבנת אחת. הסבלנות שלו נשחקת לאט לאורך עשרות סשנים עד שהוא פשוט לא חוזר."
+          },
+          {
+            "speaker": "Dana",
+            "text": "ומקרה שני מראה בעיה עדינה יותר: מעבר לתבנית פרסום אגרסיבית שהעלתה את ה-eCPM ב-22%, אבל הגדילה את זמן הפרסומות בסשן ב-35%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "מה שגרם לזמן סגירה ארוך יותר. המשתמשים שילמו בזמן שלהם, וכעבור 6 שבועות השימור ב-D30 ירד ב-14%."
+          },
+          {
+            "speaker": "Dana",
+            "text": "המספרים במדיאציה מראים שזמן הסגירה החציוני לפרסומת נע בין 17 ל-37 שניות בהתאם לרשת הפרסום. הבדל של יותר מכפול עבור אותו מיקום."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זו נקודה קריטית. צוותי מונטיזציה בודקים מילוי ו-eCPM, אבל מפספסים שרשת אחת נותנת איקס דולרים על 15 שניות והשנייה דורשת 35 שניות מאותו שחקן."
+          },
+          {
+            "speaker": "Dana",
+            "text": "ואז צוות ה-UA מנסה להבין למה ה-ROAS ב-D30 מתרסק, בשעה שבדאשבורד המונטיזציה הכל נראה ירוק בשבוע הראשון."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "צוות ה-UA משלם על משתמשים שבסוף נוטשים בגלל חוויית פרסום גרועה. זה מחזיר אותנו לדיון שהיה לנו על הורדת נקודות חיכוך בלולאה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "המאמר מציע גם פתרון חיובי: התאמת פרסומות מתגמלות לקונטקסט. למשל, להציע החייאה או מהלך נוסף בדיוק ברגע כישלון, מה שמעלה את ה-opt-in מ-30% ל-60%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "להציע מעברון מיד אחרי כישלון זה עונש כפול, אבל להציע פרסומת מתגמלת באותו רגע מרגיש כמו עזרה. התזמון משנה את כל התפיסה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "המלצה נוספת היא לעכב לחלוטין פרסומות מעברון ב-D0, למשל עד שלב מתקדם, כדי לא לשחוק שחקנים חדשים."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "כאן אני כבר פחות מסכים. במשחקי היבריד-קז'ואל עם מחזור חיים קצר, עיכוב פרסומות ב-D0 מוחק הכנסה מיידית שקשה מאוד להשלים מאוחר יותר."
+          },
+          {
+            "speaker": "Dana",
+            "text": "אבל אם ההכנסה הראשונית הזו עולה לך ב-14% מהשימור ב-D30, ה-LTV הכולל נפגע. עדיף למגזר את הפרסומות לפי וותק והתנהגות מאשר להעמיס על יום אפס."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "סגמנטציה זה נכון, אבל צריך להיזהר מלהניח שכל סטודיו יכול להרשות לעצמו לחכות ל-D30 כדי לראות החזר על ה-UA."
+          },
+          {
+            "speaker": "Dana",
+            "text": "השורה התחתונה היא שצריך לבדוק במדיאציה את ה-time to close לפי רשת ולא לשפוט שינויי מונטיזציה רק לפי שבוע ראשון של eCPM."
+          }
+        ],
+        "model": "gemini-3.5-flash",
+        "problems": [],
+        "status": "written"
+      }
+    },
+    "plan": {
+      "through_line": "",
+      "angles": {}
+    },
+    "source_alerts": []
+  }
+}
