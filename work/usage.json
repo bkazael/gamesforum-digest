@@ -1,8 +1,6 @@
 {
-  "quota_day": "2026-12-18",
+  "quota_day": "2026-12-19",
   "calls": {
-    "gemini-3.5-flash-lite": 4,
-    "gemini-3.5-flash": 18,
-    "gemini-3.8-flash": 6
+    "gemini-3.8-flash": 5
   }
 }
