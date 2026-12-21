@@ -1,0 +1,228 @@
+{
+  "status": "complete",
+  "date": "2026-12-21",
+  "target": "2026-12-21",
+  "words": 2668,
+  "duration_seconds": 1397,
+  "words_per_minute": 115.2,
+  "models": {
+    "scoring": "gemini-3.5-flash-lite",
+    "creative": "gemini-3.8-flash",
+    "review": "gemini-3.5-flash",
+    "tts": "gemini-2.5-flash-preview-tts"
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "tts_chunks": 5
+  },
+  "calls": {
+    "quota_day": "2026-12-21",
+    "today": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "this_run": {
+      "gemini-2.5-flash-preview-tts": 5
+    },
+    "daily_budget": 16
+  },
+  "voice_retakes": [],
+  "week": [
+    {
+      "date": "2026-12-18",
+      "did": [
+        "selected 8 stories",
+        "wrote 3 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-18",
+        "today": {
+          "gemini-3.5-flash-lite": 4,
+          "gemini-3.5-flash": 18,
+          "gemini-3.8-flash": 6
+        },
+        "this_run": {
+          "gemini-3.5-flash-lite": 4,
+          "gemini-3.5-flash": 18,
+          "gemini-3.8-flash": 6
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "did": [
+        "wrote 3 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-19",
+        "today": {
+          "gemini-3.8-flash": 5
+        },
+        "this_run": {
+          "gemini-3.8-flash": 5
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "did": [
+        "wrote 2 stories",
+        "assembled 8 stories, 5 bridges",
+        "intro",
+        "proofread (3 fixes)",
+        "vowel marks on 14 words"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-20",
+        "today": {
+          "gemini-3.8-flash": 13,
+          "gemini-3.5-flash": 7,
+          "gemini-3.5-flash-lite": 2
+        },
+        "this_run": {
+          "gemini-3.8-flash": 13,
+          "gemini-3.5-flash": 7,
+          "gemini-3.5-flash-lite": 2
+        },
+        "daily_budget": 16
+      }
+    }
+  ],
+  "elapsed_seconds": 452.2,
+  "profile_fingerprint": "29358f79dbd141af4f36909f3e0e1e4d1e2b8fd0aa19ea97b5d13dc7e1704f3a",
+  "editorial": {
+    "passed": true,
+    "published_with_warnings": false,
+    "stories": 8,
+    "dropped": [],
+    "model": "gemini-3.5-flash",
+    "notes": [],
+    "proofread": {
+      "deterministic_fixes": 1,
+      "edits": [
+        {
+          "turn": 8,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "Missing relative pronoun ששחקנים",
+          "applied": true,
+          "before": "לגמרי, הם לקחו את הקלפים הכפולים שחקנים שנאו לקבל, והפכו אותם למוצרים במתכונים שמחלקים קוביות ובוסטרים.",
+          "after": "לגמרי, הם לקחו את הקלפים הכפולים ששחקנים שנאו לקבל, והפכו אותם למוצרים במתכונים שמחלקים קוביות ובוסטרים."
+        },
+        {
+          "turn": 15,
+          "category": "SPELLING",
+          "action": "REPLACE",
+          "reason": "Typo הירכוש instead of הערך",
+          "applied": true,
+          "before": "זה מייצר לחץ חברתי חזק. כשאתה רואה את השותף שלך תורם יותר, אתה לא רוצה להיות הטרמפיסט של הקבוצה. הירכוש החברתי הזה עובד מצוין בשימור.",
+          "after": "זה מייצר לחץ חברתי חזק. כשאתה רואה את השותף שלך תורם יותר, אתה לא רוצה להיות הטרמפיסט של הקבוצה. הערך החברתי הזה עובד מצוין בשימור."
+        },
+        {
+          "turn": 117,
+          "category": "SPELLING",
+          "action": "REPLACE",
+          "reason": "Typo נשת instead of נשתדל",
+          "applied": true,
+          "before": "תודה שהאזנתם לנו. נשת כאן בשבוע הבא.",
+          "after": "תודה שהאזנתם לנו. נשתדל כאן בשבוע הבא."
+        }
+      ],
+      "pronunciation_risks": [
+        "Ben's Weekly Digest",
+        "Porky's Cafe",
+        "Monopoly GO",
+        "NCSoft",
+        "Scrambly",
+        "AppMagic",
+        "Clash Royale",
+        "Coin Master",
+        "Lost Explorers",
+        "Gardenscapes",
+        "Royal Match",
+        "Royal Cup",
+        "Royal Kingdom",
+        "Richard's Journey",
+        "Champions Clash"
+      ],
+      "status": "done",
+      "applied": 3,
+      "refused": 0
+    },
+    "through_line": "",
+    "bridges_used": 5,
+    "writers": [
+      "gemini-3.5-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash"
+    ]
+  },
+  "artifacts": {
+    "episodes/2026-12-21.mp3": "5183b9a88c0d8cda975aaaa02ccea7a240eb782ebcca6f6e6c96479cd6afc66c",
+    "episodes/2026-12-21.json": "49430f58b070d2c8b6155d1fde60e1088e10e3c85eb12a054904423a76f91847",
+    "digests/2026-12-21.md": "01fcddd236022791b3a62459319f1e2efd2a321f700cc6104393e0e1b857678b",
+    "digests/2026-12-21-script.md": "8650df970a40edf729ac6e531d92362a9529b995567abf313649d6be49f2ddba",
+    "feed.xml": "80a544a5f4cee8ab445d17c34bd6054d609f41e4b8eedc1580102192ccc08969"
+  },
+  "sources": [
+    {
+      "title": "Top LiveOps Events of 2026: the 8 that moved revenue most in the biggest casual games",
+      "url": "https://www.gamigion.com/top-liveops-events-of-2026-the-8-that-moved-revenue-most-in-the-biggest-casual-games",
+      "published": "2026-12-17",
+      "score": 9.0
+    },
+    {
+      "title": "Retention Remastered: Why Your Monetization Strategy Might Be Your Best Retention Tool",
+      "url": "https://www.globalgamesforum.com/allarticles/retention-remastered-monetization-strategy-best-retention-tool",
+      "published": "2026-12-16",
+      "score": 8.0
+    },
+    {
+      "title": "NCSoft Buys 70% of Rewarded UA Platform Scrambly for $126M!",
+      "url": "https://www.gamigion.com/ncsoft-buys-70-of-rewarded-ua-platform-scrambly-for-126m",
+      "published": "2026-12-18",
+      "score": 8.0
+    },
+    {
+      "title": "One Game Can't Win Christmas Everywhere",
+      "url": "https://www.globalgamesforum.com/allarticles/one-game-t-win-christmas-everywhere",
+      "published": "2026-12-15",
+      "score": 8.0
+    },
+    {
+      "title": "From a $1.8bn exit to a second hit: Spyke Games CEO Rina Onur Şirinoğlu on starting again",
+      "url": "https://www.pocketgamer.biz/spyke-games-rina-onur-sirinoglu-peak-exit-second-hit",
+      "published": "2026-12-17",
+      "score": 8.0
+    },
+    {
+      "title": "AI is helping puzzle specialist MAG take ‘more shots on goal’",
+      "url": "https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal",
+      "published": "2026-12-16",
+      "score": 8.0
+    },
+    {
+      "title": "Data digest: GTA VI vs mobile, November’s top games, Vita Mahjong tops ad charts, Türkiye funding stats, more",
+      "url": "https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more",
+      "published": "2026-12-16",
+      "score": 8.0
+    },
+    {
+      "title": "The rise of merge-2 and what's driving competition in the $2.7bn market",
+      "url": "https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market",
+      "published": "2026-12-15",
+      "score": 8.0
+    }
+  ]
+}
