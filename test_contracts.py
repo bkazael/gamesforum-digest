@@ -375,7 +375,7 @@ with tempfile.TemporaryDirectory() as tmp:
     llm.gemini_json = boom
     _D.select, _D.observe_sources = boom, lambda: 0
 
-    def fake_audio(_script, _wav, mp3_path, date=None):
+    def fake_audio(_script, _wav, mp3_path, date=None, may_switch=False):
         audio_calls.append(date)
         pathlib.Path(mp3_path).write_bytes(b"fake MP3")
 

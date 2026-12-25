@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       variants:
-        description: "Comma-separated: short,solo,new,g38,g38short,g38solo,lite38,lite38short"
+        description: "Comma-separated: short,solo,new,g38,g38short,g38solo,lite38,lite38short; or heard:<file>; or episode:<date>"
         default: "short"
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           VARIANTS: ${{ inputs.variants }}

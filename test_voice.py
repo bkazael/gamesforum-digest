@@ -77,6 +77,58 @@ else:
         check("retakes are bounded: three takes, then the best one ships (an episode is never blocked)",
               len(takes) == 1 + P.VOICE_RETRIES, str(len(takes)))
 
+# ---------------------------------------------------------------- the same two voices all through (2026-12-25)
+    def talk(low, high, n=8):
+        """n one-second phrases, alternating hosts, with a pause after each."""
+        return b"".join(voice([f], 1) + b"\0\0" * 12000 for f in [low, high] * (n // 2))
+
+    BASE, SAME_HOSTS, DRIFTED = talk(98, 180), talk(100, 176), talk(96, 145)
+    base = V.registers(BASE)
+    check("the two hosts' pitches are measured", base and abs(base[0] - 98) < 3 and abs(base[1] - 180) < 6, str(base))
+    check("the same hosts pass, a host who drifted 3.7 semitones does not",
+          V.shift(base, V.registers(SAME_HOSTS)) < V.MAX_SHIFT < V.shift(base, V.registers(DRIFTED)))
+    check("what cannot be measured never counts as a change", V.shift(base, None) == 0.0 == V.shift(None, base))
+
+    two_chunks = [{"speaker": s, "text": "מילה " * 420} for s in ("Dana", "Yoni", "Dana", "Yoni")]
+
+    def run(sequence, used=0, **kw):
+        """Voice a two-chunk script with these takes; returns (number of calls, report)."""
+        made = []
+
+        def fake(text, tries=4):
+            made.append(text)
+            return sequence[min(len(made), len(sequence)) - 1]
+
+        with tempfile.TemporaryDirectory() as tmp, patch.object(P, "gemini_tts_chunk", fake), \
+                patch.object(P, "TTS_CHUNK_CHAR_LIMIT", 4400), patch.object(P.llm, "used_today", lambda m: used), \
+                patch.object(P.subprocess, "run", ffmpeg_ok), patch.object(P, "VOICE_REPORT", []) as rep:
+            P.synthesize_audio(two_chunks, pathlib.Path(tmp) / "e.wav", pathlib.Path(tmp) / "e.mp3", **kw)
+            return len(made), list(rep)
+
+    calls, rep = run([BASE, DRIFTED, SAME_HOSTS])
+    check("a chunk whose host drifted from the first chunk is voiced again",
+          calls == 3 and [r["chunk"] for r in rep] == [2] and "moved" in rep[0]["note"], f"{calls} {rep}")
+    calls, rep = run([BASE, DRIFTED, SAME_HOSTS], used=P.llm.TTS_DAILY_LIMIT)
+    check("no retake once the day's speech quota is used up", calls == 2 and len(rep) == 1, f"{calls} {rep}")
+
+# ---------------------------------------------------------------- the request, and never a new model mid-episode
+body = P.tts_payload("Dana: שלום.\nYoni: היי: מה נשמע?", "gemini-3.8-flash-tts")
+parts = body["contents"][0]["parts"]
+check("the 3.x speech model is told who says each line, and gets only the words as text",
+      [(p["speechMetadata"]["speaker"], p["text"]) for p in parts] == [("Dana", "שלום."), ("Yoni", "היי: מה נשמע?")], str(parts))
+check("no temperature is sent (a low one gives silence)", "temperature" not in body["generationConfig"])
+check("an older preview model still gets the names inside the text",
+      "Yoni: ב" in P.tts_payload("Dana: א\nYoni: ב", "gemini-2.5-flash-preview-tts")["contents"][0]["parts"][0]["text"])
+DAILY = "Quota exceeded: generate_content_free_tier_requests, limit: 10, requests per day"
+with patch.dict(P._tts_state, {"fallback_used": False, "locked": True}):
+    try:
+        P._switch_tts_model(429, DAILY)
+        check("a half-voiced episode waits for the next quota day", False, "it switched")
+    except P.GeminiQuotaExhausted:
+        check("a half-voiced episode waits for the next quota day", not P._tts_state["fallback_used"])
+with patch.dict(P._tts_state, {"fallback_used": False, "locked": False}):
+    check("before anything is voiced, or on the last chance, the second model takes over", P._switch_tts_model(429, DAILY))
+
 # ---------------------------------------------------------------- one speaker never twice in a row
 merged = speech.merge_same_speaker([
     {"speaker": "Dana", "text": "סוף הסיפור."}, {"speaker": "Yoni", "text": "מסקנה."},

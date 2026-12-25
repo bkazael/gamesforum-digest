@@ -77,6 +77,8 @@ def _load_voice() -> dict:
     cfg = {
         "speaker_a": "Dana", "voice_a": "Kore",
         "speaker_b": "Yoni", "voice_b": "Charon",
+        "style_a": "calm, warm, professional, conversational; natural unhurried pace",
+        "style_b": "calm, deep, analytical, conversational; natural unhurried pace",
         "direction": "Two industry colleagues talking. Measured, unhurried, genuinely interested. Strategic and deep.",
     }
     path = runtime.PROFILE_PATH
@@ -95,6 +97,7 @@ _VOICE = _load_voice()
 SPEAKER_A, VOICE_A = _VOICE["speaker_a"], _VOICE["voice_a"]
 SPEAKER_B, VOICE_B = _VOICE["speaker_b"], _VOICE["voice_b"]
 DIRECTION = _VOICE["direction"].strip()
+STYLES = {SPEAKER_A: _VOICE["style_a"].strip(), SPEAKER_B: _VOICE["style_b"].strip()}
 
 def http_get(url: str, tries: int = 3) -> str:
     for attempt in range(tries):
@@ -406,7 +409,8 @@ class TTSTruncatedError(RuntimeError):
     pass
 
 # Attempts per chunk are bounded by the run deadline (llm.check_deadline), not by this count.
-_tts_state = {"fallback_used": False}
+# "locked": part of this episode is already voiced, so the model may not change under it.
+_tts_state = {"fallback_used": False, "locked": False}
 VOICE_RETRIES = 2                  # extra takes for a chunk whose two voices are not distinct
 VOICE_REPORT: list[dict] = []      # failed takes of this run, for the run report
 
@@ -423,6 +427,10 @@ def _switch_tts_model(code: int, detail: str) -> bool:
             or TTS_FALLBACK_MODEL == live_model(TTS_MODEL)):
         return False
     daily = code == 429 and re.search(r"per.?day|daily|requestsperday|free.?tier.?requests", detail, re.I)
+    if daily and _tts_state.get("locked"):
+        # Another model means other voices from here on. The voiced chunks are saved; the
+        # next quota day finishes the episode in the same voices.
+        raise GeminiQuotaExhausted(f"speech quota of {tts_model()} is spent with the episode half voiced")
     if code == 404 or daily:
         _tts_state["fallback_used"] = True
         print(f"::warning::speech model {live_model(TTS_MODEL)} cannot be used (HTTP {code}); using "
@@ -431,10 +439,25 @@ def _switch_tts_model(code: int, detail: str) -> bool:
     return False
 
 
-def gemini_tts_chunk(script_chunk_text: str, tries: int = 4) -> bytes:
-    if not GEMINI_API_KEY:
-        raise RuntimeError("GEMINI_API_KEY is required for TTS.")
-
+def tts_payload(script_chunk_text: str, model: str) -> dict:
+    """The request body. The 3.x speech models are told who says each line, and how, beside the
+    text; the older preview models read the speaker names and directions from the text itself."""
+    voices = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+        {"speaker": name, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}
+        for name, voice in ((SPEAKER_A, VOICE_A), (SPEAKER_B, VOICE_B))]}}
+    # No temperature: a low one makes these models return minutes of near silence (2026-12-25).
+    config = {"responseModalities": ["AUDIO"], "speechConfig": voices}
+    if "preview" not in model:
+        parts, speaker = [], SPEAKER_A
+        for line in script_chunk_text.split("\n"):
+            name, sep, text = line.partition(": ")
+            if sep and name in STYLES:
+                speaker = name
+            else:
+                text = line
+            if text.strip():
+                parts.append({"text": text, "speechMetadata": {"speaker": speaker, "style": STYLES[speaker]}})
+        return {"contents": [{"role": "user", "parts": parts}], "generationConfig": config}
     prompt = f"""Synthesize the following conversation as speech.
 Do not read any instructions aloud.
 
@@ -447,23 +470,12 @@ Do not read any instructions aloud.
 
 TRANSCRIPT:
 {script_chunk_text}"""
+    return {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": config}
 
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "responseModalities": ["AUDIO"],
-            "speechConfig": {
-                "multiSpeakerVoiceConfig": {
-                    "speakerVoiceConfigs": [
-                        {"speaker": SPEAKER_A, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE_A}}},
-                        {"speaker": SPEAKER_B, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE_B}}},
-                    ]
-                }
-            },
-        },
-    }
 
-    body = json.dumps(payload).encode()
+def gemini_tts_chunk(script_chunk_text: str, tries: int = 4) -> bytes:
+    if not GEMINI_API_KEY:
+        raise RuntimeError("GEMINI_API_KEY is required for TTS.")
 
     attempt = -1
     while attempt < tries - 1:
@@ -472,7 +484,7 @@ TRANSCRIPT:
         url = ("https://generativelanguage.googleapis.com/v1beta/models/"
                f"{tts_model()}:generateContent")
         req = urllib.request.Request(
-            url, data=body,
+            url, data=json.dumps(tts_payload(script_chunk_text, tts_model())).encode(),
             headers={"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
         )
         llm.count_call(tts_model())
@@ -533,7 +545,7 @@ TRANSCRIPT:
     raise RuntimeError("Gemini TTS returned no audio payload after retries.")
 
 def synthesize_audio(script_turns: list[dict], wav_path: pathlib.Path,
-                     mp3_path: pathlib.Path, date: str | None = None):
+                     mp3_path: pathlib.Path, date: str | None = None, may_switch: bool = False):
     """Synthesize the script and mux it with the jingle.
 
     `date` enables per-chunk checkpointing: each chunk is saved the moment
@@ -542,6 +554,10 @@ def synthesize_audio(script_turns: list[dict], wav_path: pathlib.Path,
     most failure-prone stage, and it is the one where losing work hurts
     most -- see checkpoint.py for the incident this came from. Passing None
     keeps the old stateless behaviour, which is what the tests want.
+
+    `may_switch`: on the week's last chance the speech model may change in the middle of the
+    episode (its quota ran out); on any other day the episode waits for the next quota day,
+    because another model means other voices.
     """
     # Preserve the editorial transcript; pronunciation substitutions apply to
     # synthesized speech only and are configurable in profile.toml.
@@ -578,31 +594,47 @@ def synthesize_audio(script_turns: list[dict], wav_path: pathlib.Path,
             second = synthesize_with_split("\n".join(turns[mid:]), f"{label}b")
             return first + second
 
-    def voiced_and_checked(chunk_text: str, idx: int) -> bytes:
-        """Voice a chunk and measure it: both hosts' voices must be there (voice_check.py).
-        A chunk that fails is voiced again, up to VOICE_RETRIES times; the take with the
-        widest pitch spread is kept, so a retry can only improve on the first."""
+    def voiced_and_checked(chunk_text: str, idx: int, reference) -> bytes:
+        """Voice a chunk and measure it: both hosts must be there, and they must be the same two
+        voices as in the episode's first chunk (voice_check.py). A chunk that fails is voiced
+        again, up to VOICE_RETRIES times and only while the day's speech quota still covers the
+        chunks to come; the closest take is kept, so a retake can only improve on the first."""
         both = all(f"{name}: " in chunk_text for name in (SPEAKER_A, SPEAKER_B))
-        best, best_spread, note = None, -1.0, ""
+        best, best_score = None, None
         for take in range(1 + VOICE_RETRIES):
-            audio = synthesize_with_split(chunk_text, f"chunk {idx}")
-            ok, note, spread = voice_check.judge(audio, both)
-            if best is None or spread > best_spread:
-                best, best_spread = audio, spread
-            if ok:
-                if take:
-                    log(f"    chunk {idx}: take {take + 1} has both voices ({note})")
+            try:
+                audio = synthesize_with_split(chunk_text, f"chunk {idx}")
+            except Exception as e:                          # noqa: BLE001
+                if best is None:
+                    raise
+                log(f"    chunk {idx}: the retake failed ({type(e).__name__}); keeping the best take")
+                return best
+            distinct, note, spread = voice_check.judge(audio, both)
+            hosts = voice_check.registers(audio) if both else None
+            moved = voice_check.shift(reference, hosts)
+            if hosts:
+                note += f", hosts at {hosts[0]:.0f} and {hosts[1]:.0f} Hz, moved {moved:.1f} semitones"
+            score = (distinct, -moved, spread)
+            if best is None or score > best_score:
+                best, best_score = audio, score
+            if distinct and moved <= voice_check.MAX_SHIFT:
+                log(f"    chunk {idx}, take {take + 1}: voices ok ({note})")
                 return audio
-            print(f"::warning::speech chunk {idx}, take {take + 1}: the two hosts' voices are not "
-                  f"distinct ({note}); " + ("voicing it again" if take < VOICE_RETRIES
-                                            else "keeping the best take"), flush=True)
+            left = llm.TTS_DAILY_LIMIT - llm.used_today(tts_model())
+            again = take < VOICE_RETRIES and left > len(chunks) - idx
+            print(f"::warning::speech chunk {idx}, take {take + 1}: the hosts do not sound as they should "
+                  f"({note}); " + ("voicing it again" if again else "keeping the best take"), flush=True)
             VOICE_REPORT.append({"chunk": idx, "take": take + 1, "note": note})
+            if not again:
+                break
         return best
 
     if not voice_check.available():
         print("::warning::numpy is not installed: the voices of each speech chunk are not checked",
               flush=True)
     pcm = bytearray()
+    reference = None               # the hosts' voices as the episode's first chunk has them
+    _tts_state["locked"] = False
     for idx, chunk_text in enumerate(chunks, 1):
         identity = audio_identity(chunk_text)
         cached = checkpoint.load_chunk(date, idx, identity) if date else None
@@ -610,10 +642,15 @@ def synthesize_audio(script_turns: list[dict], wav_path: pathlib.Path,
             log(f"  TTS chunk {idx}/{len(chunks)}: reusing checkpoint "
                 f"({len(cached)} bytes) -- no API call")
             pcm += cached
+            reference = reference or voice_check.registers(cached)
+            _tts_state["locked"] = not may_switch
             continue
 
         log(f"  processing TTS chunk {idx}/{len(chunks)} ({len(chunk_text)} chars)...")
-        audio_bytes = voiced_and_checked(chunk_text, idx)
+        audio_bytes = voiced_and_checked(chunk_text, idx, reference)
+        identity = audio_identity(chunk_text)       # the model that really voiced it
+        reference = reference or voice_check.registers(audio_bytes)
+        _tts_state["locked"] = not may_switch
         if date:
             # Save before the inter-chunk sleep, not after the loop: the
             # whole point is that a chunk survives whatever kills the run
@@ -622,6 +659,7 @@ def synthesize_audio(script_turns: list[dict], wav_path: pathlib.Path,
         pcm += audio_bytes
         if idx < len(chunks):
             _retry_sleep(float(os.environ.get("TTS_CHUNK_DELAY_SEC", "0")))
+    _tts_state["locked"] = False
 
     with wave.open(str(wav_path), "wb") as wf:
         wf.setnchannels(1)
@@ -699,8 +737,8 @@ def get_duration(mp3_path: pathlib.Path) -> int:
 
 
 def audio_identity(text: str) -> str:
-    return runtime.fingerprint([text, TTS_MODEL, SPEAKER_A, SPEAKER_B, VOICE_A, VOICE_B,
-                                DIRECTION, "pcm-mono-24000-v2"])
+    return runtime.fingerprint([text, tts_model(), SPEAKER_A, SPEAKER_B, VOICE_A, VOICE_B,
+                                DIRECTION, STYLES, "pcm-mono-24000-v3"])
 
 # ---------------------------------------------------------------- Feed & Output
 
@@ -891,7 +929,7 @@ def show_notes(articles: list[dict], data: dict) -> str:
 
 
 def publish_episode(articles: list[dict], data: dict, key: str, today: str,
-                    week_history: list | None = None) -> None:
+                    week_history: list | None = None, may_switch: bool = False) -> None:
     """Voice, assemble, and publish the finished script: digest, audio, feed, state,
     memory, run report. `key` names the saved work (the target Monday); `today` is
     the publication date and names the files. Raises on any failure; nothing is
@@ -912,7 +950,8 @@ def publish_episode(articles: list[dict], data: dict, key: str, today: str,
     # The voice reads the script with vowel marks on the ambiguous words (nikud.py); the
     # saved and published script stays unpointed.
     import nikud
-    synthesize_audio(nikud.apply(data["script"], data.get("vocalization")), wav_path, mp3_path, date=key)
+    synthesize_audio(nikud.apply(data["script"], data.get("vocalization")), wav_path, mp3_path, date=key,
+                     may_switch=may_switch)
     duration = get_duration(mp3_path)
     words = script_quality.count_words(data["script"])
     wpm = round(words / max(duration - 7, 1) * 60, 1)

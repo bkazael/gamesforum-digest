@@ -35,8 +35,10 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_SCORING_MODEL = os.environ.get("GEMINI_SCORING_MODEL") or "gemini-3.5-flash-lite"
 GEMINI_CREATIVE_MODEL = os.environ.get("GEMINI_CREATIVE_MODEL") or "gemini-3.8-flash"
 GEMINI_REVIEW_MODEL = os.environ.get("GEMINI_REVIEW_MODEL") or "gemini-3.5-flash"
-TTS_MODEL = os.environ.get("TTS_MODEL") or "gemini-2.5-flash-preview-tts"
-TTS_FALLBACK_MODEL = os.environ.get("TTS_FALLBACK_MODEL") or "gemini-2.5-pro-preview-tts"
+TTS_MODEL = os.environ.get("TTS_MODEL") or "gemini-3.8-flash-tts"
+TTS_FALLBACK_MODEL = os.environ.get("TTS_FALLBACK_MODEL") or "gemini-3.8-flash-lite-tts"
+# Free-tier speech requests per model per quota day (the 429 of 2026-12-25 names the limit).
+TTS_DAILY_LIMIT = int(os.environ.get("TTS_DAILY_LIMIT") or "10")
 
 # Used in order when a model's quota or budget is gone or it will not answer.
 QUOTA_FALLBACKS = [m.strip() for m in (os.environ.get("GEMINI_QUOTA_FALLBACKS")

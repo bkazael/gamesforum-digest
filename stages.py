@@ -275,7 +275,8 @@ class Run:
         # Stories that did not survive review are not part of the published episode.
         kept = data.get("kept")
         articles = [a for i, a in enumerate(articles) if kept is None or i in kept]
-        P.publish_episode(articles, data, self.key, today, self.plan.get("history"))
+        P.publish_episode(articles, data, self.key, today, self.plan.get("history"),
+                          may_switch=self.last_chance)
         self.plan["published"] = today
         self.plan["held"] = None
         self.did.append("published")

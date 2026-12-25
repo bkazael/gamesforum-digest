@@ -67,7 +67,18 @@ def heard(name):
     print(f"heard {name}: {len(text.split())} words", flush=True)
 
 
+def episode(date):
+    """The whole published script through the production voicing code, checks and retakes included.
+    Nothing is published; compare the result with episodes/<date>.mp3."""
+    turns = [dict(zip(("speaker", "text"), l.split(": ", 1))) for l in
+             (P.DIGESTS / f"{date}-script.md").read_text(encoding="utf-8").splitlines() if ": " in l]
+    OUT.mkdir(parents=True, exist_ok=True)
+    P.synthesize_audio(turns, OUT / "e.wav", OUT / f"episode-{date}.mp3")
+
+
 def main():
+    if sys.argv[1].startswith("episode:"):
+        return episode(sys.argv[1][8:])
     if sys.argv[1].startswith("heard:"):
         return [heard(n) for n in sys.argv[1][6:].split(",")]
     print("speech models:", [m["name"] for m in request("models?pageSize=1000")["models"] if "tts" in m["name"]])
