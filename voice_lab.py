@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Compare ways of voicing one real passage, for voice stability (2026-12-25).
+
+The hosts' voices drift inside a long speech call and jump between calls. Each variant voices
+the same passage; the audio goes to samples/lab/ to be measured and listened to. A variant is
+one or more calls to a speech model, with no retries, so the cost is exactly what is listed.
+
+    GEMINI_API_KEY=... python voice_lab.py short,cool,solo,new
+"""
+import base64
+import json
+import pathlib
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+
+import audio_tools
+import gamesforum_pipeline as P
+import runtime
+import speech
+
+OUT = pathlib.Path(__file__).resolve().parent / "samples" / "lab"
+API = "https://generativelanguage.googleapis.com/v1beta/"
+NEW = "gemini-3.1-flash-tts-preview"
+
+
+def request(path, payload=None):
+    req = urllib.request.Request(API + path, data=json.dumps(payload).encode() if payload else None,
+                                 headers={"x-goog-api-key": P.GEMINI_API_KEY, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=270) as r:
+        return json.loads(r.read())
+
+
+def voice(text, model, solo=None, **config):
+    who = {P.SPEAKER_A: P.VOICE_A, P.SPEAKER_B: P.VOICE_B}
+    conf = lambda v: {"prebuiltVoiceConfig": {"voiceName": v}}
+    cfg = ({"voiceConfig": conf(who[solo])} if solo else {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+        {"speaker": s, "voiceConfig": conf(v)} for s, v in who.items()]}})
+    prompt = (f"Synthesize the following conversation as speech.\nDo not read any instructions aloud.\n\n"
+              f"# DIRECTOR'S NOTES\n{P.DIRECTION}\n\nTRANSCRIPT:\n{text}")
+    got = request(f"models/{model}:generateContent", {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg, **config}})
+    part = got["candidates"][0]["content"]["parts"][0]["inlineData"]
+    return audio_tools.decode_pcm(base64.b64decode(part["data"]), part.get("mimeType", "audio/L16;rate=24000"))
+
+
+def main():
+    print("speech models:", [m["name"] for m in request("models?pageSize=1000")["models"] if "tts" in m["name"]])
+    path = P.DIGESTS / "2026-12-07-script.md"
+    turns = [dict(zip(("speaker", "text"), l.split(": ", 1)))
+             for l in path.read_text(encoding="utf-8").splitlines() if l.startswith((P.SPEAKER_A + ": ", P.SPEAKER_B + ": "))]
+    glossary = runtime.load_profile().get("speech", {}).get("replacements", {})
+    turns = speech.merge_same_speaker(speech.prepare_turns(turns, glossary))
+    passage = audio_tools.chunks_for_turns(turns, 3800)[2]
+    lines = [dict(zip(("speaker", "text"), l.split(": ", 1))) for l in passage.split("\n")]
+    short = audio_tools.chunks_for_turns(lines, 1300)
+    old = P.TTS_MODEL
+    solo = lambda s: "\n\n".join(l["text"] for l in lines if l["speaker"] == s)
+    variants = {
+        "short": [(c, old, None, {}) for c in short],
+        "cool": [(c, old, None, {"temperature": 0.3, "seed": 7}) for c in short],
+        "coollong": [(passage, old, None, {"temperature": 0.3, "seed": 7})],
+        "solo": [(solo(s), old, s, {}) for s in (P.SPEAKER_A, P.SPEAKER_B)],
+        "new": [(passage, NEW, None, {})],
+        "newshort": [(c, NEW, None, {"temperature": 0.3, "seed": 7}) for c in short],
+    }
+    OUT.mkdir(parents=True, exist_ok=True)
+    for name in sys.argv[1].split(","):
+        for i, (text, model, one, config) in enumerate(variants[name], 1):
+            try:
+                pcm = voice(text, model, one, **config)
+            except urllib.error.HTTPError as e:
+                print(f"{name} {i}: HTTP {e.code} {e.read().decode(errors='replace')[:600]}", flush=True)
+                continue
+            except Exception as e:                      # noqa: BLE001
+                print(f"{name} {i}: {type(e).__name__} {e}", flush=True)
+                continue
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
+                            "-b:a", "64k", str(OUT / f"{name}-{i}.mp3")], input=pcm, check=True)
+            print(f"{name} {i}: {len(text)} chars, {len(pcm) / 48000:.0f}s", flush=True)
+
+
+if __name__ == "__main__":
+    main()

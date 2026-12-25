@@ -1,0 +1,39 @@
+name: Voice lab (manual; compare speech settings)
+
+# Voices one real passage in several ways (voice_lab.py) and commits the audio to samples/lab/.
+# Spends speech quota: one call per part.
+on:
+  workflow_dispatch:
+    inputs:
+      variants:
+        description: "Comma-separated: short,cool,coollong,solo,new,newshort"
+        default: "short"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  lab:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VARIANTS: ${{ inputs.variants }}
+        run: python voice_lab.py "$VARIANTS"
+      - run: |
+          git config user.name  "gamesforum-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add samples/lab
+          git commit -m "voice lab: audio" || exit 0
+          git pull --rebase --autostash origin main && git push
