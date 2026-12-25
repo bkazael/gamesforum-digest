@@ -25,6 +25,9 @@ OUT = pathlib.Path(__file__).resolve().parent / "samples" / "lab"
 API = "https://generativelanguage.googleapis.com/v1beta/"
 NEW = "gemini-3.1-flash-tts-preview"
 
+STYLE = {P.SPEAKER_A: "calm, warm, professional, conversational; natural unhurried pace",
+         P.SPEAKER_B: "calm, deep, analytical, slightly skeptical, conversational; natural unhurried pace"}
+
 
 def request(path, payload=None):
     req = urllib.request.Request(API + path, data=json.dumps(payload).encode() if payload else None,
@@ -40,8 +43,13 @@ def voice(text, model, solo=None, **config):
         {"speaker": s, "voiceConfig": conf(v)} for s, v in who.items()]}})
     prompt = (f"Synthesize the following conversation as speech.\nDo not read any instructions aloud.\n\n"
               f"# DIRECTOR'S NOTES\n{P.DIRECTION}\n\nTRANSCRIPT:\n{text}")
+    parts = [{"text": prompt}]
+    if "3.8" in model:
+        # These models are told who says each part, and how, outside the text; nothing to misread aloud.
+        lines = [l.split(": ", 1) for l in text.split("\n")] if not solo else [(solo, text)]
+        parts = [{"text": t, "speechMetadata": {"speaker": s, "style": STYLE[s]}} for s, t in lines]
     got = request(f"models/{model}:generateContent", {
-        "contents": [{"parts": [{"text": prompt}]}],
+        "contents": [{"role": "user", "parts": parts}],
         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg, **config}})
     part = got["candidates"][0]["content"]["parts"][0]["inlineData"]
     return audio_tools.decode_pcm(base64.b64decode(part["data"]), part.get("mimeType", "audio/L16;rate=24000"))
