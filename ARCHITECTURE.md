@@ -53,7 +53,7 @@ Rules that make it robust:
 | `checkpoint.py` | `work/` (committed text work) and `.checkpoint/` (cached speech chunks) |
 | `script_quality.py`, `speech.py`, `audio_tools.py` | Deterministic text repair, term translation, chunking and PCM decoding |
 | `memory.py`, `source_health.py`, `runtime.py` | Episode memory, source alerts (fetch and yield), atomic writes, profile validation |
-| `voice_check.py`, `nikud.py` | After voicing: do both hosts' voices exist in the chunk (pitch spread, numpy)? Before voicing: vowel marks on ambiguous Hebrew words, for the voice only |
+| `voice_check.py`, `nikud.py` | After voicing: do both hosts' voices exist in the chunk, and are they the same two voices as in the first chunk (pitch, numpy)? Before voicing: vowel marks on ambiguous Hebrew words, for the voice only |
 | `check_week.py` | The Wednesday check |
 | `voice_sample.py` | A/B sample (with and without vowel marks) into `samples/` |
 | `preview.py`, `live_smoke.py`, `probe_source.py` | Isolated previews; a paid smoke test; the source probe that prints a ready block |
@@ -134,5 +134,6 @@ budget and audio contracts, `test_contracts.py` module wiring and schemas.
   Moving it to release assets needs a feed-URL migration that cannot be tested from here; do it when the warning appears.
 - Git history contains commits made from a personal account (name and email); only a history rewrite changes that (see OPERATIONS.md, Privacy).
 - Not done, on purpose: Pro models; a second speech provider beyond `TTS_FALLBACK_MODEL`; scraping paid or blocked content.
-- Speech is a preview model (`gemini-2.5-flash-preview-tts`); `TTS_FALLBACK_MODEL` is the second choice, untested on audio quality.
+- Speech is `gemini-3.8-flash-tts` (10 free calls a day; an episode takes 5). If its quota ends mid-episode the episode waits for the next day; only on the last chance does `TTS_FALLBACK_MODEL` finish it, with a possible change of voice.
+- The voice check measures pitch, not identity: a change of timbre at the same pitch passes unnoticed.
 - `[voice].direction` has not been A/B tested against the TTS model; keep it short.

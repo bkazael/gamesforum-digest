@@ -249,6 +249,9 @@ speaker_a = "Dana"
 voice_a   = "Kore"       # קול נשי (תוקן)
 speaker_b = "Yoni"
 voice_b   = "Charon"     # קול גברי
+# אופי ההגשה של כל שדר, נשלח למודל ההקראה לצד כל שורה
+style_a   = "calm, warm, professional, conversational; natural unhurried pace"
+style_b   = "calm, deep, analytical, conversational; natural unhurried pace"
 
 direction = """
 Two industry colleagues talking. Measured, unhurried, genuinely interested. Strategic and deep.
