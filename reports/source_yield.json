@@ -292,5 +292,46 @@
     "selected": 2
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "sources": {
+   "Gamesforum": {
+    "listed": 47,
+    "blocked": 0,
+    "skipped": 0,
+    "unreadable": 0,
+    "stale": 37,
+    "undated": 0,
+    "too_short": 1,
+    "unscored": 0,
+    "scored": 9,
+    "selected": 3
+   },
+   "PocketGamer.biz": {
+    "listed": 47,
+    "blocked": 8,
+    "skipped": 0,
+    "unreadable": 0,
+    "stale": 0,
+    "undated": 0,
+    "too_short": 0,
+    "unscored": 0,
+    "scored": 39,
+    "selected": 4
+   },
+   "MobileGamer.biz": {
+    "listed": 5,
+    "blocked": 0,
+    "skipped": 0,
+    "unreadable": 0,
+    "stale": 0,
+    "undated": 0,
+    "too_short": 0,
+    "unscored": 0,
+    "scored": 5,
+    "selected": 1
+   }
+  }
  }
 ]

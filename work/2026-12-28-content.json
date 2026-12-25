@@ -1,0 +1,466 @@
+{
+  "articles": [
+    {
+      "url": "https://www.globalgamesforum.com/allarticles/meta-back-ios-data-here",
+      "title": "Is Meta Back on iOS? The Data is Here!",
+      "text": "Božo Janković\r\n\n Since the IDFA deprecation in spring 2021, Meta Audience Network’s performance on iOS has left a lot to be desired. Their share of total ad revenue typically stayed under 1%, with only \"rare\" instances reaching the 3%-5% range.\n\n A couple of weeks ago, we were the first to report that Meta Audience Network's revenue is experiencing a significant surge. Now we have the data! Keep in mind this is still EXTREMELY early, and we will need several weeks to determine whether current figures will persist or settle at a stable level.\n\n #1 What happened? \n\n Meta Audience Network's revenue began climbing on January 27th, 2026, and increased multiple times over on January 28th and 29th. \n\n This growth occurred exclusively on iOS and solely for rewarded video and interstitials. Banner ad performance remained unchanged. The analysis below focuses on this data specifically.\n\n #2 How has Meta's performance shifted? \n\n The data we gathered comes from 10 highly representative apps within the GameBiz Consulting portfolio (1 non-gaming app and 9 games spanning multiple genres). The table below compares the baseline period (January 1st - 26th, 2026) against the initial days following the shift for Meta Audience Network (January 28th - 29th, 2026).\n\n Total ad revenue share (increased by 3.5x to 15x, averaging 7.8x)\n Revenue ranking (advanced 3 to 9 positions, averaging 6.5 positions, reaching as high as #2)\n eCPM (growth ranging from +36.3% to +295.1%, averaging +125%)\n\n #3 Has overall performance shifted? \n\n Unfortunately, not yet. Among the 10 apps examined in the previous section, only a single app experienced improved overall eCPM. This is App 5, which also recorded the largest eCPM increase (+295%), meaning it makes sense that this boost affects overall performance. The chart below displays the overall eCPM (all networks combined) for this app.\n\n #4 How have other networks been impacted by Meta's surge? \n\n Apart from the clear ranking shifts, revenue redistribution occurred across ad networks. Both UnityAds and Applovin have generated lower percentages of total revenue during Meta's growth period.\n\n #5 Did Meta's surge originate from non-IDFA users? \n\n Definitely not. Despite incorrect and factually false claims circulating online recently, non-IDFA users and impression opportunities are completely unrelated to the growth observed. To prove this, let's examine one example (we've confirmed this across dozens of games).\n\n Total Meta iOS revenue share before growth originating from Non-IDFA traffic was 4.51%. During the growth phase, that figure is nearly identical (4.45%).\n For this specific game, revenue from IDFA traffic was 16.8x higher (growth phase vs baseline). We observe nearly identical growth on non-IDFA traffic: 16.6x\n IDFA traffic contributed 95.6% of the additional revenue\n Simply examine the chart below - IDFA-traffic generates nearly all revenue\n \n While Meta may be developing its non-IDFA revenue capabilities, we can definitely state that what we're currently witnessing is not that.\n\n #6 Where has the growth actually originated from? \n\n Initially, the growth source wasn't entirely clear. Meta announced in July 2025 they were reintroducing the Advanced Mobile Measurement program ( Eric Seufert evaluates the impact in his article ), and according to AdExchanger reports , they also upgraded Andromeda in December 2025.\n\n While these modifications may contribute to Meta's iOS success, they aren't what's driving growth in this specific instance. Rather, it appears Meta has introduced new designs for iOS rewarded video and interstitial ads. These designs were reportedly already implemented on Android in 2025. \n\n As of this writing, official details about these specific changes remain unavailable. We conclude this section by sharing here and here examples of how a couple of Meta ads currently appear. One displays a single ad from one advertiser, whereas the other features two advertisers presenting two creatives sequentially, within a single ad.\n\n #7 What is Meta's statement? \n\n There isn’t one yet. Meta declined to provide any comments at this time.\n\n #8 How does performance data appear following this initial spike? \n\n Following the initial surge, which was substantial, Meta's performance began declining. What we observe (currently) is that their performance hasn't returned to prior levels. Not even close.\n\n Below is the revenue generated from Meta on iOS for rewarded video and interstitial ads across the same 10 apps analyzed above.\n\n Comparing the prior period (January 1st - 26th, 2026) with the subsequent period (excluding initial days - so January 30th - February 02nd, 2026 represents the \"new\" after period), we observe sustained growth, though not as substantial as initially. More specifically, growth ranges from +38% to +460%, averaging +183%. See detailed breakdown per app below.\n\n App 1: 198.01%\n App 2: 91.01%\n App 3: 202.83%\n App 4: 217.99%\n App 5: 459.78%\n App 6: 172.32%\n App 7: 187.41%\n App 8: 88.23%\n App 9: 37.44%\n App 10: 163.19%\n \n #9 What if you I’m not using Meta Audience Network on iOS? \n\n We recommend integrating their SDK adapter and running an AB test to measure the ad ARPDAU improvement you can achieve by adding them. Important additional metrics include eCPM, revenue share and impression share from Meta, plus their influence on other ad networks. Remember that Meta continues to offer one of the most user-friendly ad templates available, so even without substantial additional revenue from adding them, the advantage of having more user-friendly ads should factor into your decision.\n\n #10 In conclusion… \n\n Meta substantially enhanced its iOS performance for rewarded video and interstitial ads. Banner performance shows no change.\n\n During the initial days, revenue share growth ranged between x3.5 and x15, with eCPM averaging +125% growth\n\n Post-initial boom, performance decreased but hasn't reverted to previous levels. Meta's revenue share currently sits +38% to +460% higher across GameBiz Consulting clients' portfolio .\n\n If Meta isn't currently in your setup, you should absolutely test it.\n\n This article was originally published as part of the GameBiz Consulting Ad Monetization Newsletter series. You can read it here . \n\n Operations Uncovered: Turkey, Vietnam and Two Very Different Roads to Mobile Gaming Success \n\n Built for two audiences: how Sago Mini designs play for kids and parents \n\n Loading",
+      "published": "2026-12-18",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "Gamesforum",
+      "signals": {
+        "words": 984,
+        "figures": 83,
+        "figures_per_100w": 8.43,
+        "quotes": 10,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 25,
+      "_why": "GameBiz portfolio data shows Meta Audience Network iOS rewarded video eCPMs up 125% following new ad formats. · **TACTIC**",
+      "_reasoning": "GameBiz Consulting data reveals a substantial surge in Meta Audience Network's iOS performance for rewarded video and interstitials, with eCPMs jumping an average of 125% and revenue shares rising significantly. This is a critical tactical and channel-mix update for UA and monetization operators.",
+      "_score": 9.0
+    },
+    {
+      "url": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026",
+      "title": "The top grossing mobile games of 2026",
+      "text": "Analysis of the highest revenue-generating mobile titles of the year\n\n By Craig Chapple \n\n December 24, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Date \n Type \n Companies Involved \n Key Datapoint \n\n Dec 23, 2026 \n other \n \n Century Games \n Dream Games \n First Fun \n Loom Games \n Microfun \n NetEase \n Peak \n Roblox \n Scopely \n Tencent \n \n Top grossing games 2026 \n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n We’ve already taken a look at this year's top new mobile game releases and biggest trends . Here, we analyse the top revenue generators and hot stories from 2026’s biggest mobile titles.\n\r\n The estimates are taken from mobile intelligence platform AppMagic by PocketGamer.biz and include data for the App Store and Google Play. All estimates are net revenue from January 1st to December 22nd, 2026.\n\r\n It should be noted that numbers can be impacted by the rise of direct-to-consumer platforms, with the world's top publishers increasingly shifting spend to alternative payment methods. These estimates also do not include ad revenue, which can be substantial.\n\r\n Top Grossing Mobile Games for 2026 \n\r\n The number one grossing game of 2026 was Tencent’s blockbuster MOBA Honor of Kings with just over $1.2 billion from player spending across the App Store and Google Play. The vast majority of that comes from China’s App Store, with $11.4m from Google Play in other countries. Total layer spending for the game climbed 3.9% year-over-year.\n\r\n Tencent’s return to the summit came after it ended up ranking fourth last year, per AppMagic estimates. Last year’s number one game was First Fun’s (also known as Funfly) Last War: Survival, followed by Scopely’s Monopoly Go in second and Roblox in third.\n\r\n In 2026, second place went to Roblox with $1.05bn. The UGC platform continues to be a major player in the mobile gaming space. According to estimates, however, player spending fell by 14.6% Y/Y.\n\r\n In third was Monopoly Go with $980m. That marks a 27.4% decline Y/Y from $1.35bn during the same period in 2025. However, this is a prime example of the impact of D2C sales on App Store and Google Play spending.\n\r\n Speaking at the State of Gaming Summit 2026 during Gamescom, Sensor Tower SVP for gaming and entertainment Chirag Ambwani said that while it looked like Monopoly Go revenue had decreased, web store sales are estimated to have grown substantially to around a third of its revenue .\n\n While Sensor Tower and AppMagic are two different market intelligence platforms with different datasets, the former acquired the latter earlier this year. You can read our interview on that acquisition here .\n\r\n Rounding out the top five are Dream Games’ Royal Match with $894.9m and Microfun’s merge sensation $816.7m.\n\r\n In 2025, six games in the top 10 surpassed $1 billion in net revenue by the end of the year. So far in 2026, two titles have hit the landmark. Monopoly Go is $20m off the mark, while Royal Match is $105m off and Gossip Harbor just over $183m away.\n\r\n Between January 1st and December 22nd, 2026, player spending in the top 10 mobile games fell 13.5% Y/Y to $8.4bn.\n\r\n Overall, the mobile games market generated $44.5bn from worldwide player spending across the App Store and Google Play between January 1st and December 22nd, 2026, a decline of 3.9% Y/Y.\n\n The Big Stories \n\r\n China dominates \n\r\n It’s no secret in the mobile games space that China has come to dominate the market. That’s not to say there aren’t big successes from other countries, but the influence Chinese publishers is significant.\n\r\n In 2026, there were six games from Chinese companies: Tencent’s Honor of Kings in first spot, Microfun’s Gossip Harbor in fifth, Century Games’ Whiteout Survival in sixth, First Fun's Last War: Survival in eighth, another Century title Kingshot in ninth and Tencent’s Game For Peace (PUBG Mobile in China) in 10th.\n\n That’s the most ever in a single year. And while there’s a week remaining of 2026, Moon Active’s Coin Master in 11th is approximately $65m behind 10th place as of December 22nd.\n\r\n In 2025, four Chinese games made the top 10, while back in 2021 there were five. Honor of Kings and Game For Peace are finding their success in China’s own lucrative market, but the rest have become surefire global success stories. China dominates the 4X strategy and merge genres, taking those categories to new heights.\n\r\n We covered China’s ever-expanding global influence in our feature covering the top trends that shaped the mobile games industry in 2026 .\n\r\n In our recent In the Hot Seat interview with Spyke Games CEO Rina Onur Şirinoğlu - also a co-founder of Peak - asked about competition from China is Türkiye’s bustling market (more on that shortly), she said \"If I weren't scared, then I'd have to be stupid.\"\n\n On the spend Chinese companies make, she commented: \"Simple arithmetic doesn't explain why somebody would invest or grow a certain product the way they are.” Her guess is that the aim is to own a market and its players for the games that come later.\n\r\n Tencent shines \n\r\n There are a few sub-stories worth noting around China’s dominance.\n\r\n Firstly, Tencent has found a few new hits. That’s notable because it was only a few years ago that Tencent CEO Pony Ma was frustrated that the company was apparently falling behind in mobile , while rivals like NetEase were innovating with Eggy Party. “We have found ourselves at a loss, as our competitors continue to produce new products, leaving us feeling having achieved nothing,” he said at the time.\n\r\n Tencent’s Honor of Kings and PUBG Mobile/Game For Peace remain successful. Now it’s added to that with shooters like Delta Force and Valorant Mobile, generating $407.9m and $213.5m, respectively - the latter only on China’s App Store.\n\r\n Golden Spatula (Teamfight Tactics in China) is still doing the numbers with $228m so far in 2026.\n\n NetEase, meanwhile, has found things tougher on the App Store and Google Play. Fantasy Westward Journey ranks 36th in the top grossing chart with $158.7m but is far from its former highs. Eggy Party has picked up from 2025 with $97m in 2026 to date to rank 68th. Identity V, meanwhile, ranks 75th with around $88m, down from the peaks of recent years.\n\r\n 4X strategy in decline? \n\r\n Two questions that have arisen from the past month: what’s happened to First Fun? And is this a sign of things to come for the 4X strategy genre?\n\r\n Last War: Survival was still the eighth top grossing mobile game with $717m - not including D2C or China Android store sales. But player spending has dropped substantially in the second half of 2026 on the App Store and Google Play.\n\n In November 2026, revenue fell to $22.5m - the game’s lowest since December 2023 when it started scaling. For context, the game peaked at $150.8m in a single month in December 2024.\n\r\n The decline has coincided with a substantial drop in downloads. Curiously, December 2025 and January 2026 saw the game’s best months for installs, with 9.9m and 11.7m installs, respectively. In November, the game saw 822k downloads.\n\r\n It seems First Fun has, for now, turned off the UA tap. It’s not clear just how much revenue shifted to D2C. Last War: Survival ranked 17th in the world in November 2026.\n\r\n The same appears happening across the 4X strategy genre when it comes to Chinese publishers. \n\r\n Omnilojo (River Game, we’re told) launched Last Z: Survival Shooter last year, going on to become 2026’s 19th top grossing mobile title. It peaked at $40.3m in January 2026, falling to $14.8m by November, as downloads also crashed to 844k.\n\n Even Century’s top 10 hits are seeing declines. Whiteout Survival, the sixth top grossing game in the world, saw player spending drop to $47.7m. While other companies would be happy with such numbers, that’s the lowest revenue since January 2024. Downloads were at their lowest since February 2024.\n\r\n Kingshot, relatively new to the market, saw spending dip to its lowest point in the year in November at $39.2m, the lowest since July 2025. Downloads were at their lowest since March 2025, around the game’s launch.\n\n Worth noting Century is scaling new 4X strategy games Lordrush and Top Force. Meanwhile, over the past year it has also grown merge hit Tasty Travels, as well as other new titles in the category like Hotel Legacy, Family Farm Merge and Just Desserts: Revenge and Merge.\n\r\n The fall of Love & Deepspace \n\r\n Infold Games’ Love & Deepspace was riding high for the last couple of years. The title enamoured millions around the world and attracted big crowds to its booths at shows like Gamescom. In 2025, the title was estimated to have generated $285.6m.\n\r\n Between January 1st and December 22nd, 2026, the title accumulated $148m. Still an impressive feat, but a stark fall. The planned introduction of a new character, Valko, sparked controversy, particularly in China. Reasons varied. Some users felt the update would dilute the amount of new content for each character. Others linked Valko to the number 731, which has ties to the real-world Imperial Japanese Army Unit 731 which conducted human experiments during the Second World War.\n\n The character was cancelled , with Infold vowing not to introduce anymore new characters. International fans began a petition to bring Valko back, garnering over 200,000 signatures. But Infold has not reversed its decision thus far.\n\r\n The impact of the backlash and cancellation was immediate. In June 2026, the title generated an estimated $18m. In July, player spending fell approximately 65% to $6.3m. Since then, it recently peaked at $8.8m in November - far from its previous levels.\n\r\n Türkiye's hit games \n\r\n There’s a lot of hype around Türkiye's games hub this year. So how did the country’s games rank? Dream Games remains the cream of the crop, as Royal Match ranks as the fourth top grossing game with $816.6m. Follow-up Royal Kingdom, meanwhile, ranks 17th at present with $338.2m.\n\r\n Zynga-owned Peak currently ranks 21st for the year with $247.3m - the game’s best year since 2020. Peak also currently ranks 43rd with Match Factory at $137.3m. Just behind that is Loom Games’ Pixel Flow with $137m.\n\n Elsewhere, Grand Games’ Magic Sort made it into the top 100 with an estimated $79.4m, while Rollic’s Color Block Jam ranks 93rd with $77.2m.\n\r\n Worth noting these estimates aren’t final for the year and don’t include any D2C or ad revenue. Rankings may change.\n\r\n The other notable games \n\r\n Other notable performances this year include Konami’s eFootball, which currently ranks as the world’s 15th top grossing mobile game with $340.2m. The title rode the wave of the World Cup over the summer, with sales peaking at a record $54m in July.\n\r\n Rival EA Sports FC performed solidly with $132.3m from player spending. It peaked in August with $15.3m.\n\r\n Elsewhere, Playrix’s Township continues its rise with a record $388.2m so far in 2026, ranking 14th in the world. The title is currently Playrix’s top-performing game by App Store and Google Play spend, above Gardenscapes and Homescapes.\n\n FunPlus has found a fresh success with Tiles Survive, accumulating $78.3m so far this year, making it the publisher’s top-performing game right now. This doesn't account for D2C sales, though.\n\r\n Boltray Games’ Sword x Staff got a boost with its global launch this year, following its release in China and some Asian countries in 2025. It currently ranks 84th with $82m.\n\r\n For more analysis of mobile gaming in 2026, check out our analysis of the top new mobile game launches of 2026 here . We also analysed the trends that shaped the games industry in 2026 here .\n\r\n Don't forget to check out the Top 50 Mobile Game Makers of 2026 list , featuring many of the companies mentioned here.\n\r\n You can also learn about the latest trends in the industry and meet the world’s top developers and publishers at Pocket Gamer Connects London on January 18th and 19th, where we’re expecting around 3,000 attendees.\n\n #China \n\n #Asia \n\n #Trends \n\n #Turkey \n\n #Love and Deepspace \n\n #2026 in Review \n\n Companies\n\n Related\n\n The Top 50 Mobile Game Makers of 2025 \n\n The Top 50 Mobile Game Makers of 2026 \n\n February 2026 mobile game charts: Have the top risers over the past few years all peaked? \n\n The Top 50 Mobile Game Makers of 2024 \n\n October 2026 mobile game charts: Top Lords takes off, Tencent falls 11% and AI listens in",
+      "published": "2026-12-24",
+      "author": "Craig Chapple",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 2046,
+        "figures": 159,
+        "figures_per_100w": 7.77,
+        "quotes": 7,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 1,
+      "_why": "AppMagic 2026 annual revenue rankings and figures for top grossing mobile games. · **MARKET**",
+      "_reasoning": "This year-end revenue analysis provides definitive AppMagic net revenue figures for major mobile titles in 2026, showing Tencent's Honor of Kings leading at $1.2B while established giants like Monopoly Go and Last War experience notable declines. It gives the reader concrete benchmark data on genre performance shifts across casual, puzzle, and strategy.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.globalgamesforum.com/allarticles/road-barcelona-creator-marketing-growth-channel-studios-keep-getting-wrong",
+      "title": "The Road to Barcelona: Why Creator Marketing Is a Growth Channel Studios Keep Getting Wrong",
+      "text": "Nicole Lumley\r\n\n Influencer marketing has long sat awkwardly on the mobile growth team's to-do list. Next to Meta or Google, creators rarely look good on paper, and many studios have written the channel off as a result.\n \n Marion Balinoff thinks that's the wrong conclusion. She has 12 years in influencer marketing, eight of them in mobile, and works as an extended member of her clients' teams, building the channel into a scalable growth engine. Her campaigns have ranged from micro-creators to MrBeast.\n \n From side task to dedicated function \n \n Until recently, influencer marketing was usually tacked onto a UA or product marketing manager's workload. It ran when there was spare budget and time, and there was rarely enough of either. Balinoff now sees more app and game studios hiring for the role specifically, recognising that the channel needs sustained investment rather than a campaign switched on to \"see if it works\". That shift matters because influencer marketing is a learning-curve channel: which creators, platforms and formats work only becomes clear with volume, and a part-time owner rarely gets far enough up that curve to see results.\n \n The measurement trap \n \n The biggest mistake, Balinoff says, is measuring influencers like paid UA. Judged on last-click attribution in an MMP over a D7 or D30 window, influencer CPIs can look around three times higher than Meta or Google. That view misses the large share of traffic that arrives organically. \"If you do not account for that traffic, you've got no chance of reaching profitability,\" she says.\n \n Her fix is to target measurement before profitability. Rather than launching in high-LTV markets, where organic noise hides the effect, start in smaller geos to learn how many organic users arrive for each tracked one. Measured in clean test markets, that organic multiplier gives teams a defensible way to credit influencer spend when they scale, and turns early campaigns into measurement experiments rather than failed acquisition.\n \n The power of product integration \n \n Balinoff's favourite campaigns are the ones that reach into the product. With the biggest creators, that can mean in-game content built on their likeness, such as a character, a frame or an app theme. Creators who appear in a game promote it with more enthusiasm, which lifts conversion. Fans want the creator's content, which supports retention and monetisation. The catch is that studios have to be comfortable making large commitments to a single creator. At this point influencer marketing becomes a cross-functional play involving product and live ops, which is another reason to get measurement right before big deals are signed.\n \n Why 2027 looks positive \n \n The loss of IDFA has already pushed marketers towards channels they can't attribute 100%, and Balinoff believes influencer marketing is well placed. Unlike paid social, creator content keeps driving installs after the budget stops, especially on YouTube. It also lowers paid CPIs over time, provides creative for paid UA, boosts app store rankings and can drive monetisation in ways live ops alone can't. She expects it to become part of most growth strategies, scaled to each studio's resources.\n \n Almost all of these benefits fall outside a standard attribution window, which brings things back to measurement. The studios that capture them will be the ones able to scale the channel.\n \n Why Barcelona \n \n Based in Barcelona for eight years, Balinoff points to lower costs than Paris or London and a deep pool of experienced mobile talent. With so many studios in the city, people move between companies easily and studios find it easier to hire.\n \n Key takeaways \n \n Judging influencer marketing on last-click MMP data hides the organic traffic that makes it profitable. Measure first in smaller geos to find your organic-to-tracked ratio, then scale. Give the channel a dedicated owner. Once the basics are in place, integrating creators into the product can lift conversion, retention and monetisation, and the long tail of evergreen content, lower paid CPIs and better store rankings adds value well beyond the attribution window.\n \n Marion Balinoff will be at Gamesforum Barcelona in February 2027, to talk on Under-Measured, Not Underperforming: A Step-by-Step Playbook for Scaling Influencer UA in Mobile Games .\n \n Find out more: Gamesforum Barcelona \n \n Watch the full interview below:\n\n Idle Games with Small Dots, Big Downloads \n\n NCSoft buys into Italian rewards platform Scrambly for $126m \n\n Loading",
+      "published": "2026-12-21",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "Gamesforum",
+      "signals": {
+        "words": 708,
+        "figures": 7,
+        "figures_per_100w": 0.99,
+        "quotes": 6,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 3,
+      "_why": "Influencer UA playbook detailing geo-testing methods to capture organic traffic multipliers. · **TACTIC**",
+      "_reasoning": "Expert Marion Balinoff breaks down why standard last-click MMP attribution hides influencer marketing ROI and recommends testing in smaller geos to calculate an organic multiplier before scaling. For a UA manager struggling with traditional channels, this offers a structured, alternative testing framework.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect",
+      "title": "Moon Active enters sort puzzle genre with Sort Perfect",
+      "text": "The game challenges players to group objects into categories and clear colourful scenes\n\n By Isa Muhammad \n\n December 24, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Moon Active has entered the sort puzzle genre with its new mobile game Sort Perfect.\n\n Sort Perfect takes you through themed worlds featuring beaches, food markets and gardens.\n\n The launch adds another genre to Moon Active’s expanding portfolio of mobile games.\n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n Moon Active has entered the sort puzzle genre with Sort Perfect, a new mobile game that challenges players to organise objects into categories and clear each scene.\n\r\n In marks the continuation of an expansion into other genres outside of its flagship coin looter Coin Master. Over the past two years, the company has released games across several categories, including Coin Master - Board Adventure, Dream Bay - Merge Resort, Reality Bay: Merge & Discover, Jelly Busters, Family Bay: Merge & Farm and Hole Stars.\n\r\n New genre \n\r\n In Sort Perfect, players can study scenes, identify items that belong together and sort them to empty the board. They must also plan each move carefully, as sorting the wrong items can leave them with a mess.\n\r\n Sort Perfect also takes players through different themed worlds, with new items and categories introduced as they progress. These include sunny beaches, food markets and gardens, with more environments planned.\n\r\n The game continues this move beyond the company's established game offerings, giving it another casual puzzle experience built around simple rules and progressively more challenging levels.\n\r\n Gradient Universe's Oxana Fomina recently examined the rise of sort puzzle games. In two years, the subgenre’s in-app purchase (IAP) revenue grew eightfold, from $105 million in 2024 to $868 million in the first 11 months of 2026. You can read the full analysis here .\n\r\n The move also comes amid changes to Moon Active's operations. Earlier this month, the company was planning to lay off around 200 employees , accounting for 10% of its workforce. The move was expected to bring job losses to approximately 365 for the year, despite 2026 being a record year for revenue. \n\n #Puzzle \n\n #Strategy \n\n #New Game \n\n #Sort \n\n Companies\n\n Related\n\n H1 2025 genre analysis: Mobile strategy games surge to $10.6bn as RPG revenue tumbles \n\n Asia dominates as Türkiye breaks into mobile’s most lucrative new games in 2026 \n\n Coin Master developer Moon Active to lay off 200 staff \n\n AI's existential threat to game studios \n\n The Top 50 Mobile Game Makers of 2026",
+      "published": "2026-12-24",
+      "author": "Isa Muhammad",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 411,
+        "figures": 18,
+        "figures_per_100w": 4.38,
+        "quotes": 2,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 11,
+      "_why": "Moon Active launching sort puzzle title Sort Perfect alongside genre IAP growth data. · **COMPETITIVE**",
+      "_reasoning": "Moon Active is expanding beyond Coin Master into the sorting puzzle genre with Sort Perfect, entering a booming subgenre that saw IAP revenue surge to $868M in 2026 despite internal layoffs. This gives direct competitive insight into market category expansion by a major player.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit",
+      "title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
+      "text": "Roblox denies the allegations and has not admitted liability\n\n By Isa Muhammad \n\n December 24, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n All users must complete an age check to access chat.\n\n Adults cannot chat with users under 16 unless they are Trusted Friends.\n\n Users will be permanently banned after one confirmed severe violation.\n\n An independent third party will assess Roblox's compliance.\n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n Roblox has agreed to pay Texas $75 million to settle a lawsuit over child safety on its platform.\n\r\n Under the agreed final judgment , Roblox will pay the sum in five annual instalments of $15m, with the first due by February 3rd, 2027. Of that first instalment, $10m covers the Texas Attorney General's legal and investigation costs.\n\r\n Roblox denies the allegations and denies breaking any law. The settlement was agreed without any admission of liability.\n\r\n Texas Attorney General Ken Paxton sued Roblox in November 2025, alleging it had violated the state's Deceptive Trade Practices Act by misrepresenting how safe its platform was for children.\n\r\n \"This landmark settlement will fundamentally change how Roblox protects children,\" said Paxton.\n\r\n New safety rules \n\r\n The settlement requires every Roblox user to complete an age check before they can access chat. Adults will not be able to chat with users under 16 unless they are Trusted Friends.\n\r\n Roblox must also permanently ban users after one confirmed severe violation, such as grooming, and work to stop conversations moving to sites such as Discord. By the end of 2027, parents will be able to set daily time limits for children under 16.\n\r\n Under a parity clause, if Roblox settles with another state for more per user under 16, it must pay Texas the difference. An independent third-party will also assess Roblox's compliance.\n\r\n The settlement comes days after the Federal Trade Commission sued Roblox over similar claims. Roblox CEO David Baszucki has since hit back, saying restricting one platform would push children to services with fewer protections.\n\n #Legal \n\n #Lawsuit \n\n #Roblox \n\n #Settlement \n\n #child safety \n\n #UGC \n\n Companies\n\n Related\n\n Roblox CEO David Baszucki hits back at FTC lawsuit \n\n Roblox faces Senate hearing as alleged grooming survivors testify \n\n SuperAwesome partners with Roblox as under-13 advertising partner \n\n Why the Savvy-Roblox deal lands differently in Saudi Arabia \n\n Roblox agrees $12.5m deal to enhance child safety",
+      "published": "2026-12-24",
+      "author": "Isa Muhammad",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 381,
+        "figures": 15,
+        "figures_per_100w": 3.94,
+        "quotes": 3,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 15,
+      "_why": "Roblox agreeing to a $75 million child safety settlement with Texas featuring strict chat and age-verification mandates. · **DECISION**",
+      "_reasoning": "Roblox has agreed to a $75 million settlement with Texas over child safety regulations, imposing mandatory age verification for chat and third-party compliance audits. For any platform handling multi-user interaction or facing compliance scrutiny, this sets a direct precedent on legal risk and safety requirements.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.globalgamesforum.com/allarticles/ncsoft-buys-italian-rewards-platform-scrambly-126m",
+      "title": "NCSoft buys into Italian rewards platform Scrambly for $126m",
+      "text": "Nicole Lumley\r\n\n NCSoft is buying a 70% stake in Scrambly, a rewards platform based in Milan, for $126 million (about ₩168.3 billion). The Korean publisher will make the purchase through Veroplay, its mobile casual subsidiary, and expects the deal to close in January 2027.\n\n Scrambly was founded in 2022 and pays users rewards for playing games. Most of its growth comes from North America. It has also moved beyond gaming with PenguFace, a health app, and Spendback, a fintech app. Last year it made $26 million in revenue and $2.7 million in operating profit, and this year it forecasts $83 million and $18 million.\n\n The deal is NCSoft's latest step into mobile casual, which it has made a core growth area since last year. It has already bought JustPlay in Germany, Lihuhu in Vietnam, Springcomes in South Korea and Moving Eye in Slovenia. NCSoft plans to link its rewards platforms, studios and new publishing business so that data from each one supports the others, from game development and user acquisition through to live operations and monetisation.\n\n NCSoft says Scrambly and JustPlay fit together well. JustPlay is built around in-app ads and its own games, while Scrambly's strengths are in-app purchases and titles from outside developers. The company also plans to expand further, including into Asia.\n\n The price assumes steep growth. Scrambly would have to more than triple its revenue and grow operating profit more than sixfold in a single year. Earlier this year NCSoft paid $202 million for 70% of JustPlay, so the deal also shows how far the company behind Lineage is moving into global casual gaming.\n\n Source: Biz Watch \n\n The Road to Barcelona: Why Creator Marketing Is a Growth Channel Studios Keep Getting Wrong \n\n 2027: The year the video game industry rebalances \n\n Loading",
+      "published": "2026-12-21",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "Gamesforum",
+      "signals": {
+        "words": 295,
+        "figures": 12,
+        "figures_per_100w": 4.07,
+        "quotes": 1,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 6,
+      "_why": "NCSoft acquiring a 70% stake in rewards platform Scrambly for $126 million. · **MARKET**",
+      "_reasoning": "NCSoft's casual subsidiary VeroPlay is acquiring a 70% stake in Milan-based rewards platform Scrambly for $126 million, following its earlier acquisition of JustPlay. This major M&A move directly impacts the casual monetization and ad/IAP reward landscape that bridges hybrid-casual titles.",
+      "_score": 8.0,
+      "_note": "נכנס מעל תקרת Gamesforum (2): ציון גבוה והיה מקום פנוי"
+    },
+    {
+      "url": "https://www.pocketgamer.biz/sort-games-in-20242026-rapid-market-growth-and-the-changing-rules-of-competition",
+      "title": "Sort games in 2024 to 2026: Rapid market growth and the changing rules of competition",
+      "text": "Gradient Universe's Oxana Fomina examines how the rapid growth of sort games is reshaping competition and what it takes to sustain a successful title\n\n By Guest Author \n\n December 22, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Sort games generated $868m in IAP revenue in the first 11 months of 2026.\n\n Magic Sort! was the only game from the 2024 top 20 to remain in the rankings in 2026.\n\n IAP revenue per download rose from $0.11 in 2024 to $0.51 in 2026.\n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n Oxana Fomina is founder at Gradient Universe . \n\r\n In the previous article , I looked at merge-2, a large, mature puzzle subgenre where one game has held nearly half the market for years. Sort works differently.\n\r\n In two years, the subgenre’s in-app purchase (IAP) revenue grew eightfold, from $105 million in 2024 to $868 million in the first 11 months of 2026. The leaders change every year. There’s still room for a new hit, but the conditions for building one have changed since 2024.\n\r\n Key insights\n\n Sort is the fastest-growing puzzle subgenre. Its share of puzzle IAP revenue rose from around 3% to 8%.\n\n Monetisation drove most of the growth. Downloads grew by around 80%, while IAP revenue per download rose 4.5-fold, from $0.11 to $0.51.\n\n Top positions are hard to hold. Magic Sort! was the only game from the 2024 top 20 still in the top 20 in 2026. Among former hits that had passed their peak, median 2026 revenue was around a quarter of their best year.\n\n Breaking into the top 20 is getting more expensive. The No. 20 game earned just over $500,000 in 2024 and more than $10 million in the first 11 months of 2026.\n\n Games with the same mechanic can monetise very differently. Hexa Away and Hexa Sort use the same core mechanic, yet Hexa Away earned 2.5 times as much in 2026 on comparable downloads.\n\n Two publisher strategies are working. One is to build a single hit with deep live ops. The other is to launch a portfolio of games quickly. Publishers that spread their efforts across both can lose ground.\n\n The sort game market from 2024 to 2026 \n\r\n Sort is growing faster than any other puzzle subgenre, with monetisation accounting for most of that growth. My analysis of Sensor Tower data shows that average daily IAP revenue rose 2.5-fold in 2025 and a further 3.6-fold in 2026. Across the two years, downloads rose by around 80% and IAP revenue per download increased 4.5-fold.\n\n Sort’s share of puzzle IAP revenue rose from around 3% in 2025 to 8% in 2026. Alongside merge-2, sort is driving much of the category’s revenue growth as classic match-3 revenue declines.\n\r\n How the top games changed \n\r\n Across three annual rankings, the top sort games changed almost entirely and the leading titles reached a much larger scale. The No. 1 game earned more than $25 million in 2024 and more than $180 million in 2026. The top-20 threshold rose from just over $500,000 in 2024 to more than $3 million in 2025 and more than $10 million in the first 11 months of 2026.\n\n The mechanics driving revenue changed along with the games. In 2024, traffic and passenger sorting accounted for 38% of top-50 revenue, followed by hexagonal stacking at 26% and rope mechanics at 24%. In 2025, water and ball sorting, led by Magic Sort!, reached 21%, while traffic sorting fell to 26%.\n\r\n In 2026, conveyor-based loop and shooter mechanics, as seen in Pixel Flow!, accounted for 45% of top-50 revenue. Hexagonal stacking fell to 4%, and rope games dropped out of the top 50.\n\r\n Magic Sort! stayed in the top 10 across all three rankings. Gecko Out made the top 10 in both 2025 and 2026 and continued to grow. Both games have ongoing live ops and a meta layer. Earlier hits without that layer faded. In 2026, Twisted Tangle earned around 2% of its peak-year revenue, and Seat Away earned around 7%.\n\r\n The publishers shaping the market \n\r\n A broader field of major casual publishers has emerged in a market once dominated by two hypercasual publishers. In 2024, Take-Two, through Rollic, and Lion Studios, then owned by AppLovin, together accounted for 70% of the subgenre's revenue. Scopely leads in 2026, with Pixel Flow!, its sole sort title, accounting for around 22% of the market.\n\n Source Sensor Tower. custom sort selection, worldwide iOS and Android, IAP only. Games are grouped by parent company as of December 2026. Lion Studios was owned by AppLovin until June 30, 2025, and is now part of Tripledot. \n \r\n Lion Studios, now part of Tripledot, is the only publisher in the 2026 top 10 whose sort revenue declined. Revenue from its earlier hits Hexa Sort and Coin Sort fell, and Point Out has yet to make up the difference.\n\r\n The race for the top 20 \n\r\n Four measures show how sort differs from merge-2: revenue concentration, turnover in the top 20, the revenue needed to rank and how long hits sustain their performance. Together, they show how quickly a position in sort can slip.\n\r\n Market concentration: In two years, sort went from a market dominated by two publishers to a more competitive field.\n\n The top game accounted for around one-fifth to one-quarter of the market in each year, with a different title and publisher leading each time.\n\r\n In merge-2, a single game has accounted for more than 40% of the market for several years. It means there’s room for a new game to take the lead in sort, and a top ranking can slip within a year.\n\r\n Newcomers to the top 20 \n\r\n Each year, at least half the top 20 were new to the ranking. Games released in the same year accounted for 22.5% to 31.5% of subgenre revenue. In 2026, 13 of the top 20 had been outside the 2025 ranking. Nine of those launched in 2026 and together accounted for 31.5% of the subgenre’s revenue.\n\n Six games reached the top 10 in their launch year in 2026. The next wave of launches can displace today’s hits just as quickly.\n\r\n Revenue thresholds. The revenue required to reach the lower end of the top 20 is climbing fastest. Across two years, the No. 1 threshold rose sevenfold and the No. 20 threshold rose eighteenfold. In 2024, roughly $50,000 in monthly revenue could put a sort game in the top 20. By 2026, it took about $1 million a month.\n\n Build the business case around the revenue threshold you expect at launch. If current trends continue, the annual revenue required for a top-20 spot in 2027 will be well above $10 million. Your user acquisition plan should reflect that higher threshold.\n\r\n Without strong liveops, a sort hit typically lasts 18 to 24 months. Magic Sort! was the only 2024 top-20 game still in the ranking in 2026. Seven games from the 2025 top 20 remained in the top 20.\n\n Of the 17 games that made the top 10 in 2024 or 2025, only three were still growing in 2026: Pixel Flow!, Magic Sort! and Gecko Out. All three have a meta layer, regular events and well-developed monetisation systems. Twisted Tangle and Seat Away, whose appeal rested on their core mechanics, each lost more than 90% of their peak-year revenue.\n\r\n Invest in what will keep players coming back once competitors copy your mechanic. Plan for the game’s second year before it launches.\n\r\n From $0.11 to $0.51 per download as sort shifts towards in-app purchases \n\r\n A change in the business model drove sort’s growth. In 2024, sort was largely hypercasual, with high volumes of inexpensive downloads and advertising as the main revenue source. By 2026, the leaders were generating IAP revenue on the scale of established casual games.\n\n Median IAP revenue per download among the top 50 rose from $0.13 in 2024 to $0.67 in 2025 and $1.71 in 2026.\n\n The number of games earning more than $1 million in IAP revenue and more than $1 per download rose from 3 in 2024 to 17 in 2025 and 38 in 2026.\n\n IAP revenue rose across mechanics, especially where the level design gave players a clear reason to spend. A conveyor creates pressure in every level. When the belt fills up, players may pay to avoid losing progress.\n\r\n Traffic sorting and goods sorting create less of that pressure and still earn under $1 in IAP revenue per download in 2026. Monetisation leaders use several tools to increase revenue per player. Advertising still contributes, but purchases have become the main revenue stream for the leaders.\n\r\n In the user acquisition auction, games earning less than $1 per download are at a disadvantage against rivals that earn more per player and can afford to bid more.\n\r\n Hexa Sort and Hexa Away share a mechanic but have different economics \n\r\n The gap between games that use the same mechanic can be as large as the gap between mechanics. Hexagonal stacking is a case in point. Hexa Sort was the No. 1 sort game in 2024, and its 2026 revenue was about 27% of its peak.\n\r\n Hexa Away and Color Slide came later, and both earned more in 2026. The comparison with Hexa Away is particularly revealing because downloads were similar. The mechanic can bring players in, while the game economy determines how much revenue that audience generates.\n\r\n If your game has a large audience and low revenue per player, there may be room to grow within the audience you already have. Hexa Away shows how part of that gap can close within one or two quarters.\n\r\n Two publisher strategies for winning in sort \n\r\n Two approaches stand out among the biggest publishers in 2026. Some build around a single hit with deep live ops. Others launch a portfolio of titles in quick succession. Both can generate tens of millions of dollars, with different team requirements and risks.\n\r\n One hit with deep live ops. Scopely, Grand Games, Spyke Games and Moon Active concentrate their sort efforts on a single title and run it as a service, with events, meta progression, offers and aggressive user acquisition.\n\r\n Choose the strategy your team is equipped to execute. Trying to build a deep live ops operation and a rapid-release portfolio without fully resourcing either can be the most expensive option. \n\n This approach can sustain growth into a game’s second or third year. Magic Sort! nearly doubled its revenue in 2026, and Pixel Flow! grew elevenfold. Revenue is concentrated in one title, and the approach requires both a hit and enough capital to keep acquiring users as competition intensifies.\n\r\n A portfolio of fast launches. In one year, Voodoo went from one sort game earning at least $1 million to six. It moved quickly on the trend established by Pixel Flow!, releasing Sand Loop, Loop Sort and Marble Sort!. Rollic has pursued the same approach for three years. A portfolio reduces exposure to the decline of any single hit and requires a steady flow of prototypes, inexpensive tests and a willingness to sunset projects quickly.\n\r\n The middle ground is costly. Tripledot, which took over Lion Studios from AppLovin in mid-2025, has 15 revenue-generating sort titles, yet none has emerged as a new hit, and Hexa Sort, Lion's former flagship, did not get the depth of economy seen in today’s leaders. It was the only leading publisher whose revenue fell in 2026, and it dropped from second to tenth over two years.\n\r\n Choose the strategy your team is equipped to execute. Trying to build a deep live ops operation and a rapid-release portfolio without fully resourcing either can be the most expensive option.\n\r\n Sort has become a market for games built to run for years, even as the top spots change hands quickly and the cost of reaching them rises.\n\r\n Gradient Universe's Oxana Fomina will be a speaker at Pocket Gamer Connects London , which takes place on January 18th and 19th, 2027. She will take part in the panel entitled 'Fair Play, Fair Pay: What’s Next For Mobile Monetisation?'\n\n #Trends \n\n #Puzzle \n\n #Genre Analysis \n\n #Sort \n\n Companies\n\n People\n\n Related\n\n The mobile games market in 2026: Why puzzle is growing while the market declines \n\n The rise of merge-2 and what's driving competition in the $2.7bn market \n\n How to keep players loyal, playing, and paying in a crowded market | Podcast \n\n Five lessons from Dice Dreams' successful growth strategy \n\n Why diversified revenue streams are the key to maximising monetisation",
+      "published": "2026-12-22",
+      "author": "Guest Author",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 2064,
+        "figures": 176,
+        "figures_per_100w": 8.53,
+        "quotes": 4,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 27,
+      "_why": "Gradient Universe report shows sort puzzle games generated $868M in 2026 with top-20 revenue thresholds rising sharply. · **COMPETITIVE**",
+      "_reasoning": "Gradient Universe provides an in-depth analysis of the sort puzzle subgenre, showing IAP revenue growing to $868 million in 2026 alongside rising revenue thresholds and retention requirements. This delivers vital benchmark data and competitive context for puzzle operators.",
+      "_score": 8.0,
+      "_note": "נכנס מעל תקרת PocketGamer.biz (3): ציון גבוה והיה מקום פנוי"
+    },
+    {
+      "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games",
+      "title": "Roblox has quietly published five standalone mobile games",
+      "text": "By \n \n Neil Long \n\n / 22nd December 2026 \n\n Roblox has rolled out the first five standalone mobile games to emerge from its Roblox Everywhere program.\n\n The UGC platform revealed plans for creators to release their Roblox games as standalone apps earlier this year , with Roblox apparently handling backend services and IAPs. The announcement also said that the games would be playable across platforms, allowing those with the standalone apps to play with those playing natively on Roblox.\n\n The first five games to emerge from the Roblox Everywhere games are now live on Google Play, with one title live on Apple’s App Store. All of the games so far are published under the Roblox Corporation label, the same that publishes Roblox.\n\n The UGC platform doesn’t appear to have formally announced the games on its blog or social media channels just yet, and each title has relatively few downloads, according to their Google Play Store download counts.\n\n Live on Google Play now are: Cook King , a merge/restaurant game with 1000+ downloads at the time of writing according to its product page; Drifters , an extract shooter (5k+ downloads); Nemesis , a FPS (1k+ downloads); Starforged , an action RPG (500+ installs); and Swarm Rush , a horde shooter (500+ downloads).\n\n The only iOS game to have surfaced so far is Nemesis , which notably lists all of its in-app purchases in Robux, Roblox’s virtual currency.\n\n It’s not clear whether the relative lack of iOS games is a deliberate choice on Roblox’s part, the result of Apple’s more restrictive App Store policies or indeed the more generalised app review delays blighting game developers currently.",
+      "published": "2026-12-22",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "MobileGamer.biz",
+      "signals": {
+        "words": 272,
+        "figures": 7,
+        "figures_per_100w": 2.57,
+        "quotes": 0,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 5,
+      "_why": "Roblox launching its first five standalone published mobile apps via the Roblox Everywhere program. · **COMPETITIVE**",
+      "_reasoning": "Roblox has quietly deployed five standalone apps from its Roblox Everywhere initiative on Google Play and iOS, handling backend infrastructure and IAPs externally. This is a crucial early signal for hybrid and cross-platform operators watching how UGC platforms package native app releases.",
+      "_score": 7.0
+    }
+  ],
+  "data": {
+    "segments": {
+      "2": {
+        "publishable": true,
+        "stance": "COMPANY_CLAIMS",
+        "headline": "שיווק באמצעות משפיענים במובייל: מדוע מדידת MMP מסורתית מטעה",
+        "key_points": [
+          "מדידת שיווק משפיענים לפי ייחוס קליק אחרון ב-MMP לאורך חלון של 7 או 30 יום מציגה CPI גבוה בערך פי 3 בהשוואה ל-Meta או Google.",
+          "ההמלצה של מריון בלינוף היא לבדוק קמפיינים ראשוניים בשווקים גיאוגרפיים קטנים כדי לחשב את מכפיל ההתקנות האורגניות שמגיע בעקבות החשיפה.",
+          "שילוב דמות היוצר ישירות במוצר כחלק מאירועי LiveOps מעלה המרות ושימור, אך מחייב סטודיואים להתחייבות ארוכת טווח ומשאבי פיתוח.",
+          "תוכן וידאו של יוצרים, בעיקר ב-YouTube, ממשיך לייצר התקנות זמן רב אחרי סיום התקציב ומספק חומרי קריאייטיב ל-UA הרגיל."
+        ],
+        "caution": "הנתונים והטענות מבוססים על ניסיונה של יועצת שיווק משפיענים ואינם מגובים במחקרי מקרה מפורטים, נתוני ROAS מדויקים או עלויות פיתוח בפועל.",
+        "takeaway": "לבחון הרצת פיילוט של משפיענים בשוק קטן כדי לחשב מכפיל התקנות אורגניות, במקום לפסול את הערוץ לפי נתוני קליק אחרון ב-MMP.",
+        "hook": "אם שופטים משפיענים לפי הדשבורד הרגיל של ה-MMP, מקבלים CPI שנראה פי 3 ממטא, והאינסטינקט של כל מנהל צמיחה הוא לסגור את הברז מיד.",
+        "insights": [
+          "מנגנון הייחוס של קליק אחרון עיוור להתנהגות צרכנים שרואים המלצה של יוצר, לא לוחצים על הלינק, ומחפשים את המשחק עצמאית בחנות כמה שעות אחר כך.",
+          "האינטגרציה לתוך המוצר אמנם מחזקת שימור, אך הופכת ערוץ שיווקי לפרויקט פיתוח עם עלויות נסתרות שמסכנות את שורת הרווח במשחקי קז'ואל והיבריד-קז'ואל.",
+          "הערך האמיתי עבור צוותי UA אינו רק ההתקנות הישירות, אלא קבלת סרטוני UGC בעלות הפקה אפסית כדלק לקמפיינים ב-Meta וב-TikTok.",
+          "בניגוד לאופטימיזציה אלגוריתמית רציפה ברשתות פרסום, משפיענים מייצרים קמפיינים בדידים שלא ניתנים לשכפול אוטומטי בהיקפים גדולים."
+        ],
+        "debate": "יוני טוען שמשחקי קז'ואל והיבריד מבוססי כלכלה מהירה לא יכולים להרשות לעצמם להשקיע משאבי מוצר ופיתוח ביוצר תוכן בודד, בעוד דנה סבורה שהירידה ביעילות ה-UA המסורתי מחייבת לחפש יתרון בנכסי תוכן מתמשכים.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "מריון בלינוף טוענת ב-Gamesforum שרוב הסטודיואים למובייל מודדים שיווק משפיענים בצורה עקומה, ולכן הם נוטשים ערוץ צמיחה קריטי."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הם נוטשים אותו כי לפי נתוני ה-MMP, העלות להתקנה שם נראית פי 3 בהשוואה ל-Meta או Google. מנהל UA שרואה מספר כזה מקבל התקף לב."
+          },
+          {
+            "speaker": "Dana",
+            "text": "זה בדיוק הטיעון שלה. ברגע שמסתכלים על חלון של 7 או 30 יום לפי קליק אחרון, מפספסים את כל התנועה האורגנית שמגיעה מסביב."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "תנועה אורגנית זה טיעון ישן של אנשי יחסי ציבור שלא מביאים ROAS. בסוף אנחנו צריכים להחזיר את ההשקעה במספרים מדויקים."
+          },
+          {
+            "speaker": "Dana",
+            "text": "אז הפתרון שלה הוא לא לפזר תקציב בארה״ב, אלא להריץ בדיקות בשווקים קטנים ונקיים מרעש כדי למדוד את מכפיל ההתקנות האורגניות פר משתמש מתועד."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "רעיון המכפיל בשוק קטן הוא טקטיקה נכונה למדידה. אבל בלינוף מציעה גם להכניס את היוצר לתוך המוצר, כמו דמות או מסגרת באירוע LiveOps."
+          },
+          {
+            "speaker": "Dana",
+            "text": "למה לא? כשהיוצר רואה את עצמו במשחק, הוא מקדם אותו באקסטזה, והמעריצים נשארים ומשלמים. יש לזה השפעה ישירה על ה-retention."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "כי במשחק קז'ואל או היבריד-קז'ואל, להקצות מתכנתים ומעצבים בשביל יוצר תוכן נקודתי זה בור שומן. מה קורה אם הקהל שלו לא ממיר לרוכשים בתוך האפליקציה?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "הסיכון קיים, אבל תוכן כזה ב-YouTube ממשיך להביא התקנות חודשים אחרי שהתקציב נגמר, בניגוד לקמפיין וידאו רגיל שנכבה בשנייה שסוגרים את הברז."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הזנב הארוך ב-YouTube אכן אמיתי, ויש כאן עוד יתרון שהיא מזכירה: לקחת את הסרטונים של היוצר ולהריץ אותם כקריאייטיב ממומן ב-UA השוטף."
+          },
+          {
+            "speaker": "Dana",
+            "text": "בדיוק, זה חוסך עלויות הפקה של UGC ומשפר ביצועים ברשתות, בלי קשר לכמה התקנות יוחסו ישירות ללינק של המשפיען ביום הראשון."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "עדיין, בסטודיו קטן עם משאבים מוגבלים, שיווק משפיענים דורש בעל תפקיד ייעודי וטיפול ידני בכל חוזה, במקום ללחוץ על כפתור במערכת אוטומטית."
+          },
+          {
+            "speaker": "Dana",
+            "text": "האוטומציות כבר לא מביאות את אותם שולי רווח מאז הירידה ביכולות המעקב, ומי שלא ילמד למדוד ערוצים עקיפים יישאר תקוע."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "השאלה היא אם המכפיל האורגני שתמצא בפיילוט בשוק קטן באמת יחזיק מעמד כשתנסה להביא משפיענים גדולים בארצות הברית."
+          }
+        ],
+        "model": "gemini-3.8-flash",
+        "problems": [],
+        "status": "written"
+      },
+      "1": {
+        "publishable": true,
+        "stance": "NEUTRAL_REPORTING",
+        "headline": "סיכום הכנסות מובייל 2026: צניחה בחנויות ומעבר ל-D2C",
+        "key_points": [
+          "שוק המובייל בחנויות האפליקציות ירד ב-3.9% ב-2026 ל-44.5 מיליארד דולר, וההכנסות של 10 המשחקים המובילים צנחו ב-13.5% ל-8.4 מיליארד דולר.",
+          "רק 2 משחקים חצו את רף המיליארד דולר בחנויות ב-2026 (Honor of Kings עם 1.2 מיליארד דולר ו-Roblox עם 1.05 מיליארד דולר), לעומת 6 משחקים ב-2025.",
+          "חברות סיניות כבשו 6 מתוך 10 המקומות הראשונים (שיא של כל הזמנים), ביניהן Gossip Harbor במקום 5 עם 816.7 מיליון דולר.",
+          "נרשמה צניחה חדה ב-IAP בחנויות במשחקי 4X: הכנסות Last War נפלו ל-22.5 מיליון דולר בנובמבר 2026 אחרי שיא של 150.8 מיליון דולר בדצמבר 2024, וההורדות ירדו מ-11.7 מיליון בינואר ל-822 אלף בנובמבר."
+        ],
+        "caution": "הנתונים מתבססים על אומדני App Store ו-Google Play בלבד ואינם כוללים הכנסות מפרסומות או מכירות ישירות ב-web shop, אשר מהוות נתח הולך וגדל אצל המוציאים לאור הגדולים.",
+        "takeaway": "יש לבחון בזהירות דוחות רווחיות המתבססים על חנויות בלבד, ולהיערך טכנולוגית ושיווקית להסטת שחקנים משלמים לערוצי web shop ישירים כדי להגן על המרווחים.",
+        "hook": "ההכנסות של טופ 10 המשחקים בחנויות האפליקציות צנחו ב-13.5% ב-2026, אבל הסיפור האמיתי הוא השינוי הדרמטי בדרכי המונטיזציה וה-UA של הענקיות.",
+        "insights": [
+          "הירידה בהכנסות החנויות אינה מעידה בהכרח על התכווצות השוק, אלא על מעבר מסיבי של שחקנים משלמים לערוצי web shop מחוץ לעמלת 30% של הפלטפורמות.",
+          "עצירת תקציבי ה-UA הדרמטית בז'אנר ה-4X נובעת מהתייקרות ה-CPI ברשתות המובילות, מה שמאלץ מפעילים לחתוך הוצאות ולעבור לאופטימיזציית לייב-אופס על בסיס השחקנים הקיימים.",
+          "ההשתלטות הסינית על טבלאות ההכנסות נשענת על מוכנות לספוג שחיקת ROAS בטווח הקצר כדי לרכוש נתחי שוק ולנכס משתמשים לכותרים עתידיים."
+        ],
+        "debate": "האם הצניחה במספרי החנויות של משחקי 4X מעידה על שחיקה מבנית בז'אנר או פשוט על מעבר מבוקר של תקציבי UA וכספי שחקנים לערוצי D2C? דנה סבורה שהז'אנר סובל מעייפות משתמשים ומחירי UA בלתי אפשריים, בעוד יוני טוען שההכנסות פשוט נודדות אל מחוץ לחנות.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "הדו״ח השנתי של AppMagic ל-2026 מראה ששוק המובייל בחנויות האפליקציות התכווץ ב-3.9% ל-44.5 מיליארד דולר, אבל הסיפור האמיתי הוא הצניחה של 13.5% בהכנסות של עשרת המשחקים המובילים."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה נשמע דרמטי, אבל המספרים האלה מפספסים את המעבר המסיבי למכירות ישירות. אם שליש מההכנסות של Monopoly Go כבר מגיעות מ-web shop, הנתונים בחנויות פשוט לא מראים את התמונה המלאה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "ועדיין, רק 2 משחקים חצו השנה את רף המיליארד דולר בחנויות — Honor of Kings ו-Roblox — לעומת 6 משחקים שעשו את זה ב-2025."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "כי המשחקים הגדולים מעבירים את הלווייתנים שלהם לאתר. Monopoly Go עשה 980 מיליון דולר בחנויות, אז יחד עם האתר הישיר הוא עבר את המיליארד בקלות."
+          },
+          {
+            "speaker": "Dana",
+            "text": "מה שאי אפשר לקחת מהנתונים זו השליטה הסינית: 6 מתוך 10 המשחקים המובילים שייכים לחברות מסין, כולל Gossip Harbor במקום החמישי עם 816.7 מיליון דולר."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הסינים משחקים משחק ארוך. חברות כמו Microfun או Century Games מוכנות לספוג ROAS נמוך ב-UA כדי לנעול את השחקנים אצלן בפורטפוליו."
+          },
+          {
+            "speaker": "Dana",
+            "text": "אבל תסתכל על מה שקורה ב-4X strategy. ב-Last War ההכנסות בחנויות צנחו ל-22.5 מיליון דולר בנובמבר, אחרי שיא של 150.8 מיליון דולר בדצמבר 2024."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "גם ההורדות של Last War קפאו. הן ירדו מ-11.7 מיליון בינואר ל-822 אלף בנובמבר. זה לא רק מעבר ל-web shop, הם פשוט סגרו את השיבר של ה-UA."
+          },
+          {
+            "speaker": "Dana",
+            "text": "זה מקיף את כל הז'אנר. Whiteout Survival ירד ל-47.7 מיליון דולר בנובמבר, השפל הכי נמוך שלו מאז תחילת 2024."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "כשה-CPI בז'אנרים האלה עולה, אפילו המפעילים הכי אגרסיביים לא יכולים להמשיך לשפוך כסף. הם מעבירים תקציבים לכותרים חדשים או לז'אנר ה-merge."
+          },
+          {
+            "speaker": "Dana",
+            "text": "וראינו את Century Games משיקה כותרים חדשים ב-4X כמו Lordrush ובמקביל מצמיחה משחקי מיזוג כמו Tasty Travels."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אם הייתי מנהל סטודיו קטן, הייתי מבין שהמודל של קמפיין רכישה אגרסיבי בלי הצעת ערך ברורה בלייב-אופס פשוט נחנק."
+          },
+          {
+            "speaker": "Dana",
+            "text": "יש פה גם אזהרה לגבי רגישות הקהילה. Love & Deepspace איבד 65% מההכנסות בחודש אחד, מ-18 מיליון דולר ל-6.3 מיליון, בגלל סערה סביב דמות חדשה."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה מראה כמה מודל מונטיזציה שנשענים בו על קהילה חמה הוא פגיע. טעות אחת בתכנון התוכן יכולה לחסל את ההכנסות."
+          },
+          {
+            "speaker": "Dana",
+            "text": "מהצד השני, הטורקים ממשיכים להפגין יציבות: Royal Match במקום הרביעי עם 894.9 מיליון דולר, ו-Royal Kingdom במקום 17 עם 338.2 מיליון."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "ליטוש של מכניקת הליבה עדיין עובד. השאלה ל-2027 היא כמה מפעילים בינוניים יצליחו לבנות ערוצי מכירה ישירה לצרכן שיפצו על התייקרות ה-UA בחנויות."
+          }
+        ],
+        "model": "gemini-3.5-flash",
+        "problems": [],
+        "status": "written"
+      },
+      "0": {
+        "publishable": true,
+        "stance": "NEUTRAL_REPORTING",
+        "headline": "זינוק בהכנסות Meta Audience Network ב-iOS",
+        "key_points": [
+          "בסוף ינואר 2026 נרשם זינוק חריג בהכנסות Meta Audience Network ב-iOS עבור פורמטי Rewarded Video ו-Interstitials במדגם של 10 אפליקציות.",
+          "בימי השיא הראשונים, נתח ההכנסות של Meta גדל פי 7.8 בממוצע, וה-eCPM של הרשת זינק ב-125% בממוצע.",
+          "לאחר גל השיא הראשוני, ההכנסות התייצבו ברמה גבוהה ב-183% בממוצע בהשוואה לתקופת הבסיס בתחילת ינואר 2026.",
+          "כ-95.6% מההכנסות הנוספות הגיעו ממשתמשים עם IDFA מאושר, ולא משיפור במונטיזציה של תנועה ללא IDFA.",
+          "ב-9 מתוך 10 המשחקים שנבדקו לא נרשמה עליה ב-eCPM הכולל מכל הרשתות, אלא חלוקה מחדש של הכנסות על חשבון AppLovin ו-UnityAds."
+        ],
+        "caution": "הנתונים מתבססים על מדגם מצומצם של 10 אפליקציות בלבד מפורטפוליו ייעוץ אחד, והעליה ב-eCPM של Meta לא תורגמה לצמיחה ב-eCPM הכולל ברוב הכותרים.",
+        "takeaway": "כדאי לבחון שילוב של אדפטר Meta Audience Network במערך המדיאציה ב-iOS ולהריץ A/B test, תוך מדידת ad ARPDAU כולל ולא רק ה-eCPM של Meta.",
+        "hook": "האם Meta Audience Network חוזרת להיות שחקנית משמעותית במונטיזציית פרסומות ב-iOS אחרי שנים שבהן החזיקה פחות מ-1% מהשוק?",
+        "insights": [
+          "הזינוק הנוכחי אינו נובע מפריצת דרך אלגוריתמית בזיהוי משתמשים ללא IDFA, אלא מאימוץ פורמטים וטמפלייטים חדשים של פרסומות שהועברו מ-Android ל-iOS.",
+          "מדובר בעיקר בחלוקה מחדש של תקציבים קיימים בתוך המדיאציה: Meta נוגסת בנתחי השוק של AppLovin ו-UnityAds אך כמעט אינה מגדילה את עוגת ה-eCPM הכללית.",
+          "עבור מפעילי משחקי קז'ואל והיבריד-קז'ואל, שילוב Meta עשוי לשפר את חוויית המשתמש בזכות קריאייטיבים נקיים יותר, אך מחייב מעקב הדוק כדי לוודא שאין פגיעה בשיעור ההתרשמויות של רשתות אחרות."
+        ],
+        "debate": "יוני טוען שמדובר רק בהזזת שקלים בין רשתות ללא ערך מוסף ל-ARPDAU הכולל, בעוד דנה סבורה שעצם הכנסת מתחרה חזק מול AppLovin ב-iOS משפרת את כוח המיקוח של הסטודיו.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "נתונים חדשים מראים ש-Meta Audience Network רשמה זינוק מפתיע במונטיזציית פרסומות ב-iOS בסוף ינואר 2026."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה מעניין, כי מאז השינויים ב-IDFA ב-2021, Meta כמעט נעלמה מפרסומות ב-iOS והחזיקה בדרך כלל פחות מ-1% מנתח ההכנסות."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לפי נתונים של GameBiz Consulting על 10 אפליקציות, ב-28 וב-29 בינואר נתח ההכנסות שלהם קפץ פי 7.8 בממוצע, וה-eCPM זינק ב-125%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "קפיצה של פי 7.8 בנתח שוק היא דרמטית ברמת המספרים היבשים, אבל מה קרה ל-eCPM הכולל של המשחקים האלה מכל הרשתות יחד?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "זה בדיוק הקאץ'. רק במשחק 1 מתוך ה-10 נרשמה עליה ב-eCPM הכולל. ב-9 האחרים, העוגה לא גדלה."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "כלומר מדובר בקניבליזציה פשוטה. Meta לקחה דולרים שבכל מקרה היו מגיעים מ-AppLovin או מ-UnityAds."
+          },
+          {
+            "speaker": "Dana",
+            "text": "נכון. הנתונים מראים ירידה בנתח ההכנסות של AppLovin ו-UnityAds באותם ימים בדיוק."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "היו שמועות ברשת שהזינוק הזה מגיע מפיצוח מונטיזציה של משתמשים ללא IDFA. הנתונים תומכים בזה?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "ממש לא. כ-95.6% מההכנסות הנוספות הגיעו דווקא ממשתמשים עם IDFA מאושר. נתח התנועה ללא IDFA נשאר כמעט זהה, סביב 4.4%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אז הפיצוח אינו טכנולוגי ברמת ה-AI או ה-SKAN, אלא משהו הרבה יותר פרוזאי."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לפי הניתוח, Meta פשוט הכניסה ל-iOS עיצובים ופורמטים חדשים של Rewarded Video ו-Interstitials שכבר רצו ב-Android במהלך 2025."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "למשל הצגה רצופה של שני מפרסמים שונים בתוך אותה משבצת פרסומת, מה שמעלה את ה-eCPM הזמני של ההתרשמות."
+          },
+          {
+            "speaker": "Dana",
+            "text": "בדיוק. ומה שמעניין הוא שאחרי הזינוק הראשוני, הביצועים לא חזרו לרמה הקודמת. בין ה-30 בינואר ל-2 בפברואר, ההכנסות התייצבו על עליה ממוצעת של 183% מול תקופת הבסיס."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "עדיין, אם מנהל סטודיו לקז'ואל מסתכל על זה ביום שני, השאלה היא אם שווה לו להשקיע זמן פיתוח בשילוב ה-SDK של Meta."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לדעתי כן. אפילו אם ה-ARPDAU הכולל לא מזנק, עצם זה שיש עוד מציע חזק ב-Waterfall מוריד את התלויות ברשת יחידה."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אני סקפטי. אם ה-ARPDAU לא זז, אתה סתם מוסיף עוד SDK, עוד משקל לאפליקציה ועוד מורכבות בניהול המדיאציה בשביל לחלק את אותו כסף מחדש."
+          },
+          {
+            "speaker": "Dana",
+            "text": "אל תשכח של-Meta יש לעיתים קרובות קריאייטיבים איכותיים יותר, וזה יכול לשפר את חוויית השחקן במשחק פאזל או היברידי."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה נכון, אבל חובת ההוכחה היא על A/B test קפדני. לבדוק ad ARPDAU ברמת המשתמש, ולא להתפעל מזה ש-Meta פתאום מופיעה במקום 2 בשרשרת."
+          },
+          {
+            "speaker": "Dana",
+            "text": "בסופו של דבר, השאלה היא האם היציבות החדשה הזו תחזיק מעמד לאורך שבועות או שתדעך ככל שהמפרסמים יתאימו את הצעות המחיר שלהם."
+          }
+        ],
+        "model": "gemini-3.5-flash",
+        "problems": [],
+        "status": "written"
+      }
+    },
+    "plan": {
+      "through_line": "",
+      "angles": {}
+    },
+    "source_alerts": [
+      "Gamigion: 0 articles this week, while other RSS sources (PocketGamer.biz, MobileGamer.biz) fetched fine. This looks specific to Gamigion -- its feed URL may have moved or stopped serving RSS."
+    ]
+  }
+}
