@@ -55,7 +55,21 @@ def voice(text, model, solo=None, **config):
     return audio_tools.decode_pcm(base64.b64decode(part["data"]), part.get("mimeType", "audio/L16;rate=24000"))
 
 
+def heard(name):
+    """What a listener would write down, against the script: does the voice read the text as is?"""
+    b64 = base64.b64encode((OUT / f"{name}.mp3").read_bytes()).decode()
+    got = request("models/gemini-3.5-flash-lite:generateContent", {"contents": [{"parts": [
+        {"inlineData": {"mimeType": "audio/mpeg", "data": b64}},
+        {"text": "Transcribe this Hebrew audio verbatim, one line per speaker turn, each starting with F: "
+                 "(female voice) or M: (male voice). English names in Latin letters. Text only."}]}]})
+    text = "".join(p.get("text", "") for p in got["candidates"][0]["content"]["parts"])
+    (OUT / f"{name}.txt").write_text(text, encoding="utf-8")
+    print(f"heard {name}: {len(text.split())} words", flush=True)
+
+
 def main():
+    if sys.argv[1].startswith("heard:"):
+        return [heard(n) for n in sys.argv[1][6:].split(",")]
     print("speech models:", [m["name"] for m in request("models?pageSize=1000")["models"] if "tts" in m["name"]])
     path = P.DIGESTS / "2026-12-07-script.md"
     turns = [dict(zip(("speaker", "text"), l.split(": ", 1)))
