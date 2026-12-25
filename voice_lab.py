@@ -4,6 +4,7 @@
 The hosts' voices drift inside a long speech call and jump between calls. Each variant voices
 the same passage; the audio goes to samples/lab/ to be measured and listened to. A variant is
 one or more calls to a speech model, with no retries, so the cost is exactly what is listed.
+(Tried and dropped: temperature 0.3 on gemini-2.5-flash-preview-tts gives minutes of near silence.)
 
     GEMINI_API_KEY=... python voice_lab.py short,cool,solo,new
 """
@@ -60,11 +61,13 @@ def main():
     solo = lambda s: "\n\n".join(l["text"] for l in lines if l["speaker"] == s)
     variants = {
         "short": [(c, old, None, {}) for c in short],
-        "cool": [(c, old, None, {"temperature": 0.3, "seed": 7}) for c in short],
-        "coollong": [(passage, old, None, {"temperature": 0.3, "seed": 7})],
         "solo": [(solo(s), old, s, {}) for s in (P.SPEAKER_A, P.SPEAKER_B)],
         "new": [(passage, NEW, None, {})],
-        "newshort": [(c, NEW, None, {"temperature": 0.3, "seed": 7}) for c in short],
+        "g38": [(passage, "gemini-3.8-flash-tts", None, {})],
+        "g38short": [(c, "gemini-3.8-flash-tts", None, {}) for c in short[:3]],
+        "g38solo": [(solo(s), "gemini-3.8-flash-tts", s, {}) for s in (P.SPEAKER_A, P.SPEAKER_B)],
+        "lite38": [(passage, "gemini-3.8-flash-lite-tts", None, {})],
+        "lite38short": [(c, "gemini-3.8-flash-lite-tts", None, {}) for c in short[:3]],
     }
     OUT.mkdir(parents=True, exist_ok=True)
     for name in sys.argv[1].split(","):

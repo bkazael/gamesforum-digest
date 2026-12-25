@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       variants:
-        description: "Comma-separated: short,cool,coollong,solo,new,newshort"
+        description: "Comma-separated: short,solo,new,g38,g38short,g38solo,lite38,lite38short"
         default: "short"
 
 permissions:
