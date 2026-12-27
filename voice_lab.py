@@ -76,7 +76,34 @@ def episode(date):
     P.synthesize_audio(turns, OUT / "e.wav", OUT / f"episode-{date}.mp3")
 
 
+def male_voices(names):
+    """The same short exchange with her voice as it is and a different male voice each time,
+    through the production request. One speech call per name."""
+    lines = [l for l in (P.DIGESTS / "2026-12-21-script.md").read_text(encoding="utf-8").splitlines()
+             if l.startswith((P.SPEAKER_A + ": ", P.SPEAKER_B + ": "))]
+    text = "\n".join(lines[5:13])
+    out = OUT.parent / "male"
+    out.mkdir(parents=True, exist_ok=True)
+    for name in names:
+        P.VOICE_B = name
+        try:
+            got = request(f"models/{P.TTS_MODEL}:generateContent", P.tts_payload(text, P.TTS_MODEL))
+            part = got["candidates"][0]["content"]["parts"][0]["inlineData"]
+            pcm = audio_tools.decode_pcm(base64.b64decode(part["data"]), part.get("mimeType", "audio/L16;rate=24000"))
+        except urllib.error.HTTPError as e:
+            print(f"{name}: HTTP {e.code} {e.read().decode(errors='replace')[:300]}", flush=True)
+            continue
+        except Exception as e:                      # noqa: BLE001
+            print(f"{name}: {type(e).__name__} {e}", flush=True)
+            continue
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
+                        "-b:a", "96k", str(out / f"{name}.mp3")], input=pcm, check=True)
+        print(f"{name}: {len(text)} chars, {len(pcm) / 48000:.0f}s", flush=True)
+
+
 def main():
+    if sys.argv[1].startswith("male:"):
+        return male_voices(sys.argv[1][5:].split(","))
     if sys.argv[1].startswith("episode:"):
         return episode(sys.argv[1][8:])
     if sys.argv[1].startswith("heard:"):

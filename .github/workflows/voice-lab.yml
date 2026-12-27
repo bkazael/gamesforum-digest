@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       variants:
-        description: "Comma-separated: short,solo,new,g38,g38short,g38solo,lite38,lite38short; or heard:<file>; or episode:<date>"
+        description: "Comma-separated: short,solo,new,g38,g38short,g38solo,lite38,lite38short; or heard:<file>; episode:<date>; or male:<voices>"
         default: "short"
 
 permissions:
@@ -34,6 +34,6 @@ jobs:
       - run: |
           git config user.name  "gamesforum-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add samples/lab
+          git add samples
           git commit -m "voice lab: audio" || exit 0
           git pull --rebase --autostash origin main && git push
