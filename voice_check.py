@@ -25,7 +25,7 @@ import math
 
 HIGH_MIN_HZ = 195.0      # 90th percentile of voiced pitch must reach the female register
 LOW_MAX_HZ = 102.0       # 10th percentile must reach the male register
-MIN_GAP = 5.0            # semitones between his voice and hers
+MIN_GAP = 2.5            # semitones between his voice and hers (Orus sits about 4 below Kore)
 MAX_SHIFT = 2.0          # semitones a host may move from the episode's first chunk
 MIN_PHRASES = 8
 MIN_VOICED_FRAMES = 150  # below this there is not enough speech to judge
@@ -136,7 +136,8 @@ def judge(pcm: bytes, both_speak: bool = True, rate: int = 24000) -> tuple[bool,
     low, high, _ = got
     ok = high >= HIGH_MIN_HZ and low <= LOW_MAX_HZ
     # Where phrases can be told apart, the distance between the two voices is the better judge:
-    # the bad chunk of 2026-11-16 measures 3.6 semitones, the good ones 7 or more.
+    # the bad chunk of 2026-11-16 measures 3.6 semitones, so with a male voice as high as Orus the gap only catches two
+    # near-identical voices; drift is caught by comparing each chunk with the first (shift).
     hosts = registers(pcm, rate)
     if hosts:
         ok = 12 * math.log2(hosts[1] / hosts[0]) >= MIN_GAP

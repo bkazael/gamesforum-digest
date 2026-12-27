@@ -74,6 +74,9 @@ def episode(date):
              (P.DIGESTS / f"{date}-script.md").read_text(encoding="utf-8").splitlines() if ": " in l]
     OUT.mkdir(parents=True, exist_ok=True)
     P.synthesize_audio(turns, OUT / "e.wav", OUT / f"episode-{date}.mp3")
+    full = OUT / f"episode-{date}.mp3"              # a test copy: small, it goes into git
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(full), "-b:a", "40k", str(OUT / "small.mp3")], check=True)
+    (OUT / "small.mp3").replace(full)
 
 
 def male_voices(names):

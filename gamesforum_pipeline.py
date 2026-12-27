@@ -76,7 +76,7 @@ TTS_CHUNK_CHAR_LIMIT = 3800
 def _load_voice() -> dict:
     cfg = {
         "speaker_a": "Dana", "voice_a": "Kore",
-        "speaker_b": "Yoni", "voice_b": "Charon",
+        "speaker_b": "Yoni", "voice_b": "Orus",
         "style_a": "calm, warm, professional, conversational; natural unhurried pace",
         "style_b": "calm, deep, analytical, conversational; natural unhurried pace",
         "direction": "Two industry colleagues talking. Measured, unhurried, genuinely interested. Strategic and deep.",
