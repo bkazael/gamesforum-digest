@@ -1,0 +1,219 @@
+{
+  "status": "complete",
+  "date": "2026-12-28",
+  "target": "2026-12-28",
+  "words": 2290,
+  "duration_seconds": 1213,
+  "words_per_minute": 113.9,
+  "models": {
+    "scoring": "gemini-3.5-flash-lite",
+    "creative": "gemini-3.8-flash",
+    "review": "gemini-3.5-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "tts_chunks": 4
+  },
+  "calls": {
+    "quota_day": "2026-12-28",
+    "today": {
+      "gemini-3.8-flash-tts": 4
+    },
+    "this_run": {
+      "gemini-3.8-flash-tts": 4
+    },
+    "daily_budget": 16
+  },
+  "voice_retakes": [],
+  "week": [
+    {
+      "date": "2026-12-25",
+      "did": [
+        "selected 8 stories",
+        "wrote 3 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-25",
+        "today": {
+          "gemini-3.5-flash-lite": 8,
+          "gemini-3.5-flash": 5,
+          "gemini-3.8-flash": 6
+        },
+        "this_run": {
+          "gemini-3.5-flash-lite": 8,
+          "gemini-3.5-flash": 5,
+          "gemini-3.8-flash": 6
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "did": [
+        "wrote 3 stories"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-26",
+        "today": {
+          "gemini-3.8-flash": 6,
+          "gemini-3.5-flash": 5
+        },
+        "this_run": {
+          "gemini-3.8-flash": 6,
+          "gemini-3.5-flash": 5
+        },
+        "daily_budget": 16
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "did": [
+        "wrote 2 stories",
+        "assembled 8 stories, 5 bridges",
+        "intro",
+        "proofread (2 fixes)",
+        "vowel marks on 17 words"
+      ],
+      "status": "ok",
+      "calls": {
+        "quota_day": "2026-12-27",
+        "today": {
+          "gemini-3.8-flash": 8,
+          "gemini-3.5-flash": 6
+        },
+        "this_run": {
+          "gemini-3.8-flash": 8,
+          "gemini-3.5-flash": 6
+        },
+        "daily_budget": 16
+      }
+    }
+  ],
+  "elapsed_seconds": 191.1,
+  "profile_fingerprint": "30047e226e53184e7ade68a2ce84d539523e7790cd55b560327880790d4e8121",
+  "editorial": {
+    "passed": true,
+    "published_with_warnings": false,
+    "stories": 8,
+    "dropped": [],
+    "model": "gemini-3.5-flash",
+    "notes": [],
+    "proofread": {
+      "deterministic_fixes": 0,
+      "edits": [
+        {
+          "turn": 8,
+          "category": "GRAMMAR",
+          "action": "REPLACE",
+          "reason": "The noun \"אפליקציות\" is feminine, so the possessive pronoun should be \"שלהן\" instead of \"שלהם\".",
+          "applied": true,
+          "before": "לפי נתונים של GameBiz Consulting על 10 אפליקציות, ב-28 וב-29 בינואר נתח ההכנסות שלהם קפץ פי 7.8 בממוצע, וה-eCPM זינק ב-125%.",
+          "after": "לפי נתונים של GameBiz Consulting על 10 אפליקציות, ב-28 וב-29 בינואר נתח ההכנסות שלהן קפץ פי 7.8 בממוצע, וה-eCPM זינק ב-125%."
+        },
+        {
+          "turn": 61,
+          "category": "SPELLING",
+          "action": "REPLACE",
+          "reason": "The word \"הניזום\" is a misspelling of \"המיזם\" (the initiative/project).",
+          "applied": true,
+          "before": "זינוק כזה של פי 8 בשנתיים מסביר בדיוק למה חברה בגודל שלהם נכנסת פנימה. אבל הניזום הזה קורה במקביל לקיצוצים כואבים.",
+          "after": "זינוק כזה של פי 8 בשנתיים מסביר בדיוק למה חברה בגודל שלהם נכנסת פנימה. אבל המיזם הזה קורה במקביל לקיצוצים כואבים."
+        }
+      ],
+      "pronunciation_risks": [
+        "Meta Audience Network",
+        "GameBiz Consulting",
+        "AppLovin",
+        "UnityAds",
+        "Monopoly Go",
+        "Honor of Kings",
+        "Roblox",
+        "Gossip Harbor",
+        "Microfun",
+        "Century Games",
+        "Whiteout Survival",
+        "Love & Deepspace",
+        "Royal Match",
+        "Scrambly",
+        "Lihuhu"
+      ],
+      "status": "done",
+      "applied": 2,
+      "refused": 0
+    },
+    "through_line": "",
+    "bridges_used": 5,
+    "writers": [
+      "gemini-3.5-flash",
+      "gemini-3.5-flash",
+      "gemini-3.8-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash",
+      "gemini-3.8-flash",
+      "gemini-3.8-flash"
+    ]
+  },
+  "artifacts": {
+    "episodes/2026-12-28.mp3": "344a1c72ab66c554b6babfcc3f45191c056faeb3c10cb20b550ebe864abc416e",
+    "episodes/2026-12-28.json": "efc1c41b3a6a10e7943dd92bbcce999b05e95e68e0030219fb48e5fe51d700ae",
+    "digests/2026-12-28.md": "d5b309bcb6988b821ec9b129939dd78e81a9e8cd8fddd194e5bd45cb60ad7f56",
+    "digests/2026-12-28-script.md": "609a80cddb0d732f21a0e92ab201c09b0b9a1ca7ba873f7e4e76fd7f6cfd8580",
+    "feed.xml": "9090b5d342754328bbd8768b6dac36f05d9220c263a697d2def0506cd52ab221"
+  },
+  "sources": [
+    {
+      "title": "Is Meta Back on iOS? The Data is Here!",
+      "url": "https://www.globalgamesforum.com/allarticles/meta-back-ios-data-here",
+      "published": "2026-12-18",
+      "score": 9.0
+    },
+    {
+      "title": "The top grossing mobile games of 2026",
+      "url": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026",
+      "published": "2026-12-24",
+      "score": 8.0
+    },
+    {
+      "title": "The Road to Barcelona: Why Creator Marketing Is a Growth Channel Studios Keep Getting Wrong",
+      "url": "https://www.globalgamesforum.com/allarticles/road-barcelona-creator-marketing-growth-channel-studios-keep-getting-wrong",
+      "published": "2026-12-21",
+      "score": 8.0
+    },
+    {
+      "title": "Moon Active enters sort puzzle genre with Sort Perfect",
+      "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect",
+      "published": "2026-12-24",
+      "score": 8.0
+    },
+    {
+      "title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
+      "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit",
+      "published": "2026-12-24",
+      "score": 8.0
+    },
+    {
+      "title": "NCSoft buys into Italian rewards platform Scrambly for $126m",
+      "url": "https://www.globalgamesforum.com/allarticles/ncsoft-buys-italian-rewards-platform-scrambly-126m",
+      "published": "2026-12-21",
+      "score": 8.0
+    },
+    {
+      "title": "Sort games in 2024 to 2026: Rapid market growth and the changing rules of competition",
+      "url": "https://www.pocketgamer.biz/sort-games-in-20242026-rapid-market-growth-and-the-changing-rules-of-competition",
+      "published": "2026-12-22",
+      "score": 8.0
+    },
+    {
+      "title": "Roblox has quietly published five standalone mobile games",
+      "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games",
+      "published": "2026-12-22",
+      "score": 7.0
+    }
+  ]
+}

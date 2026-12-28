@@ -1,6 +1,6 @@
 {
  "target": "2026-12-28",
- "published": null,
+ "published": "2026-12-28",
  "holds": 0,
  "held": null,
  "last_error": null,
@@ -65,6 +65,23 @@
     "this_run": {
      "gemini-3.8-flash": 8,
      "gemini-3.5-flash": 6
+    },
+    "daily_budget": 16
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "did": [
+    "published"
+   ],
+   "status": "ok",
+   "calls": {
+    "quota_day": "2026-12-28",
+    "today": {
+     "gemini-3.8-flash-tts": 4
+    },
+    "this_run": {
+     "gemini-3.8-flash-tts": 4
     },
     "daily_budget": 16
    }
