@@ -1,0 +1,486 @@
+{
+  "articles": [
+    {
+      "url": "https://www.gamigion.com/37-interactive-from-165m-overseas-hit-to-top-mini-game-charts",
+      "title": "37 Interactive: From $165M Overseas Hit to Top Mini-Game Charts",
+      "text": "For years, 4X strategy games were seen as too deep, complex, heavy for China’s mini-game ecosystem.\n\n That assumption is falling apart. \n\n 37 Interactive Entertainment’s Ancient City: My Estate is the latest and clearest proof.\n\n Since launch, the title has climbed to #6 on WeChat’s mini-game bestseller list and #3 on Douyin, with sustained high-intensity UA backing it up. \n\n More importantly, it is not a one-off fluke. It is the domestic mini-game version of a formula 37 already proved globally with Last Asylum: Plague — which hit $165 million in IAP revenue and 4.4 million downloads in just 9 months.\n\n What we are watching is not just another SLG hit. It is a repeatable playbook being ported from global app stores into China’s enormous mini-game ecosystem.\n\n Market Performance: Fast Climb, Heavy UA\n\n The numbers tell the story of a controlled, industrial-scale launch:\n\n – Peak chart position: #6 on WeChat mini-game bestseller list, #3 on Douyin\n\n – WeChat UA: 7,000+ daily ad campaigns, ~2,000 new creatives per day\n\n – Douyin UA: 1,000+ daily ad campaigns\n\n – Creative angle: ancient city construction, medical healing and traditional management themes\n\n This is not a viral organic hit. It is a methodical rollout of a pre-validated product model into a new channel, with the full weight of 37’s UA machine behind it.\n\n The Three-Layer Onramp: How a 4X SLG Works on Mini-Games\n\n The most important design choice is also the simplest: players do not start in the 4X world. They start in a small medical clinic.\n\n The game is built in three progressive layers, each one gently pulling players deeper into strategy gameplay.\n\n Layer 1: Inner city — arcade-style management \n\n The opening hook uses a “search-strike-retreat” story beat to drop players into a small clinic management sim. The rhythm is fast, tactile and arcade-like, clearly inspired by titles like My Perfect Hotel.\n\n – Each zone has one automated worker and multiple revenue spots\n\n – Expansion follows a simple “unlock zone → build facility → assign worker” loop\n\n – The clinic grows into a full town, then a walled city — adding court cases and adjudication scenes as it scales\n\n – Medical details, herbal-matching minigames and period-accurate terminology build immersion\n\n This layer exists for one reason: get casual players in the door, and give them a familiar, satisfying loop before they ever see a battle screen.\n\n Layer 2: Territory — Klondike-style progression \n\n Between the cozy management sim and the open 4X map sits a Klondike-style progression zone, similar to the structure seen in Warline and Tile Survivor.\n\n – Split into four phases that smoothly connect the inner city to combat and SLG building unlocks\n\n – Combat is fast, flashy and skill-trigger based — no deep roster knowledge required\n\n – Heroes are introduced as “rescued characters,” with an intentionally imbalanced starting roster to drive the first premium pull\n\n – The zone stays active even after the 4X map unlocks, gradually shifting into a tower-push mode\n\n This is the transition layer. It teaches players combat, heroes and progression without dropping them into an overwhelming open world.\n\n Layer 3: Open world — 4X SLG \n\n By the time players reach the full 4X map, they already understand the core loop, the heroes and the resource economy. The world itself follows standard 4X design, but with three key adjustments for the mini-game audience:\n\n 1. Social onboarding built in. Flower-gifting, herbal medicine Q&A and hourly quiz events create natural icebreakers within the server community.\n\n 2. Dense starting placement. All players spawn clustered in a small section of the map, so early competition and first siege events happen quickly.\n\n 3. Light combat depth. Only two base unit types — damage and frontline — branch into four sub-roles. Hard counters are not introduced until well after launch.\n\n Hero design follows the classic Rise of Kingdoms blueprint: every hero has both combat skills and economic skills (construction speed, tech speed), so different player builds feel meaningfully different.\n\n Monetization & Live Ops: Mature 4X Playbook, Mini-Game Tuning\n\n The monetization system is built on a proven 4X framework, but calibrated for mini-game consumption patterns.\n\n – Scarce resources, abundant speedups. Resource supply from gathering, looting, production and events is intentionally below construction and tech demand. The gap creates the core spend driver — exactly the same dynamic that works in Rise of Kingdoms.\n\n – Tiered faction paywalls. Three starting kingdoms each give free heroes with intentional gaps, creating different premium upgrade paths.\n\n – VIP + primary currency loop. VIP status can be activated with premium currency for free players, but daily currency throttling creates steady conversion pressure for high-retention users.\n\n – Merit system for PvP. A merit-point system, similar to the mechanics seen in recent Three Kingdoms strategy titles, converts siege and PvP activity into exchangeable currency, driving consistent large-scale battles.\n\n – 45-day seasons with daily siege windows. Each season unlocks new cities to capture. Alliances have only one hour per day to attack cities, creating concentrated battle windows and reducing all-day burnout.\n\n Live ops follow a split-cycle structure: 4-hour daily micro-events stacked on top of weekly major events, stretching out progression and creating consistent spend pressure.\n\n Industry Takeaway: The Mini-Game SLG Era Is Here\n\n Ancient City: My Estate matters for three reasons:\n\n 1. Proven overseas formulas are now being ported to mini-games \n\n This is not a new mechanic. It is not a new theme. It is a product model that already earned $165 million on global app stores, carefully adapted for the WeChat and Douyin mini-game audience. That portability is the big news.\n\n 2. 4X SLG no longer needs a Three Kingdoms skin to work in China \n\n For years, domestic SLG was synonymous with the Three Kingdoms period. This title breaks that pattern and proves healing, city-building and other subgenres can find scale on mini-game platforms — opening up a lot more room for differentiation.\n\n 3. The mini-game market is moving upmarket \n\n What started as a casual puzzle and hyper-casual channel now supports full 4X strategy products, with deep progression, alliance gameplay and season-long live operations. The ceiling of the platform is rising fast.\n\n For 37 Interactive, this is one more data point in a clear strategy: validate a formula globally, then systematically bring it into China’s mini-game ecosystem with industrial UA and tuned design.\n\n For the rest of the industry, the message is simple. \n\n The mini-game market is no longer just for lightweight titles. Mature, deep game genres are finding their audience there — and the teams that adapt their proven formulas fastest will capture the most value.\n The post 37 Interactive: From $165M Overseas Hit to Top Mini-Game Charts first appeared on Gamigion: Mobile Games Industry News .",
+      "partial": false,
+      "source": "Gamigion",
+      "published": "2026-12-30",
+      "signals": {
+        "words": 1102,
+        "figures": 40,
+        "figures_per_100w": 3.63,
+        "quotes": 2,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 19,
+      "_why": "37 Interactive case study on porting 4X strategy hits into China's mini-game ecosystem using a medical clinic onboarding loop. · **TACTIC**",
+      "_reasoning": "37 Interactive ports its global 4X hit Last Asylum into China's WeChat and Douyin mini-game ecosystems as Ancient City: My Estate, utilizing an arcade-management medical clinic opening loop. It is an exceptional tactical breakdown of how deep strategy games successfully adapt for lightweight mini-game channels with heavy UA.",
+      "_score": 9.0
+    },
+    {
+      "url": "https://www.gamigion.com/bytedance-2026-gaming-summit-8-overall-growth-19-mini-game-gain-and-key-industry-shifts",
+      "title": "ByteDance 2026 Gaming Summit: 8% Overall Growth, 19% Mini-Game Gain and Key Industry Shifts",
+      "text": "This week, I attended Ocean Engine’s 2026 Game Industry Summit in Guangzhou — ByteDance’s flagship annual event for the gaming sector. \n\n Across the full agenda, one theme stood out above all: growth is still happening in China’s game market, but it is no longer driven by brute-force ad spend. It is being driven by content quality, operational refinement, social features and AI capability.\n\n Overall game ad spend grew 8% year-over-year. Mini-game spend grew 19% — far outpacing the broader market. But the headline numbers do not tell the full story. Where the growth is coming from, who it is coming from, and how teams are capturing it — those are the real takeaways.\n\n Category Shift: Merge & Match-3 Are Redefining the Mini-Game Market\n\n For years, heavy RPGs, SLGs and legendary IP titles dominated China’s mobile game ad spend. That hierarchy is shifting fast.\n\n The fastest-growing demographic and category story of the year:\n\n Merge and match-3 paying users are up 86% YoY\n\n Female paying users are up 40%, now making up 24% of the total\n\n The audience is expanding upward into 31–40 year-old white-collar and high-consumption demographics, up 8.4 percentage points\n\n Three theme × gameplay combinations are leading the charge:\n\n Traditional Chinese aesthetics × merge/match-3: mini-game revenue up 1428% YoY on Douyin\n\n Cozy & relaxing × merge/match-3: led by established hits like Gossip Harbor and Seaside Escape\n\n Doomsday × COK-style + simulation: led by titles such as Water World\n\n What they all share is content-native design: short sessions, visually distinct moments, easily clipable gameplay. They were not pushed to the top by ad budget. They were pulled there by shareable content.\n\n Four Paths From Content to Scale\n\n The official case studies laid out four distinct playbooks for turning content into users and revenue. None of them rely on just spending more money.\n\n 1. Creative-first: make ads feel like content \n\n Water World is the reference case: a simulation base with light SLG layers, plus fishing and diving side gameplay. Its creative formula — visual spectacle, ultra-simple controls, frontloaded payoff — paired with AI opening hooks and A/B batch iteration delivered measurable results:\n\n 40% lower activation cost\n\n 20% lower cost per payer\n\n 85% higher ad-driven ARPU\n\n 65% higher revenue per creative\n\n 2. IP marketing: expand beyond core gamers \n\n My Garden World climbed three tiers of IP activation: drama IP tie-in first, brand ambassador second, A-list celebrity endorsement timed for Spring Festival. The result: 24.3 billion views on the main topic, 10 million+ DAU, 3x monthly revenue, and 50% higher ROI on ad spend.\n\n 3. Celebrity partnerships: convert light payers \n\n Delta Force with Cyndi Wang and Supernatural Task Force with Zhao Lusi both targeted light-spending non-core users. Game × celebrity commercial deals are up ~20% YoY. The point is not buying exposure. It is getting people who would never have spent on the game to make their first purchase.\n\n 4. Interactive content: content becomes the product \n\n Sitting at the intersection of short drama supply, mini-game monetization and falling AI production costs, interactive narrative games are a fast-growing new category:\n\n 30+ titles launched to date, 5 with revenue over 1 million RMB\n\n ARPU of ¥15–25\n\n Light titles can be built for under ¥200,000, with production cycles cut from 3 months to 3 weeks\n\n The UA Playbook Is Changing in Four Big Ways\n\n How teams buy users is also evolving fast. Four shifts stand out:\n\n 1. Dual-platform operations are table stakes. Running both app and mini-game versions reaches ~20% more users and delivers 8% higher LTV than app-only.\n\n 2. 30-day ROI bidding is replacing 7-day benchmarks. 64% of IAA mini-games have operating cycles longer than 30 days; 97% of IAP titles run past 120 days. Teams that switched to 30-day bidding saw ROI rise 30%+ and captured 20%+ more high-value users that 7-day models would have written off.\n\n 3. AI has taken over creative production. 70% of creatives at top studios are now AI-generated. AI creative spend is up 69% since January. The same core hook can be batch-produced in 10 variants for rapid testing.\n\n 4. Hongguo short drama is a new traffic pool. Full launch, ad and re-engagement funnels are now live. This is still the early innings, and the upside is large.\n\n The AI Effect: Cheaper Production, More Valuable IP\n\n AI is the throughline across every session. And two distinct monetization plays have already emerged:\n\n Efficiency play: AI for UA creatives. Top studios are seeing 60–80% efficiency gains. This is real, and it is working today.\n\n New market play: AI for product creation. Interactive content, AI companions, procedural worlds — this is still being validated, but the ceiling is not limited to existing market share.\n\n My own takeaway from the discussions: as AI makes production cheaper, IP becomes more valuable. When art, scripts and voiceover can all be batch-produced, differentiation comes down to the one thing AI cannot easily make: recognizable, trusted IP.\n\n The industry consensus matches this: human judgment stays, AI executes. Per CNG’s 2026 AI in Gaming Report, 80% of China’s top 50 game companies now have formal AI deployments. AI makes games easier to build. It does not make them easier to sell.\n\n The Underrated Opportunity: Hongguo Short Drama Traffic\n\n Of all the new channels discussed, Hongguo — ByteDance’s short drama platform — felt like the one most teams are still sleeping on.\n\n The core stat: 91% of paying gamers also watch short dramas. This is not a new audience. It is the same audience, with its attention shifted to a new format.\n\n Three actionable approaches right now:\n\n 1. Drama-style creatives. 3-second hook, 30-second twist, cliffhanger ending — no full drama production required.\n\n 2. IAA-first buying logic. Measure by retention and ad frequency, not IAP ROI.\n\n 3. Content cross-pollination. Drama teams handle story and pacing; game teams handle monetization and UA. Test small first with existing creatives re-cut in drama format.\n\n As the platform speaker put it: the current results are already strong, and most of the platform’s capabilities have not even been built yet. This is the floor, not the ceiling.\n\n Looking Ahead to 2027\n\n Three conclusions for teams planning next year:\n\n 1. High-growth categories still have room. Guofeng merge, cozy merge and doomsday simulation are scaling, and the audience is expanding into new demographics. The winning move is not another creative iteration — it is tying into an existing story or IP.\n\n 2. Interactive content and AI products are still experimental. The funnels work, the revenue is real, but the standardized playbooks are not yet ready. Good time to test, bad time to go all-in.\n\n 3. Spring Festival is the immediate window. Traffic inflates to 167% of normal in the 30 days before the holiday — 1.4x the scale of May Day or National Day. Creative capacity, talent/IP bookings and policy alignment all need to be locked in now.\n\n Closing Thought\n\n The opening line of the summit summed it up best: great gameplay is the foundation, content amplifies it, social drives viral growth, and AI adds capability.\n\n The era of easy, broad growth is over. The era of structured growth — built on content, operations, social features and smart AI adoption — is just getting started. The teams that update their playbook fastest will capture the next wave of 增量.\n The post ByteDance 2026 Gaming Summit: 8% Overall Growth, 19% Mini-Game Gain and Key Industry Shifts first appeared on Gamigion: Mobile Games Industry News .",
+      "partial": false,
+      "source": "Gamigion",
+      "published": "2026-12-31",
+      "signals": {
+        "words": 1226,
+        "figures": 75,
+        "figures_per_100w": 6.12,
+        "quotes": 0,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 2,
+      "_why": "ByteDance 2026 Summit data: merge/match-3 paying users up 86% YoY, mini-game spend up 19%, and AI creative frameworks. · **TACTIC**",
+      "_reasoning": "Ocean Engine's 2026 Gaming Summit in Guangzhou provides concrete performance data on China's market, showing 8% overall ad spend growth and a 19% surge in mini-games, with merge and match-3 paying users up 86% YoY. It offers actionable playbooks on creative-first UA and AI-driven production pipelines that top studios use.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.pocketgamer.biz/how-mobile-games-growth-evolved-in-2026-and-what-to-expect-in-2027",
+      "title": "How mobile games growth evolved in 2026 and what to expect in 2027",
+      "text": "CAS.AI's Oleg Shlyamovych explores why studios need to rethink their approach to mobile growth and focus on the long-term value of players\n\n By Guest Author \n\n December 29, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Mobile growth is shifting away from download volumes towards long-term player value.\n\n AI-powered recommendations are changing how users discover games and apps.\n\n In 2027 studios will increasingly need to align aspects like acquisition, retention and monetisation strategies.\n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n Oleg Shlyamovych is CEO and co-founder of CAS.AI . \n\r\n Mobile growth teams have long worked in silos. ASO optimises store pages, UA buys installs, product teams focus on retention, and ad ops manage mediation. In 2026, that separation became increasingly expensive.\n\r\n The market has moved away from chasing download volume and towards what happens after the install. Downloads are harder and more costly to scale, attribution is less deterministic, and revenue now comes from a mix of ads, in-app purchases and subscriptions.\n\r\n At CAS.AI, the biggest lesson of the year was that ASO, UA, monetisation, mediation and publishing can no longer be treated as separate functions. We now see them as one connected growth system.\n\r\n What we learned in 2026 \n\r\n Organic discovery got more complex.\n\r\n Store search remained a major acquisition channel in 2026, but AI-powered recommendations began to change how users find apps. Google Play introduced AI-driven app recommendations and descriptions directly in search, while Apple expanded personalised discovery and richer creative formats.\n\r\n What we took from this is that metadata alone is no longer enough. Listings, reviews, in-app events and creative assets now influence both conversion and whether an app is recommended by AI-driven systems.\n\r\n Hybrid monetisation is no longer optional \n\r\n The gap between ad-monetised and purchase-driven apps continues to close. More publishers are combining rewarded ads, IAP, subscriptions, battle passes and live events rather than relying on a single revenue stream.\n\r\n In our experience, optimising UA only for IAP ROAS or ad ARPDAU creates blind spots. Studios need to look at blended LTV, the combined value of a user across ads, purchases and subscriptions.\n\r\n Optimising for IAP ROAS alone is an option for only a small number of studios, namely those where purchases drive most of the revenue. For most games, revenue comes from ads and purchases together, so acquisition should be judged on blended LTV.\n\r\n Mediation became a data problem \n\r\n The shift from waterfalls to hybrid bidding and impression-level revenue data took place in 2024 and 2025. In 2026, the model changed again, with full reliance on bidding giving way to dynamic bid floors, where auction parameters are set for every impression based on the user, the format, and the moment.\n\r\n Indie studios increasingly need more than funding and distribution. \n\n eCPM remains a useful yield metric, but it doesn't show whether an impression came from a high-value user or a low-value cohort. That's why I believe growth teams need impression-level revenue data to connect ad monetisation with UA and creative decisions.\n\r\n We're also seeing larger publishers look beyond eCPM when deciding whether to show an ad, and weigh the effect of a placement on churn. An expensive impression at the wrong moment can cost more than it earns if the player ends the session or leaves the game.\n\r\n Publishing became growth operations \n\r\n Indie studios increasingly need more than funding and distribution. They also look for UA testing, creative operations, ASO, analytics, mediation setup and monetisation support. \n\r\n From what we've seen, the gap between indie and publisher-grade performance often has little to do with the game itself. It lies in the growth system around it: data, creative velocity, mediation setup and monetisation optimisation.\n\r\n What it means for 2027 \n\r\n ASO becomes recommendation-engine optimisation.\n\r\n As AI recommendations reshape discovery, metadata will need to be written for user intent, not just keywords. Listings, reviews, in-app events and creative assets will increasingly decide whether an app is recommended.\n\r\n In 2027, ASO will become recommendation-engine optimisation. \n\n I'd advise studios to treat store pages as a discovery surface rather than only a conversion page. That means testing custom product pages, creative variations and in-app events against specific audience intents.\n\r\n Clarity matters just as much, because a user should understand within seconds what the app is and who it is for. Trust is also a factor for store algorithms, so the developer name in the store should match the website and the support email.\n\r\n In 2027, ASO will become recommendation-engine optimisation.\n\r\n Retention becomes an ASO factor \n\r\n Store algorithms increasingly reward engagement quality, including session depth, D1 and D7 retention, and in-app engagement. Strong keywords can't compensate for weak onboarding.\n\r\n ASO and product teams will need to work in the same workflow, optimising onboarding, the first-session experience and early retention alongside store creatives and metadata.\n\r\n The best metadata cannot save an app that users abandon after one session.\n\r\n Hybrid monetisation becomes the default \n\r\n In 2027, the line between an \"ads game\" and an \"IAP game\" will continue to blur. Publishers will combine rewarded ads, IAP, subscriptions, battle passes and live events to diversify revenue and reduce reliance on a single channel.\n\r\n In 2027, publishers will be expected to handle more than funding and distribution. \n\n I think monetisation is best designed around player segments. Ads work for non-payers, personalised IAP offers suit engaged users and subscriptions or battle passes fit high-retention cohorts.\n\r\n Every player will have two lifetime-value curves: one driven by purchases and the other by ad monetisation.\n\r\n ILRD connects UA, creative and mediation \n\r\n Impression-level revenue data links individual ad impressions to users, devices and traffic sources. This makes it possible to see which creative, channel or cohort actually generates revenue, not just installs.\n\r\n Teams can evaluate creatives by downstream ad revenue rather than CPI or install rate alone, feed blended LTV back into UA bidding, and use cohort-level data to adjust mediation floors, formats and frequency.\n\r\n ILRD turns mediation from a yield tool into a growth-intelligence layer.\n\r\n Publishers become growth operators \n\r\n In 2027, publishers will be expected to handle more than funding and distribution. UA, creative operations, ASO, analytics, mediation setup and monetisation optimisation will all fall under their remit.\n\r\n In 2027, I expect the studios that come out ahead to be not the ones buying the most installs, but the ones that understand the full value of every player across acquisition, product, ads, and payments. \n\n In our view, publisher-grade stacks can deliver 5% to 20% higher ARPDAU on identical traffic through advanced mediation, direct deals and segment-level bid floor adjustments.\n\r\n When choosing a publisher, studios should assess the growth infrastructure behind it: the data stack, creative system, mediation setup, UA testing process and monetisation expertise.\n\r\n Predictive modelling is just as important as portfolio management. Decisions to scale, buy traffic or shut down a game are made on predicted LTV long before the revenue arrives, so the accuracy of those predictions directly shapes the quality of the decisions.\n\r\n The publisher of 2027 sells predictable scaling, not just distribution.\n\r\n The bigger picture \n\r\n Mobile growth has become a connected system. In 2027, I expect the studios that come out ahead to be not the ones buying the most installs, but the ones that understand the full value of every player across acquisition, product, ads and payments.\n\n #User Acquisition \n\n #Monetisation \n\n #Retention \n\n #Trends \n\n #ASO \n\n Companies\n\n People\n\n Related\n\n Marketing a new mobile game: Where should studios start? \n\n How adjoe fixes early game engagement for hardcore games \n\n Up to 80% of mobile devs say engagement strategies are losing effectiveness \n\n Selfless spending, linked accounts and how developers get the most out of Discord \n\n Discord’s plans for acquisition, retention and monetisation",
+      "published": "2026-12-29",
+      "author": "Guest Author",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 1260,
+        "figures": 23,
+        "figures_per_100w": 1.83,
+        "quotes": 4,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 31,
+      "_why": "CAS.AI CEO analysis on shifting ASO to AI recommendation optimization and blended LTV. · **TACTIC**",
+      "_reasoning": "An operational column by CAS.AI CEO Oleg Shlyamovych arguing that mobile growth in 2027 requires unifying ASO, UA, monetization, and retention into a single pipeline, highlighting Google's AI-driven store recommendations. For an operator actively balancing UA and LTV across hybrid-casual titles, this outlines necessary structural adaptations for store optimization.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2",
+      "title": "The Mobile Mavens' games industry predictions for 2027 | Part 2",
+      "text": "Our Mavens share more predictions for 2027 as competition for player attention intensifies and and AI continues to impact the games industry\n\n By Paige Cook \n\n December 28, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Our Mavens anticipate further changes to the games industry workforce as AI adoption grows and studios continue to restructure.\n\n Increasing competition for player attention is expected to make player retention even more important in 2027.\n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n We're continuing our look ahead to 2027 as part of our end-of-year Mobile Mavens series.\n\r\n New tools are making it easier to create games, but with more titles competing for players' time and attention, getting a game noticed could become even harder in 2027.\n\r\n In part two, we hear from more of our Mavens about how they expect the industry to evolve over the next 12 months, from changing workforce demands to the growing importance of retaining players.\n\r\n Here's what the rest of our Mavens had to say. You can also read part one here .\n\n Yaron Leyvand\n\n Executive VP of Mobile \n \n at Zynga \n\n I expect established evergreen franchises to become even more important in 2027. As the barriers to game development continue to come down, we'll see more games competing for a finite amount of player time and attention. For existing games, the opportunity lies in continuing to evolve the experience through richer content, deeper personalisation, stronger social connections and finding meaningful ways to connect players across games and worlds.\n\r\n For new games, the bar will be even higher. Getting a game to market may become easier, but building one that truly differentiates itself and has lasting appeal will become increasingly challenging.\n\r\n Whether we're evolving an established franchise or creating something entirely new, I believe the studios that succeed will be those that use technology to elevate the player experience, while remaining uncompromising in their pursuit of depth, quality and creativity.\n\n Rodrigo Vaz da Silva\n\n Chief Commercial Officer \n \n at King \n\n I think the industry will start moving away from only experimenting with AI, to see what it can actually mean for making games and experiences for players. \n\r\n “For me, the interesting question, though, isn’t whether teams can make things faster, but what they choose to do with that extra capability.” Rodrigo Vaz da Silva \n\n AI and other emerging tools are changing what teams can explore and how quickly they can learn, and that could create space for entirely new genres, formats and player experiences that were previously much harder to achieve. \n\r\n For me, the interesting question, though, isn’t whether teams can make things faster, but what they choose to do with that extra capability. Technology can widen the creative possibilities, but strong ideas, player understanding and good judgement will still be absolutely crucial when creating experiences that really connect with players.\n\r\n I’m less interested in the technology on its own than in the games and experiences it might make possible. That’s where 2027 could get really exciting!\n\n Tanja Loktionova\n\n Founder \n \n at Values Value \n\n AdTech and UA move even closer to the centre. More studios will be built around distribution from day one. \n\r\n Making games gets faster and easier. That means plenty of new content, and more low-quality AI slop on platforms. Discovery will get harder. This will drive growth for publishers. Solopreneurs and small teams with a smart AI toolset will have their time to shine, if backed by publishers that ad networks and platforms trust.\n\n Pressure on existing teams grows. They will be expected to deliver more, faster. AI is no longer a special hard skill. It is basic literacy, and people are expected to be good at it by default. Layoffs will continue. More people will switch to other industries.\n\r\n T-shaped people will be in demand. Deep skill in one area, plus enough range to work across product, marketing, data and AI. A proven track record is a must.\n\r\n And the final one. AI will correct my predictions every quarter. It has already happened. I saw playable ad businesses growing and predicted more growth. Now Claude can build HTML5 playables in minutes. Some of those businesses will struggle, and my prediction already looks wrong.\n\n Bob Slinn\n\n VP Business Development \n \n at FunPlus \n\n 2027 is shaping up to be another difficult year for large parts of the industry, particularly in the West, with Microsoft continuing to revamp, rethink and reorganise Xbox, having already signaled there are more job cuts on the way. EA has gone private and now has a mountain of debt to service, which will inevitably mean fewer staff, fewer studios and fewer games. \n\r\n “China, Turkey and Vietnam will continue to iterate, optimise and operate their way to more success in the mature mobile market.” Bob Slinn \n\n China, Turkey and Vietnam will continue to iterate, optimise and operate their way to more success in the mature mobile market, with China also innovating and seeing more success on PC and console in 2027. \n\r\n However, I sincerely hope that in 2027 we will start to see new, truly innovative game formats, experiences and potentially even new platforms begin to break through, made possible by the combination of AI and the endless creativity of the people in this industry. \n\n Alexandra Pulinets\n\n Creative Strategist \n \n at AppAgent \n\n I think many new titles will disappear as fast as they appeared, replaced by newer and trendier ones. Companies that bet only on chasing trends will struggle, and the ones with real quality and vision will survive. It will also get harder to stand out and reach players, especially if you're \"just another arrows/tubes/match-3 game.\"\n\r\n We'll see much more AI in both production and advertising, along with lots of one-day products that nobody uses. And that's fine. Once we get tired of playing with the new toys, things should settle a little, and we'll finally have time to breathe and see where this race has taken us.\n\n Alisher Yakubov\n\n Co-founder \n \n at PlayDucky \n\n A team of two to five experienced people working with AI will scale a game to serious money, and it will stop being a curiosity. It will be a team of professionals, not a prompt: AI multiplies the skill that is already there.\n\r\n Store submissions will pass the 2016 record, so discovery gets harder and the stores get stricter. And money will have to find a new shape: small teams do not need a $1.5 million cheque, they need a $25–30 thousand monetisation test and someone who can buy traffic. Publishers and funds that learn to work at that size will win.\n\n Vickie Chen\n\n Founder and CEO \n \n at AviaGames \n\n First, keeping players will matter more than finding them. Players have more choices than ever, from games to short videos to streaming, and their attention keeps getting more expensive to win.\n\n In 2027, the companies that grow will be the ones that make quality games people genuinely enjoy and want to keep coming back to. Loyalty will be the real measure of success. Second, AI will make games cheaper and faster to build, so the number of new releases will explode.\n\r\n When content is everywhere, originality becomes the rarest thing in the market. The companies that invent new ways to play, rather than reskinning what already works, will be the ones that stand out.\n\n Andrei Sokal\n\n CTO \n \n at SayGames \n\n I think 2027 could be the year when the consequences of AI-driven development become particularly visible on the publishing side of the industry.\n\r\n First, I expect a significant increase in the number of games being produced. Smaller teams will be able to experiment more, iterate faster, and pursue ideas that previously wouldn't have been commercially viable.\n\r\n Second, distribution and discovery will become even more important. If the number of games being created grows several times over, our existing methods of testing and bringing them to market will need to evolve. I expect new platforms, formats, and publishing models to emerge in response.\n\n Third, I think we'll see a fundamental shift in what makes a publisher valuable. Historically, publishers helped developers overcome the barriers to making and scaling games. As the barriers to creation fall, the real challenge will be navigating an increasingly crowded market. \n\r\n Publishers will need to build new ecosystems for experimentation, develop smarter ways of identifying potential, and create new paths to market. I believe the most successful publishers will be those that can turn an abundance of ideas into sustainable businesses, rather than simply provide the resources to make more games.\n\r\n And I'd be cautious about making any predictions beyond that. If 2026 has taught us anything, it's how quickly the rules of the game can change.\n\n Ada Mockute Jaime\n\n Chief Marketing Officer \n \n at Nordcurrent \n\n In 2027, being distinctive will matter more than being productive. AI has made it possible to produce more ads than ever, but competition for people's attention is only increasing. We still have about three seconds to make someone care.\n\n As players see more game-related content than ever, much of which looks the same, marketing teams will need to recognise which ideas feel true to their game and which blindly follow trends. That takes creative judgement and a real understanding of their players. The teams that do well in 2027 will be the ones whose content people can recognise before they even see the logo.\n\r\n I also think we're entering a stage where creators and communities will play an increasingly important role. A creator who has played your game for years, or a community with its own running jokes, is hard to copy. They know what players find funny and how to say it in a way a brand can't. I expect more studios to build their marketing around their communities.\n\n Liisa Prehn\n\n My prediction for 2027 is that we will continue to figure out smart ways to use AI, but part of that also means realising that we've been too quick to let people go, and we'll start to see companies rehiring and understanding that even in the age of AI, it's still great people who make great games.\n\n Chris Hewish\n\n President \n \n at Xsolla \n\n The one constant in 2027 will be change, as publishers continue to rethink monetisation, development models and how and where they engage with players.\n\r\n We have already seen a shift away from the old idea that triple-A, with its rising development costs and lengthy production cycles, is the only road to success. In the year ahead, we'll see more diverse content as originality, creativity and agility continue to win out over pure scale.\n\r\n Game pricing is also likely to come under scrutiny, with more $80 releases and prices that could approach $100. As a result, players will demand clear value for money and studios will need to maximise revenue from each sale. Direct-to-player commerce, personalised offers and loyalty programs will become increasingly important as developers build stronger, longer-lasting player relationships.\n\r\n Ultimately, the industry's biggest challenge will be balancing rising production costs and commercial expectations with players' willingness to spend. Success will depend on efficiency at every stage of development, strong creative execution and teams keeping as much revenue as possible.\n\n Elizaveta Savenkova\n\n chief business development officer \n \n at ZiMAD \n\n In 2027, AI will become a routine part of how mobile games are made, from prototyping mechanics and testing levels to localising stories and dialogue.\n\r\n “Some of the most interesting games in 2027 could come from teams using AI to test an idea that looks odd on paper but feels great to play.” Elizaveta Savenkova \n\n As its use grows, expect more scrutiny from regulators and platforms over how AI is used, especially around consent for voice and likeness, the rights to training material, and when players should be told that content was generated by AI.\n\r\n The creative opportunity is that small teams can try ideas they might previously have dismissed as too expensive or time-consuming to prototype. When everyone can produce more variations, the advantage will come from people asking more original questions about what a mobile game can be.\n\r\n Some of the most interesting games in 2027 could come from teams using AI to test an idea that looks odd on paper but feels great to play.\n\n Mahmoud Ziater\n\n Commercial Lead \n \n at Qwacks \n\n In 2027, I believe data will play an increasingly important role in understanding player behaviour, validating game concepts, and making smarter publishing and monetisation decisions.\n\r\n I also expect a stronger focus on the infrastructure behind successful games, from analytics and player engagement to live operations and community building. Ultimately, the studios that combine creativity with data-driven decisions, efficient development processes, and a clear understanding of their actual players will be best positioned to succeed.\n\n I expect AI-assisted game development, data-driven decision-making, and player behaviour analytics to become even more important in 2027. As development tools become more accessible, indie studios will have more opportunities to compete, making differentiation, effective marketing, and understanding the right audience even more critical.\n\r\n Another interesting trend could be a comeback for brand-led games. With AI lowering some of the barriers to game development, advertisers may start creating their own games and interactive experiences rather than relying solely on existing platforms such as Roblox or Fortnite.\n\r\n We could see a return to the era of Cool Spot, M&M’s Shell Shocked, and Zool by Chupa Chups, where brands created dedicated gaming experiences to engage audiences through entertainment rather than traditional advertising alone. In fact, we saw this recently when Wendy’s released a free 15-hour RPG on Steam. \n\n David Stelzer\n\n CSO \n \n at Appcharge \n\n Mobile DTC was worth about $17 billion in 2025, roughly 15% of global mobile in-app spending. In 2027, I expect that share to reach about 25%, with top live-ops publishers passing 50%.\n\r\n Growth will also come from new genres. Social casino and midcore lead today, but puzzle, casual, and strategy games are adding web stores quickly, and PC and console publishers will start to take DTC seriously too.\n\r\n Fees on DTC payments are coming down in some markets and staying unpredictable in others. Either way, the argument for selling direct built only on fee savings gets weaker. In 2027, the case will rest on what publishers gain from owning the relationship: player data, personalised offers, loyalty programs, wallets that work across games, control over pricing, and protection against platforms changing their terms.\n\n Elina Arponen\n\n CEO & Co-Founder \n \n at Playables.ai \n\n I'm definitely an optimist. I think we’ll see games that surprise us with fresh ideas and new services that make a positive difference across the industry.\n\n #Jobs \n\n #Discovery \n\n #Retention \n\n #Mobile Mavens \n\n #AI \n\n People\n\n Related\n\n Mobile Mavens' biggest games industry trends of 2026 | Part 1 \n\n The Mobile Mavens' games of the year 2026 \n\n The Mobile Mavens' highlights and lowlights of 2026 | Part 2 \n\n Mobile Mavens' biggest games industry trends of 2026 | Part 2 \n\n The Mobile Mavens' highlights and lowlights of 2026 | Part 1",
+      "published": "2026-12-28",
+      "author": "Paige Cook",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 2468,
+        "figures": 49,
+        "figures_per_100w": 1.99,
+        "quotes": 18,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 34,
+      "_why": "Mobile Mavens 2027 predictions on D2C value propositions, retention, and AI tools. · **DECISION** · פורמט מועדף: `mobile mavens` · 8×1.25",
+      "_reasoning": "Part two of the Mobile Mavens 2027 predictions featuring insights from Zynga, King, and Playables.ai executives on AI adoption, discovery challenges, and why direct-to-consumer strategies must offer loyalty programs and cross-game wallets rather than just fee savings. This offers strategic foresight directly relevant to this operator's D2C and hybrid scaling efforts.",
+      "_score": 8.5
+    },
+    {
+      "url": "https://www.pocketgamer.biz/trkiyes-cypher-games-raises-75-million",
+      "title": "Türkiye’s Cypher Games raises $75 million",
+      "text": "Royal Smash developer secures new round of funding to take total investment to over $100m\n\n By Craig Chapple \n\n December 29, 2026 \n\n Share:\n\n Prefer PocketGamer.biz on Google \n\n Date \n Type \n Companies Involved \n Size \n\n Dec 29, 2026 \n investment \n \n Cypher Games \n e2vc \n Play Ventures \n The Raine Group \n \n $75m \n\n Funding round led by The Raine Group and MIT, with contributions from e2vc and Play Ventures.\n\n Cypher Games' $75m Series B takes total investment to over $100m.\n\n The studio has worked on titles such as Royal Smash, Match Squad and Angry Birds Smash\n\n Stay Informed \n\n Get Industry News In Your Inbox…\n\n Sign Up Today\n\n Türkiye-based Cypher Games has raised $75 million in a Series B financing round.\n\r\n The investment was led by The Raine Group and MIT. It was also joined by e2vc and Play Ventures .\n\r\n Cypher Games’ current flagship title is physics puzzle game Royal Smash. According to AppMagic estimates, the title has generated $13.2 million from in-app purchases and 25.6m since its launch earlier this year.\n\r\n The studio has also worked on titles like Match Squad and the recent Angry Birds Smash.\n\r\n \"Biggest round\" \n\r\n Cypher previously secured $30m in a Series A round in 2025, following a $10m funding round in September 2024. The latest investment takes total funding to date to over $100m.\n\r\n “Biggest round in Türkiye in 2026,” said CEO Anil Simsek .\n\r\n “Closing a round is a milestone. It justifies your growth, but it only opens the next door. To fuel ambitions, to deliver perfection.\n\r\n “Build a team. Raise. Build a product. Raise. Smash your competition. Raise. Now our job is to scale the business, with new games and products.\n\r\n We started as the guys who ‘didn't come from gaming’. We suffered maybe the hardest. We spent years building the team we love, the team we trust, the very best.\n\r\n “We've always been the underdogs, the most aggressive. That's what made us ‘us’. That's in our dough. We'll keep going until we're satisfied. Then we'll be dissatisfied again.\n\r\n “Many thanks to our team, investors and most importantly, our players.”\n\r\n Türkiye has become one of the world’s hottest games hubs over the years, attracting large sums of investments as studios build new hits. We covered the country’s games market in our region report, published in association with Xsolla, earlier this year. You can download it for free here .\n\r\n We also published a list of the Top 30 Game Makers in Türkiye 2026 here .\n\r\n You can learn more about Türkiye's games industry at Pocket Gamer Connects London on January 18th and 19th. We'll be hosting the Turkish Power Panel at the show, moderated by Arcadia Gaming Partners MD Akin Babayigit alongside panellists Rina Onur Şirinoğlu of Spyke Games, Alper Öner of Agave Games and Ömer Atagül of Heron Games.\n\n #Investment \n\n #Funding \n\n #Turkey \n\n Companies\n\n People\n\n Related\n\n Turkish mobile puzzle games developer Cypher Games raises $3.2 million \n\n Turkey's Cypher Games raises $10m to take on match-3 market filled with \"too many average-quality titles\" \n\n The green and red flags of games investment and publishing deals \n\n e2vc launches $150m fund to back Turkish games and tech companies \n\n Appcharge raises $58m to scale up with growing DTC demands",
+      "published": "2026-12-29",
+      "author": "Craig Chapple",
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "PocketGamer.biz",
+      "signals": {
+        "words": 523,
+        "figures": 30,
+        "figures_per_100w": 5.74,
+        "quotes": 9,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 23,
+      "_why": "Cypher Games $75M Series B and Royal Smash benchmark figures of $13.2M IAP. · **MARKET**",
+      "_reasoning": "Cypher Games, developer of physics puzzle title Royal Smash, secured a $75 million Series B round led by The Raine Group, bringing total funding over $100M alongside AppMagic figures showing $13.2M in IAP and 25.6M downloads. This provides concrete benchmark metrics and competitive validation for a prominent studio scaling in the puzzle space.",
+      "_score": 8.0
+    },
+    {
+      "url": "https://mobilegamer.biz/games-of-the-year-aniimo",
+      "title": "Games of the year: Aniimo",
+      "text": "By \n \n Matthew Reynolds \n\n / 29th December 2026 \n\n While a new major new Pokémon game launched on mobile this year, Pokémon Champions’s battle-only focus and demanding meta makes it a rather inaccessible prospect for most players.\n\n Thankfully, a wave of upcoming games attempting to capture the creature-collecting crown – from HoYoverse’s Honkai: Nexus Anima to Chinese success story Roco Kingdom – should offer more traditional Pokémon-like outings, and they’re all on mobile from day one.\n\n In the meantime, Aniimo – also from a Chinese team, Pawprint Studio – arrived in September, and is already doing just that. It has hundreds of creatures to catch and train as you’d expect, while as an adventure, it wears its inspirations on its sleeve – most notably with Zelda: Breath of the Wild’s vibrant landscapes and shrine-like mini-dungeons filled with elemental puzzles.\n\n It does have a novel trait of its own, however: the ability to ‘twine’ and take control of Aniimo directly, allowing you to soar over the map as the squirrel-like Celestis, or navigate vast coastlines as a graceful Leafy. It’s a feature that remains compelling dozens of hours in.\n\n Aniimo works well on mobile for several reasons: being able to pick up your progress from another platform and do your dailies anywhere is a boon, especially in the late-game grind.\n\n Though the display is a sea of virtual joysticks and on-screen buttons, having touch controls makes dropping waypoints on the map or acquiring the various rewards a doddle (though some trinkets are bafflingly spread out across multiple menus, and are almost always in different corners of the screen).\n\n Aniimo excels on mobile because of how easy-going the game is. Real-time battles are more-or-less won based on elemental counters and combat roles you line up in advance rather than timely inputs and dodges – a relief when dealing with those slightly overbearing on-screen inputs.\n\n The loop of exploring and catching creatures is gentle and satisfying, seeing you glide along idyllic hills and valleys in a bid to spot something you haven’t seen before, and serves as an ideal way to wind down for the day while listening to a podcast.\n\n For an online-only game, in my experience it’s proven surprisingly playable on public transport, holding its connection more often than not, and drops you exactly where you were on the map if the server link is severed. Several patches has meant we’ve already seen two sizable new map and roster updates, too, suggesting the team planned well ahead with its roadmap.\n\n There are things that I’d like to see the wave of upcoming Pokémon-a-likes improve upon, mainly less stop-start progression that leans heavily on completing objectives in order to progress the story that, when it does start up again, is simultaneously baffling and not terribly interesting.\n\n But as someone who still gets satisfaction from live service trappings and the lob of a Poké Ball or Aniipod at an unsuspecting creature minding its own business, Aniimo has ticked plenty of boxes for me this year.",
+      "published": "2026-12-29",
+      "author": null,
+      "content_label": null,
+      "extraction": "article/main",
+      "source": "MobileGamer.biz",
+      "signals": {
+        "words": 500,
+        "figures": 2,
+        "figures_per_100w": 0.4,
+        "quotes": 0,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 7,
+      "_why": "Review of monster-catching mobile game Aniimo and its touch-control adaptation strategies. · **COMPETITIVE**",
+      "_reasoning": "A deep dive into Aniimo, a creature-collector and open-world mobile game by Pawprint Studio that competes in the Pokémon-adjacent space. It offers useful design observations on how real-time battles can be streamlined for touch controls and public transport sessions.",
+      "_score": 6.0
+    },
+    {
+      "url": "https://www.gamigion.com/disney-goes-merge-township-without-the-farm-tidy-room-clones",
+      "title": "Disney Goes Merge, Township Without the Farm & Tidy Room Clones!",
+      "text": "Soft-launch Sonar #13 is back with 18 new soft launched games. \n\n Merge is the name of the game and Tidy Room clones are coming. Get the latest 😎\n\n Playrix has distilled the best out of Township and \nsoft launched it as the Match3 + energy exploration combo called Snowbound Adventure\n\n Century Games is going after the Merge2 market as hard as possible \nwith 5 new Merge games soft launched, now they have 9! merge games out there 😲\n\n SuperPlay is taking their Disney IP strategy to the heavy weight league as they… \nsoft launched Disney Merge. Let’s see if bringing Disney to a Chinese gun fight will help 😅\n\n miHoYo is joining the fight on RPG creature collectors with… \nNexus Anima releasing in spring 2027. I hope this time it will be “different”\n\n ABI Game Studio , iKame Global and everyone else including your mother is jumping on \n Tidy Room game trend, so we saw a lot of the clones and copies already 😜\n\n Grand Games continues their solid strategy turning heavy Ad volume games into IAP cash machines\n👉🏻 now with Cube Jam 3D going after Cube Away.\n\n OUTFIT7 is actually doing a quite unique iteration of coin looter board gameplay with merge core. \nReally looking for how this will end up, fingers crossed guys 🤞\n\n The post Disney Goes Merge, Township Without the Farm & Tidy Room Clones! first appeared on Gamigion: Mobile Games Industry News .",
+      "partial": false,
+      "source": "Gamigion",
+      "published": "2026-12-31",
+      "signals": {
+        "words": 239,
+        "figures": 9,
+        "figures_per_100w": 3.77,
+        "quotes": 0,
+        "promo_markers": 0,
+        "pr_phrases": 0
+      },
+      "_idx": 13,
+      "_why": "Soft-launch tracker covering Playrix's Snowbound Adventure, Century Games' Merge expansion, and SuperPlay's Disney Merge. · **COMPETITIVE**",
+      "_reasoning": "Soft-launch Sonar #13 details 18 new titles, highlighting Playrix's Snowbound Adventure (Township match-3 exploration), Century Games expanding its Merge-2 portfolio to 9 titles, and SuperPlay soft-launching Disney Merge. It is an essential tactical tracker for what major casual competitors are testing.",
+      "_score": 8.0,
+      "_note": "נכנס מעל תקרת Gamigion (2): ציון גבוה והיה מקום פנוי"
+    }
+  ],
+  "data": {
+    "segments": {
+      "2": {
+        "publishable": true,
+        "stance": "VENDOR_MARKETING",
+        "headline": "שינוי מודל הצמיחה במובייל לקראת 2027",
+        "key_points": [
+          "בטור שפורסם ב-PocketGamer.biz טוען אולג שלימוביץ', מנכ״ל ומייסד-שותף של CAS.AI, כי מודל הצמיחה עבר מהתמקדות בנפח הורדות למיצוי ערך שחקן לאורך זמן ושבירת הסיילו בין ASO, UA, מונטיזציה ומוצר.",
+          "אלגוריתמי החנויות של Google Play ו-Apple החלו לשלב מנועי המלצה מבוססי AI ומדדי שימור ומעורבות כמו D1 ו-D7 כחלק משיקולי החשיפה האורגנית, מה שהופך את עמוד המוצר וה-onboarding למקשה אחת.",
+          "מודל המונטיזציה הפך להיברידי עם שתי עקומות LTV נפרדות לשחקן - מודעות ורכישות - המחייבות מדידה מבוססת blended LTV במקום הסתמכות בלעדית על IAP ROAS או ad ARPDAU.",
+          "לפי טענת החברה, תשתיות צמיחה מתקדמות וניהול דינמי של רצפות מחיר ברמת האימפרשן מסוגלים להניב בין 5% ל-20% תוספת ל-ARPDAU על אותה תנועה."
+        ],
+        "caution": "המאמר נכתב כטור דעה על ידי מנכ״ל רשת מדיאציה בעלת אינטרס מסחרי ברור לשווק תשתיות דאטה מורכבות; הטענה לתוספת של 5% עד 20% ב-ARPDAU היא הערכה פנימית ללא גיבוי של מחקר צד שלישי בלתי תלוי.",
+        "takeaway": "לבחון איחוד תהליכי עבודה בין מנהלי ה-ASO לצוותי המוצר לשיפור ה-onboarding בהתאם לאלגוריתמי ה-AI בחנויות, ולחשב blended LTV בקמפיינים במקום להסתמך רק על מדדי הכנסה מבודדים.",
+        "hook": "אם צוותי הרכישה וה-ASO שלכם עדיין לא מסונכרנים עם נתוני השימור של השלבים הראשונים, אלגוריתמי ההמלצות החדשים של החנויות פשוט ידלגו עליכם.",
+        "insights": [
+          "ההישענות של מנועי ההמלצה בחנויות על עומק סשן ושימור ב-D1 ו-D7 הופכת את חוויית הדקות הראשונות לחלק בלתי נפרד מעלות הרכישה האורגנית.",
+          "הצגת מודעה יקרה מדי ברגע הלא נכון עלולה ליצור churn שמחירו הכלכלי בטווח הארוך גבוה בהרבה מה-eCPM הבודד שהתקבל באותו אימפרשן.",
+          "עבור רוב כותרי הקז'ואל וההיבריד, אופטימיזציה ל-IAP ROAS בלבד מייצרת עיוורון ומביאה להפסד שחקנים שמממנים את עלות ההבאה שלהם דרך חשיפה למודעות.",
+          "הקריאה למעבר לניתוח ILRD מורכב משרתת את ספקי טכנולוגיות המדיאציה, אך עלולה להעמיס על אולפנים בינוניים דאטה שהם אינם מסוגלים לתרגם לפעולות מעשיות."
+        ],
+        "debate": "האם סטודיו בינוני צריך להשקיע עכשיו משאבים בבניית מערכות דאטה מתקדמות לחישוב blended LTV ורצפות מחיר דינמיות, או שעדיף להתמקד בשיפור חוויית ה-onboarding והמשחקיות הבסיסית? דנה סבורה שבלי ניהול דאטה של מודעות ורכישות יחד אי אפשר להתחרות ב-UA ב-2027, בעוד יוני רואה בכך הבטחה שיווקית של חברות מדיאציה שמסבכת את הסטודיו לחינם.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "בטור שפרסם מנכ״ל רשת המדיאציה CAS.AI ב-PocketGamer.biz, הוא טוען ששיטות הצמיחה של 2026 שברו סופית את ההפרדה המסורתית בין רכישת משתמשים, מונטיזציה ומוצר."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "האמירה הזו נשמעת כמעט בכל כנס, אבל יש פה נקודה ששווה לשים אליה לב: חנויות האפליקציות, גם של גוגל וגם של אפל, משתמשות במודלי AI כדי להמליץ על משחקים לפי עומק סשן ושימור של D1 ו-D7 ולא רק לפי מילות מפתח."
+          },
+          {
+            "speaker": "Dana",
+            "text": "וזה אומר שצוות ה-ASO לא יכול להמשיך לעבוד בוואקום. אם ה-onboarding במשחק חלש והמשתמש נוטש כבר בסשן הראשון, אלגוריתם ההמלצות מזהה את זה ומוריד את החשיפה בתוצאות החיפוש."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה חיבור ישיר בין המוצר להפצה. עד עכשיו אופטימיזציה לחנות נמדדה בהמרות בעמוד האפליקציה, ועכשיו היא תלויה ישירות באיכות הדקות הראשונות של המשחק."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לפי הניתוח שלו, מעבר לשימור, הבעיה של 2026 הייתה שרוב האולפנים מודדים קמפיינים רק לפי החזר על הוצאות פרסום מרכישות בתוך האפליקציה או רק לפי הכנסה יומית ממוצעת מפרסום למשתמש פעיל, במקום להסתכל על blended LTV."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "במשחקי קז'ואל והיבריד-קז'ואל, להסתכל רק על רכישות בתוך האפליקציה זה עיוורון מוחלט. חלק משמעותי מהשחקנים מחזירים את עלות הרכישה שלהם דרך צפייה במודעות מתוגמלות."
+          },
+          {
+            "speaker": "Dana",
+            "text": "בצד המדיאציה הוא מצביע על מעבר לרצפות מחיר דינמיות ברמת האימפרשן לפי פרופיל השחקן, ומציג נתון שתשתיות כאלה מניבות בין 5% ל-20% יותר ARPDAU על אותה תנועה בדיוק."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "כאן בדיוק צריך להיזהר. הוא מנכ״ל של פלטפורמת מדיאציה, והטווח הזה של 5% עד 20% נשמע כמו שקף מכירות שמיועד להצדיק את המוצר שלו."
+          },
+          {
+            "speaker": "Dana",
+            "text": "האינטרס שלו ברור, אבל הרעיון של ניתוח הכנסות ברמת האימפרשן עדיין חשוב. הוא מראה איך מודעה יקרה שנפתחת ברגע לא מתאים גורמת ל-churn שמחירו עולה בהרבה על מה שהאימפרשן הכניס."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "עם זה אני מסכים לגמרי. אם מודעת interstitial קוטעת לשחקן שלב מותח וגורמת לו למחוק את המשחק, הפסדת LTV עתידי בשביל הכנסה של כמה סנטים בודדים."
+          },
+          {
+            "speaker": "Dana",
+            "text": "אז איך סטודיו בגודל בינוני אמור לפעול? אתה באמת חושב שצוות צמיחה של כמה אנשים יכול לנהל נתוני הכנסה ברמת האימפרשן ולכוונן בידים לפי שתי עקומות שימור נפרדות?"
+          },
+          {
+            "speaker": "Yoni",
+            "text": "לא, וזה המלכוד הגדול. אם מנסים לבנות מודל מורכב מדי לפני שיש תשתית פשוטה, טובעים בדאטה. עדיף להתחיל מחיבור ישיר בין מנהל ה-ASO ליוצרי השלבים הראשונים, לוודא שה-D1 מחזיק, ורק אחר כך להיכנס לתחשיבי מדיאציה כבדים."
+          },
+          {
+            "speaker": "Dana",
+            "text": "אני עדיין חושבת שמי שלא ימדוד blended LTV בקמפיינים ב-2027 יפסיד שחקנים טובים למתחרים שיודעים בדיוק כמה כל יוזר שווה."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אולי, אבל שחקן שנוטש אחרי שלוש דקות לא ישאיר לך שום LTV, לא ממודעות ולא מרכישות."
+          }
+        ],
+        "model": "gemini-3.8-flash",
+        "problems": [],
+        "status": "written"
+      },
+      "1": {
+        "publishable": true,
+        "stance": "NEUTRAL_REPORTING",
+        "headline": "כנס הגיימינג של ByteDance: זינוק ב-Mini-Games וב-Merge ומעבר מ-UA כוחני",
+        "key_points": [
+          "הוצאות הפרסום הכוללות למשחקים בסין צמחו ב-8% לעומת השנה הקודמת, בעוד ההוצאה על Mini-Games זינקה ב-19%.",
+          "מספר המשתמשים המשלמים במשחקי Merge ו-Match-3 זינק ב-86% משנה לשנה, ומספר המשלמות נשים עלה ב-40% והגיע ל-24% מכלל המשלמים.",
+          "הפעלת מודל דואלי של אפליקציה לצד Mini-Game מביאה כ-20% יותר משתמשים ומניבה LTV גבוה ב-8% לעומת אפליקציה בלבד.",
+          "מעבר ממודל בידינג מבוסס 7 ימים למודל מבוסס 30 ימי ROI העלה את התשואה ביותר מ-30% ותפס 20% יותר שחקנים בעלי ערך גבוה.",
+          "70% מהקריאייטיבים באולפנים המובילים מיוצרים ב-AI, כאשר 80% מ-50 חברות המשחקים המובילות בסין הטמיעו מערכות AI רשמיות."
+        ],
+        "caution": "הנתונים הוצגו בכנס השנתי של Ocean Engine מבית ByteDance ומבליטים בראש ובראשונה הצלחות בפלטפורמות שלה (Douyin ו-Hongguo), תוך התבססות על אקוסיסטם Mini-Games סיני ששונה מהותית מהפצה מערבית בחנויות האפליקציות.",
+        "takeaway": "לבחון הרחבה של חלונות האופטימיזציה בקמפיינים מבוססי ערך ל-30 יום במשחקי קז'ואל עם ריטנשן יציב, ולבדוק קריאייטיבים במבנה נרטיבי של דרמות קצרות.",
+        "hook": "השוק הסיני מציג מהפך שנוגע ישירות לכל מפתח קז'ואל: צמיחת ענק ב-Merge ו-Match-3 שלא מגיעה מתקציבי UA אגרסיביים, אלא משילוב של Mini-Games, אוטומציית AI ומדידת ROI ארוכת טווח.",
+        "insights": [
+          "הזינוק של Merge ו-Match-3 ב-Douyin נובע מהתאמה טבעית לפורמט וידאו קצר: משחקיות עם שלבים מהירים וסיפוק חזותי מיידי נמשכת על ידי תוכן אורגני ורכיבי Social ולא נדחפת בכוח של תקציבי מודעות.",
+          "המעבר לבידינג של 30 יום מוכיח שמשחקי קז'ואל ו-Mini-Games הפכו למשחקי LTV ארוכי טווח (97% ממשחקי ה-IAP פעילים מעל 120 יום), ומי שנשאר בחלונות של 7 ימים חותך בטעות שחקנים מבוגרים ומשלמים כבדים שמתחילים להוציא כסף לאט.",
+          "כש-70% מהקריאייטיבים מיוצרים ב-AI ועלויות ההפקה קורסות, מודעות הופכות לקומודיטי, והיתרון התחרותי חוזר ל-IP מוכר או לנרטיב חזק שאי אפשר לשכפל בקלות באוטומציה.",
+          "החפיפה של 91% בין שחקנים משלמים לצופי דרמות קצרות מייצרת ערוץ רכישה חדש שבו קריאייטיב בנוי כמו פרק בדרמה ולא כמו הדגמת משחק קלאסית."
+        ],
+        "debate": "האם אסטרטגיית ה-Mini-Games והמעבר לנרטיב של דרמות קצרות היא מודל ישים למפתחי קז'ואל במערב, או שמדובר ביתרון ייחודי לאפליקציות-העל בסין שאינו ניתן לשכפול ב-Google Play וב-App Store.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "בכנס הגיימינג השנתי של ByteDance בגואנגג'ואו הציגו נתונים שמראים בדיוק לאן הכסף הולך: ההוצאה הכוללת על פרסום משחקים בסין עלתה ב-8% בשנה האחרונה, אבל ב-Mini-Games היא זינקה ב-19%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "זה לא רק הזינוק בתקציב, זו הסטה מוחלטת של הקהל. שנים דיברו על סין כשוק שנשלט על ידי משחקי תפקידים כבדים ו-SLG, והנה מגיעים נתונים שמראים שמשתמשים משלמים ב-Merge וב-Match-3 קפצו ב-86%."
+          },
+          {
+            "speaker": "Dana",
+            "text": "כמעט הכפלה בשנה אחת. ובתוך זה, נשים משלמות עלו ב-40% ומהוות כבר 24% מסך המשלמים."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "ועוד נתון משמעותי: הקהל המשלם מתבגר לגילאי 31 עד 40, שכבת אנשי הצווארון הלבן עם כוח קנייה גבוה, שעלתה ב-8.4 נקודות אחוז."
+          },
+          {
+            "speaker": "Dana",
+            "text": "המשחקים האלה מצליחים ב-Douyin כי הם בנויים מראש כתוכן קצר שמתאים לווידאו, לא סתם עוד מודעה שקונים בכוח. קח משחקי Merge עם אסתטיקה סינית מסורתית: ההכנסות שלהם מ-Mini-Games זינקו ב-1428%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "האחוזים האלה נשמעים מרשימים, אבל צריך לזכור שזה נמדד מול בסיס התחלתי נמוך. מה שמעניין כמפעיל זה איך רוכשים לשם משתמשים כשתקציב UA אגרסיבי כבר לא מייצר יתרון."
+          },
+          {
+            "speaker": "Dana",
+            "text": "התשובה שהם הציגו היא שינוי במדידה: 64% ממשחקי ה-IAA מחזיקים מעמד מעל 30 יום, ובמשחקים עם רכישות בתוך האפליקציה 97% פעילים מעל 120 יום. ברגע שאולפנים עברו לבידינג לפי 30 ימי ROI במקום 7 ימים, ה-ROI קפץ ביותר מ-30%."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הגיוני לחלוטין. מודל של 7 ימים זורק לפח שחקנים מבוגרים שמשלמים לאט אבל נשארים חודשים. מי שמודד רק שבוע חותך את הביד מוקדם מדי ומפספס שחקנים עם LTV גבוה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "והם גם מראים שאולפנים שעובדים במודל דואלי, כלומר גם אפליקציה מלאה וגם Mini-Game, מגיעים לכ-20% יותר משתמשים ומקבלים 8% יותר LTV."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "יפה על הנייר, אבל בואי נזכור איפה זה רץ. זה האקוסיסטם של WeChat ו-Douyin, שבו אין מחסום של התקנה כבדה מחנות. במערב, להחזיק גרסת ווב או ערוץ ישיר לצד אפליקציה זה עדיין חיכוך טכנולוגי לא קטן."
+          },
+          {
+            "speaker": "Dana",
+            "text": "נכון, אבל תראה מה קורה בגזרת היעילות: לפי הדוח של CNG, 80% מ-50 חברות המשחקים הגדולות בסין הטמיעו AI, ו-70% מהקריאייטיבים באולפנים המובילים מיוצרים כיום בעזרת AI."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "וזה בדיוק מייצר בעיה חדשה. אם כולם מייצרים סרטונים ב-AI כי זה זול ומאפשר להוציא עשר גרסאות בדקה, הפיד מוצף באותו סגנון ואף מודעה לא מייצרת בידול."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לכן המסקנה המרכזית שם הייתה שה-IP והנרטיב חוזרים להיות המגן האמיתי. הם ציינו שההוצאה על קריאייטיב ב-AI עלתה ב-69%, אבל מי שבאמת מביא סקייל אלו שיתופי פעולה עם סדרות ומשפיענים שמביאים קהל שלא היה משלם על משחק רגיל."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הנתון על פלטפורמת Hongguo, הדרמות הקצרות של ByteDance, די מדהים בהקשר הזה: 91% מהשחקנים המשלמים צופים גם בדרמות קצרות."
+          },
+          {
+            "speaker": "Dana",
+            "text": "זה אותו קהל יעד בדיוק. לכן צומחת שם קטגוריה של משחקי נרטיב אינטראקטיביים: עלות הפקה של פחות מ-200,000 יואן, וזמן פיתוח שירד משלושה חודשים לשלושה שבועות."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אני תוהה אם סטודיו קז'ואל מערבי יכול לקחת מכאן משהו מעשי, או שזה תרגיל שרלוונטי רק לשוק המקומי של ByteDance."
+          },
+          {
+            "speaker": "Dana",
+            "text": "הוא יכול לקחת שני דברים כבר לרבעון הקרוב: להאריך את חלון האופטימיזציה של ה-ROAS ל-30 יום אם הריטנשן שלו מוכח, ולבדוק קריאייטיבים שמחקים מבנה של דרמה: הוק של 3 שניות, טוויסט ב-30 שניות וסוף פתוח."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "על הארכת חלון המדידה אין ויכוח, זה כלי הכרחי להגנה על שחקנים משלמים. לגבי קריאייטיב של דרמות קצרות לפאזלים בארה״ב, נצטרך לראות אם הקהל המערבי מגיב למבנה הזה באותה עוצמה."
+          }
+        ],
+        "model": "gemini-3.8-flash",
+        "problems": [],
+        "status": "written"
+      },
+      "0": {
+        "publishable": true,
+        "stance": "NEUTRAL_REPORTING",
+        "headline": "4X SLG ב-Mini-Games: הנוסחה של 37 Interactive",
+        "key_points": [
+          "המשחק Ancient City: My Estate הגיע למקום ה-6 בטבלת המכירות של WeChat ולמקום ה-3 ב-Douyin",
+          "המוניטיזציה והעיצוב מבוססים על הכותר הבינלאומי Last Asylum: Plague שהכניס 165 מיליון דולר ב-IAP ב-9 חודשים",
+          "מערך השיווק מריץ מעל 7,000 קמפיינים ו-2,000 קריאייטיבים ביום ב-WeChat, ועוד 1,000 קמפיינים ביום ב-Douyin",
+          "המשחק מפרק את הכניסה ל-3 שכבות: ניהול מרפאה בסגנון My Perfect Hotel, התקדמות בסגנון Klondike, ורק בסוף מפה פתוחה של 4X SLG",
+          "מערך LiveOps כולל עונות של 45 ימים עם חלונות מצור מוגבלים לשעה ביום ואירועי מיקרו של 4 שעות"
+        ],
+        "caution": "הכתבה אינה מוכיחה שסטודיו ללא תקציבי UA תעשייתיים ויכולת ייצור של אלפי קריאייטיבים ביום יכול לשחזר את הצלחת המודל.",
+        "takeaway": "מומלץ למפתחי קז'ואל והיבריד לבחון פירוק מנגנוני הדרכה לשכבות מכניקה מדורגות כדי להפחית חסמי כניסה למשחקים עמוקים.",
+        "hook": "ההצלחה של 37 Interactive להביא משחק 4X מורכב לטופ של WeChat ו-Douyin מוכיחה שלולאת onboarding נכונה יכולה למשוך שחקני קז'ואל ישירות למכניקות עמוקות.",
+        "insights": [
+          "פלטפורמת ה-Mini-Games הפכה מצינור למשחקים קלים לפלטפורמת הפצה ראשית, שבה היעדר חסם ההתקנה מאפשר להביא קהל רחב למטא-לופ עמוק.",
+          "כניסת ענקיות מובייל עם תקציבי עתק לפלטפורמות Mini-Games תעלה את מחירי ה-UA ותדחוק החוצה מפתחים קטנים שלא מחזיקים מערכי קריאייטיב תעשייתיים.",
+          "הגבלת חלונות הקרב לשעה ביום ואירועי מיקרו מונעת שחיקת שחקנים ומאפשרת לשמר LTV גבוה לאורך עונות ארוכות.",
+          "זהו יישום ישיר של מגמת הפרק הקודם: מעקב אחר טבלאות WeChat ו-Douyin לאיתור שכבות משחקיות מוכרות המולבשות על לולאות מורכבות."
+        ],
+        "debate": "דנה סבורה שארכיטקטורה תלת-שכבתית היא המודל המוביל הבא עבור משחקי hybrid-casual, בעוד יוני טוען שמדובר באשליה שמתאפשרת רק בזכות נפח UA עצום ואינה ישימה לרוב הסטודיויים.",
+        "script": [
+          {
+            "speaker": "Dana",
+            "text": "הניסיון של 37 Interactive להביא משחק 4X מורכב לטופ של WeChat ו-Douyin מוכיח שלולאת onboarding נכונה יכולה למשוך שחקני קז'ואל ישירות למכניקות עמוקות."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "שמענו הצהרות כאלה בעבר, אבל בסוף משחקי 4X דורשים מעורבות כבדה. קשה להאמין ששחקני Mini-Games פשוט שרדו את המעבר הזה ללא כמות אדירה של UA."
+          },
+          {
+            "speaker": "Dana",
+            "text": "המספרים מראים שזה עובד: Ancient City: My Estate טיפס למקום ה-6 בטבלת המכירות של WeChat ולמקום ה-3 ב-Douyin."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "מיקומים מרשימים בטבלאות, אבל מאיפה מגיע הבסיס למוצר הזה? מדובר בקונספט חדש לגמרי או בהתאמה של כותר קיים?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "זו התאמה לפורמט local של הנוסחה מ-Last Asylum: Plague, שהכניס 165 מיליון דולר ברכישות בתוך האפליקציה בחנויות האפליקציות הגלובליות."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "מאה שישים וחמישה מיליון דולר ברכישות בתוך האפליקציה זה נכס מוכח, אבל מה גודל מכונת השיווק שמניעה את ה-Mini-Game הזה בסין?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "ב-WeChat הם מריצים מעל 7,000 קמפיינים ביום עם 2,000 קריאייטיבים חדשים יומיים. ב-Douyin הם מריצים עוד 1,000 קמפיינים יומיים."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אלפיים קריאייטיבים ביום זה קנה מידה תעשייתי. זה מאשר את החשש שלי שחלק גדול מההצלחה נובע מכוח אש שיווקי ולא רק מז'אנר שפתאום תפס."
+          },
+          {
+            "speaker": "Dana",
+            "text": "השיווק מביא את התנועה, אבל עיצוב המוצר מחזיק אותה. הם בנו הדרכה מדורגת ב-3 שכבות שמסתירה את המורכבות בשלבים הראשונים."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "איך נראית השכבה הראשונה שהשחקן פוגש כשהוא נכנס למשחק?"
+          },
+          {
+            "speaker": "Dana",
+            "text": "היא נפתחת כסימולטור ניהול מרפאה קל בסגנון My Perfect Hotel. משחקיות מהירה, עובדים אוטומטיים ואפס מסכי קרב."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "טקטיקה חכמה. תופסים את השחקן עם מכניקה מוכרת מ-arcade idle, ורק אז מתחילים להעמיק את הלולאה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "בדיוק. השכבה השנייה עוברת למפת התקדמות בסגנון Klondike או Tile Survivor, שמלמדת קרבות, איסוף גיבורים ושילוב מיומנויות."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "וכך כשהם מגיעים לשכבה השלישית, שזאת המפה הפתוחה של ה-4X, הכללי המשחק כבר מוכרים להם והם לא חווים הלם מורכבות."
+          },
+          {
+            "speaker": "Dana",
+            "text": "נכון, וגם שם הם פשטו את הצבאות ל-2 סוגי יחידות בסיס, והכניסו אירועים חברתיים כמו שאלונים יומיים כדי לשבור את הקרח בשרת."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "מה לגבי ה-LiveOps? משחקי 4X רגילים סובלים משחיקה מהירה אם שחקנים צריכים להיות מחוברים כל היום."
+          },
+          {
+            "speaker": "Dana",
+            "text": "הם הגדירו עונות של 45 ימים, והגבילו את חלונות המצור על ערים לשעה אחת בלבד ביום, לצד אירועי מיקרו של 4 שעות."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הגבלת חלון הקרב לשעה ביום היא מהלך שומר שימור. זה מייצר נקודת שיא יומית מרוכזת בלי לסחוט את השחקנים."
+          },
+          {
+            "speaker": "Dana",
+            "text": "זה מתחבר ישירות לנושא הפרק שלנו על המעבר מגידול אגרסיבי לשימור שחקנים וחדשנות במכניקות קז'ואל, בדיוק כמו שדיברנו בפרקים הקודמים על מעקב אחר טבלאות WeChat."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "הרעיון של הסרת חסם ההתקנה ב-Mini-Games מאפשר לבחון מטא מורכב על קהל רחב, אבל השאלה היא אם המודל התלת-שכבתי הזה קביל מחוץ לסין."
+          },
+          {
+            "speaker": "Dana",
+            "text": "לדעתי הארכיטקטורה הזו היא הבסיס לכל משחק hybrid-casual שרוצה להגיע ל-LTV של 4X. הלבשת מטא עמוק על גבי שכבת כניסה נגישה."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אני עדיין בספק. מפתח עצמאי ללא משאבי UA של 2,000 קריאייטיבים ביום לא יוכל להחזיק את עלויות הרכישה בשכבת ה-arcade הקלה."
+          },
+          {
+            "speaker": "Dana",
+            "text": "הקריאייטיב מנצל את שכבת המרפאה הקלה כדי להוריד CPI, בזמן שמונטיזציית ה-4X מאחור מייצרת את ה-ARPDAU. זה יתרון מבני, לא רק עניין של תקציב."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "עדיין חסרים לנו נתונים בכתבה לגבי השימור ליום 180 או תשלום ה-ROAS הממשי בהשוואה לאפליקציה המקורית."
+          },
+          {
+            "speaker": "Dana",
+            "text": "זה נכון. מיקומים בטבלאות בשיא קמפיין UA אינם מוכיחים רווחיות ארוכת טווח."
+          },
+          {
+            "speaker": "Yoni",
+            "text": "אם הייתי מנהל סטודיו לקז'ואל או היבריד כרגע, הייתי בודק איך לפרק את ה-onboarding לשכבות נפרדות במקום לפשט את המשחק כולו."
+          },
+          {
+            "speaker": "Dana",
+            "text": "השאלה היא האם הפלטפורמות במערב יוכלו להציע את אותה תשתית zero-install שתאפשר לולאות כאלה לבלוט."
+          }
+        ],
+        "model": "gemini-3.5-flash",
+        "problems": [],
+        "status": "written"
+      }
+    },
+    "plan": {
+      "through_line": "תעשיית המובייל עוברת מגידול אגרסיבי של הורדות להתמקדות בשימור שחקנים, חדשנות במכניקות קז'ואל והתפשטות פלטפורמות Mini-Games.",
+      "angles": {
+        "0": "ההצלחה של ז'אנרים מורכבים בפורמט Mini-Games מוכיחה כיצד הסרת חסמי הורדה מייצרת הזדמנויות חדשות למשחקי קז'ואל והיבריד.",
+        "1": "השינוי בשוק הסיני מראה שצמיחה אינה מגיעה עוד מתקציבי UA מופרזים אלא משיפור תפעולי, רכיבי Social ושילוב AI.",
+        "6": "מעקב אחר טרנדים ב-Soft Launch כמו שילובי Merge ו-Exploration לעומת שיבוט מכניקות כדי לזהות לאן שוק הקז'ואל נע.",
+        "2": "התמקדות בשינוי התפיסה הנדרש בצוותי הצמיחה ממיקוד בהורדות למיקוד ב-Retention ומיצוי LTV בטווח הארוך.",
+        "3": "היערכות להשפעת ה-AI על תהליכי הפיתוח והגברת התחרות על תשומת לב השחקנים בשנים הקרובות.",
+        "4": "גיוסי הון משמעותיים בתחום הקז'ואל מראים כי משקיעים עדיין מאמינים בצוותים שמפגינים ביצועים חזקים.",
+        "5": "סקירה מהירה של ניסיונות פירוק ז'אנרים מורכבים לחוויות נגישות יותר עבור הקהל הרחב."
+      }
+    },
+    "source_alerts": []
+  }
+}
